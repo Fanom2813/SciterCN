@@ -1,0 +1,10 @@
+{
+ "title": "Line Chart - Interactive",
+ "description": "An interactive line chart",
+ "categories": [
+  "charts",
+  "chart-line"
+ ],
+ "entry": "chart-line-interactive.js",
+ "notes": "Dates are formatted by hand (toLocaleDateString ignores the format options). The component is a class holding the active series; the toggle buttons use data-active:."
+}

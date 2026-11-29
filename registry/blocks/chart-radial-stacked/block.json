@@ -1,0 +1,10 @@
+{
+ "title": "Radial Chart - Stacked",
+ "description": "A radial chart with stacked sections",
+ "categories": [
+  "charts",
+  "chart-radial"
+ ],
+ "entry": "chart-radial-stacked.js",
+ "notes": ""
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Area Chart - Linear",
+ "description": "A linear area chart",
+ "categories": [
+  "charts",
+  "chart-area"
+ ],
+ "entry": "chart-area-linear.js",
+ "notes": ""
+}

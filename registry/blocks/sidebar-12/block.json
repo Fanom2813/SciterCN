@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 12",
+ "description": "A sidebar with a calendar.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed). Sciter has no position: sticky, so the header stays put because only the content below it scrolls. aspect-square boxes use height: width(100%). No avatar image (no network/sample images): the avatar shows its fallback. data-vertical:self-auto becomes self-center (align-self: auto does not fall back to the parent's align-items in Sciter)."
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Pie Chart - Interactive",
+ "description": "An interactive pie chart",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-interactive.js",
+ "notes": "The month select is the SciterCN Select; the card is a class component that keeps the active month (React state in shadcn)."
+}

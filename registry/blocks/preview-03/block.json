@@ -1,0 +1,7 @@
+{
+ "title": "Preview 03",
+ "description": "A placeholder preview page.",
+ "categories": [],
+ "entry": "page.js",
+ "notes": "shadcn's preview-03 is a placeholder (<div>Preview 03</div>); ported verbatim."
+}

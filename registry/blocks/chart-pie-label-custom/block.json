@@ -1,0 +1,9 @@
+{
+ "title": "Pie Chart - Custom Label",
+ "description": "A pie chart with a custom label",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-label-custom.js"
+}

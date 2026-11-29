@@ -1,0 +1,10 @@
+{
+ "title": "Line Chart - Label",
+ "description": "A line chart with a label",
+ "categories": [
+  "charts",
+  "chart-line"
+ ],
+ "entry": "chart-line-label.js",
+ "notes": ""
+}

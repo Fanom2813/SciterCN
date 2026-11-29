@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 11",
+ "description": "A sidebar with a collapsible file tree.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed) and the inset scrolls. aspect-video boxes use height: width(56.25%). SciterCN marks the active button with a valueless data-active, so the file tree adds data-active:bg-transparent next to shadcn's data-[active=true]:bg-transparent."
+}

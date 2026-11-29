@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Mixed",
+ "description": "A mixed bar chart",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-mixed.js",
+ "notes": ""
+}

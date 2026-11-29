@@ -1,0 +1,10 @@
+{
+ "title": "Radar Chart - Custom Label",
+ "description": "Showing total visitors for the last 6 months",
+ "categories": [
+  "charts",
+  "chart-radar"
+ ],
+ "entry": "chart-radar-label-custom.js",
+ "notes": "The custom angle tick returns SVG <text>/<tspan>; SciterCN converts it to positioned HTML (tspans flow inline, x/dy start a new line, fill-* classes become colours). Uses `class` instead of `className`."
+}

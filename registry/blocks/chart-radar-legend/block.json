@@ -1,0 +1,10 @@
+{
+ "title": "Radar Chart - Legend",
+ "description": "Showing total visitors for the last 6 months",
+ "categories": [
+  "charts",
+  "chart-radar"
+ ],
+ "entry": "chart-radar-legend.js",
+ "notes": "ChartLegend's className moves to ChartLegendContent as `class` (translate-y-3 instead of mt-8: a margin would grow the legend height used for the plot area)."
+}

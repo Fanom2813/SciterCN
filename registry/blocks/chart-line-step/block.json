@@ -1,0 +1,10 @@
+{
+ "title": "Line Chart - Step",
+ "description": "A line chart with step",
+ "categories": [
+  "charts",
+  "chart-line"
+ ],
+ "entry": "chart-line-step.js",
+ "notes": ""
+}

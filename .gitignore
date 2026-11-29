@@ -1,0 +1,5 @@
+node_modules/
+scratch/
+.codegraph/
+.DS_Store
+*.log

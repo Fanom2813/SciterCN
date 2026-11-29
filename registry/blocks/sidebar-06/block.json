@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 06",
+ "description": "A sidebar with submenus as dropdowns.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. NavMain is a class (useSidebar needs an element) and subscribes to the provider for isMobile. The opt-in email input is type=\"text\" (no editable type=\"email\" in Sciter). DropdownMenuItem render={<a/>} is a plain item."
+}

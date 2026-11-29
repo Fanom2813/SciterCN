@@ -1,0 +1,10 @@
+{
+ "title": "Line Chart - Custom Dots",
+ "description": "A line chart with custom dots",
+ "categories": [
+  "charts",
+  "chart-line"
+ ],
+ "entry": "chart-line-dots-custom.js",
+ "notes": "The custom dot draws lucide's git-commit-vertical with SVG lines and a circle (an Icon cannot be nested in the chart's SVG)."
+}

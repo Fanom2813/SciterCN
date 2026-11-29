@@ -1,0 +1,9 @@
+{
+ "title": "Pie Chart - Donut with Text",
+ "description": "A donut chart with text",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-donut-text.js"
+}

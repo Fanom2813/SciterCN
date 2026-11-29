@@ -1,0 +1,10 @@
+{
+ "title": "Line Chart",
+ "description": "A line chart",
+ "categories": [
+  "charts",
+  "chart-line"
+ ],
+ "entry": "chart-line-default.js",
+ "notes": ""
+}

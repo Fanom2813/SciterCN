@@ -1,0 +1,10 @@
+{
+ "title": "Radar Chart - Icons",
+ "description": "Showing total visitors for the last 6 months",
+ "categories": [
+  "charts",
+  "chart-radar"
+ ],
+ "entry": "chart-radar-icons.js",
+ "notes": "Config icons are function components (`icon: () => <Icon name=\"arrow-down-from-line\" />`). ChartLegend's className moves to ChartLegendContent as `class` (translate-y-3 instead of mt-8: a margin would grow the legend height used for the plot area)."
+}

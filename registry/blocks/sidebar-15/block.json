@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 15",
+ "description": "A left and right sidebar.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the left sidebar container absolute (not fixed) and the right sidebar h-full instead of sticky h-svh. Sciter has no position: sticky, so the header stays on top because only the content below it scrolls. The actions popover of sidebar-10 is not part of this block. No avatar image (no sample images): the avatar shows its fallback. isMobile (menu side) comes from the window width. Favorite items with a dropdown get flex flex-col; the workspace chevron action adds right-auto; the breadcrumb title adds whitespace-nowrap; the right sidebar adds lg:flex-col (a later display: flex resets the direction in Sciter)."
+}

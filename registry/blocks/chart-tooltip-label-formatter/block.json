@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - Label Formatter",
+ "description": "Tooltip with label formatter.",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-label-formatter.js",
+ "notes": "Dates are formatted by hand (no Intl/toLocaleDateString in Sciter's QuickJS)."
+}

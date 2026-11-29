@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 02",
+ "description": "A sidebar with collapsible sections.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. Group labels render as <button> triggers (SidebarGroupLabel asChild; Sciter does not reliably post click on a div), so the label text sits about 2px further right. Collapsibles are built in a function component so their class survives the mobile sheet re-mount."
+}

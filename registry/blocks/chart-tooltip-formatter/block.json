@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - Formatter",
+ "description": "Tooltip with custom formatter .",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-formatter.js",
+ "notes": "The formatter row uses w-[130px] instead of min-w-[130px]: the tooltip box does not grow to a child's min-width in Sciter (it sized to the text and the row overflowed). Dates for tick labels computed with getDay()."
+}

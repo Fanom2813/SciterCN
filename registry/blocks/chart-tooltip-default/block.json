@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - Default",
+ "description": "Default tooltip with ChartTooltipContent.",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-default.js",
+ "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay()."
+}

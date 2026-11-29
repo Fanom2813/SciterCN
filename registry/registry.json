@@ -1,0 +1,5039 @@
+{
+ "name": "sciter-cn",
+ "homepage": "https://github.com/",
+ "items": [
+  {
+   "name": "chart-scale",
+   "type": "registry:lib",
+   "title": "Chart Scale",
+   "description": "Scales, nice ticks, curve and arc path generators for the SciterCN SVG charts.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/chart-scale.js",
+     "target": "{lib}/chart-scale.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "highlight",
+   "type": "registry:lib",
+   "title": "Highlight",
+   "description": "Small, dependency-free syntax highlighter (js/ts/jsx, json, bash, python, html, css, diff) with GitHub light/dark colours.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/highlight.js",
+     "target": "{lib}/highlight.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "listbox",
+   "type": "registry:lib",
+   "title": "Listbox",
+   "description": "Listbox helpers shared by Select, Combobox and Command: vnode text, typeahead, fuzzy filter, item scanning.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/listbox.js",
+     "target": "{lib}/listbox.js"
+    }
+   ],
+   "registryDependencies": [
+    "primitives"
+   ]
+  },
+  {
+   "name": "menu",
+   "type": "registry:lib",
+   "title": "Menu",
+   "description": "Menu engine shared by DropdownMenu, ContextMenu and Menubar: keyboard, pointer highlight, submenus, check/radio items.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/menu.js",
+     "target": "{lib}/menu.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "overlay-extra",
+   "type": "registry:lib",
+   "title": "Overlay Extra",
+   "description": "Extra overlay helpers: popups at a point (context menus), transition-based enter/exit for modal layers, drag to dismiss.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/overlay-extra.js",
+     "target": "{lib}/overlay-extra.js"
+    }
+   ],
+   "registryDependencies": [
+    "primitives"
+   ]
+  },
+  {
+   "name": "primitives",
+   "type": "registry:lib",
+   "title": "Primitives",
+   "description": "Popups, modal layers, focus trap, controlled state and list navigation for Sciter.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/primitives.js",
+     "target": "{lib}/primitives.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "render-prop",
+   "type": "registry:lib",
+   "title": "Render Prop",
+   "description": "Base UI style `render` prop: render a component's attributes and children into another element.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/render-prop.js",
+     "target": "{lib}/render-prop.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "tailwind-merge",
+   "type": "registry:lib",
+   "title": "Tailwind Merge",
+   "description": "tailwind-merge v3 (MIT, Dany Castillo), bundled for Sciter.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/tailwind-merge.js",
+     "target": "{lib}/tailwind-merge.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "theme",
+   "type": "registry:lib",
+   "title": "Theme",
+   "description": "Dark mode, OS theme following and live theme switching (no rebuild): Sciter media vars + CSS variables.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/theme.js",
+     "target": "{lib}/theme.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "toast-store",
+   "type": "registry:lib",
+   "title": "Toast Store",
+   "description": "Toast queue (add / update / dismiss / promise) and the stacking engine shared by Sonner and Toast.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/toast-store.js",
+     "target": "{lib}/toast-store.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "utils",
+   "type": "registry:lib",
+   "title": "Utils",
+   "description": "cn() and cva(): class merging and variants, as used by every component.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/utils.js",
+     "target": "{lib}/utils.js"
+    }
+   ],
+   "registryDependencies": [
+    "tailwind-merge"
+   ]
+  },
+  {
+   "name": "virtual-list",
+   "type": "registry:lib",
+   "title": "Virtual List",
+   "description": "",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "lib/virtual-list.js",
+     "target": "{lib}/virtual-list.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "accordion",
+   "type": "registry:ui",
+   "title": "Accordion",
+   "description": "A vertically stacked set of interactive headings that each reveal a section of content.",
+   "shadcn": "accordion",
+   "status": "partial",
+   "notes": "The trigger <button> is the root (no <h3> wrapper) because Reactor copies id/class to the root; only the current chevron is rendered (toggling hidden/inline crashes Sciter layout). Height animated with element.animate (Sciter does not relayout keyframe height changes).",
+   "files": [
+    {
+     "path": "ui/accordion.js",
+     "target": "{ui}/accordion.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "icons"
+   ]
+  },
+  {
+   "name": "alert-dialog",
+   "type": "registry:ui",
+   "title": "Alert Dialog",
+   "description": "A modal dialog that interrupts the user with important content and expects a response.",
+   "shadcn": "alert-dialog",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/alert-dialog.js",
+     "target": "{ui}/alert-dialog.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button"
+   ]
+  },
+  {
+   "name": "alert",
+   "type": "registry:ui",
+   "title": "Alert",
+   "description": "Displays a callout for user attention.",
+   "shadcn": "alert",
+   "status": "partial",
+   "notes": "Laid out as a flex row (icon + a title/description column) instead of the CSS grid: Sciter grid drops the padding from auto height. The destructive description colour is re-applied on the wrapped description.",
+   "files": [
+    {
+     "path": "ui/alert.js",
+     "target": "{ui}/alert.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "icons"
+   ]
+  },
+  {
+   "name": "aspect-ratio",
+   "type": "registry:ui",
+   "title": "Aspect Ratio",
+   "description": "Displays content within a desired ratio.",
+   "shadcn": "aspect-ratio",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/aspect-ratio.js",
+     "target": "{ui}/aspect-ratio.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "attachment",
+   "type": "registry:ui",
+   "title": "Attachment",
+   "description": "File and image attachment chips with media, title, description, actions and states.",
+   "shadcn": "attachment",
+   "status": "partial",
+   "notes": "No shimmer text effect (title pulses instead while uploading/processing); no scroll snapping",
+   "files": [
+    {
+     "path": "ui/attachment.js",
+     "target": "{ui}/attachment.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button",
+    "render-prop"
+   ]
+  },
+  {
+   "name": "avatar",
+   "type": "registry:ui",
+   "title": "Avatar",
+   "description": "An image element with a fallback for representing the user.",
+   "shadcn": "avatar",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/avatar.js",
+     "target": "{ui}/avatar.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "badge",
+   "type": "registry:ui",
+   "title": "Badge",
+   "description": "Displays a badge or a component that looks like a badge.",
+   "shadcn": "badge",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/badge.js",
+     "target": "{ui}/badge.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "breadcrumb",
+   "type": "registry:ui",
+   "title": "Breadcrumb",
+   "description": "Displays the path to the current resource using a hierarchy of links.",
+   "shadcn": "breadcrumb",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/breadcrumb.js",
+     "target": "{ui}/breadcrumb.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "icons"
+   ]
+  },
+  {
+   "name": "bubble",
+   "type": "registry:ui",
+   "title": "Bubble",
+   "description": "A chat bubble with variants, grouping and reactions.",
+   "shadcn": "bubble",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/bubble.js",
+     "target": "{ui}/bubble.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "render-prop"
+   ]
+  },
+  {
+   "name": "button-group",
+   "type": "registry:ui",
+   "title": "Button Group",
+   "description": "A container that groups related buttons together with consistent styling.",
+   "shadcn": "button-group",
+   "status": "partial",
+   "notes": "Vertical groups align children to start (SciterWind turns items-stretch in a column into width:* which overrides button widths).",
+   "files": [
+    {
+     "path": "ui/button-group.js",
+     "target": "{ui}/button-group.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "separator"
+   ]
+  },
+  {
+   "name": "button",
+   "type": "registry:ui",
+   "title": "Button",
+   "description": "Displays a button or a component that looks like a button.",
+   "shadcn": "button",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/button.js",
+     "target": "{ui}/button.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "calendar",
+   "type": "registry:ui",
+   "title": "Calendar",
+   "description": "A date field component that allows users to enter and edit date.",
+   "shadcn": "calendar",
+   "status": "partial",
+   "notes": "No react-day-picker: the month grid is implemented here with the same props for the common",
+   "files": [
+    {
+     "path": "ui/calendar.js",
+     "target": "{ui}/calendar.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "card",
+   "type": "registry:ui",
+   "title": "Card",
+   "description": "Displays a card with header, content, and footer.",
+   "shadcn": "card",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/card.js",
+     "target": "{ui}/card.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "carousel",
+   "type": "registry:ui",
+   "title": "Carousel",
+   "description": "A carousel with motion and swipe built using Embla.",
+   "shadcn": "carousel",
+   "status": "partial",
+   "notes": "No Embla: the track is moved with a CSS transform transition (snap points computed from the",
+   "files": [
+    {
+     "path": "ui/carousel.js",
+     "target": "{ui}/carousel.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "chart",
+   "type": "registry:ui",
+   "title": "Chart",
+   "description": "Beautiful charts. Built using SVG and the recharts-style chart components. Copy and paste into your apps.",
+   "shadcn": "chart",
+   "status": "partial",
+   "notes": "recharts is replaced by SciterCN's SVG charts (components/charts/*), which keep recharts' declarative API. There is no React context: ChartContainer passes `config` to its chart, and the chart passes it to the tooltip/legend content. aspect-* classes are emulated with `height: width(%)`. The tooltip's `grid` containers are `flex flex-col` (Sciter's grid drops the container padding, so the box came out shorter than its rows).",
+   "files": [
+    {
+     "path": "ui/chart.js",
+     "target": "{ui}/chart.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "chart-core",
+    "theme"
+   ]
+  },
+  {
+   "name": "checkbox",
+   "type": "registry:ui",
+   "title": "Checkbox",
+   "description": "A control that allows the user to toggle between checked and not checked.",
+   "shadcn": "checkbox",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/checkbox.js",
+     "target": "{ui}/checkbox.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons"
+   ]
+  },
+  {
+   "name": "code-block",
+   "type": "registry:ui",
+   "title": "Code Block",
+   "description": "Displays code with an optional header, actions, copy button, line numbers, wrapping and diff lines.",
+   "shadcn": "code-block",
+   "status": "partial",
+   "notes": "Line numbers are real elements, not CSS counters, and lines are flex rows (Sciter has no",
+   "files": [
+    {
+     "path": "ui/code-block.js",
+     "target": "{ui}/code-block.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "highlight",
+    "icons",
+    "button"
+   ]
+  },
+  {
+   "name": "collapsible",
+   "type": "registry:ui",
+   "title": "Collapsible",
+   "description": "An interactive component which expands/collapses a panel.",
+   "shadcn": "collapsible",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/collapsible.js",
+     "target": "{ui}/collapsible.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "combobox",
+   "type": "registry:ui",
+   "title": "Combobox",
+   "description": "Autocomplete input and command palette with a list of suggestions.",
+   "shadcn": "combobox",
+   "status": "partial",
+   "notes": "Single and multiple (chips) selection, live \"contains\" filtering, groups, empty state, clear button. Long flat item lists (more than 200, or `virtualized`) render through Sciter's native virtual-list behaviour. No async items or inline autocomplete; the input text is set from the item's label on selection.",
+   "files": [
+    {
+     "path": "ui/combobox.js",
+     "target": "{ui}/combobox.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "listbox",
+    "overlay-extra",
+    "button",
+    "input",
+    "icons",
+    "virtual-list"
+   ]
+  },
+  {
+   "name": "command",
+   "type": "registry:ui",
+   "title": "Command",
+   "description": "Fast, composable, unstyled command menu.",
+   "shadcn": "command",
+   "status": "partial",
+   "notes": "cmdk behaviour rebuilt in the DOM: live fuzzy filtering, groups hide when empty, empty state, arrow/Home/End/Enter navigation, pointer highlight. Matching items keep their order (cmdk also sorts them by score).",
+   "files": [
+    {
+     "path": "ui/command.js",
+     "target": "{ui}/command.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "listbox",
+    "overlay-extra",
+    "dialog",
+    "icons"
+   ]
+  },
+  {
+   "name": "context-menu",
+   "type": "registry:ui",
+   "title": "Context Menu",
+   "description": "Displays a menu to the user — such as a set of actions or functions — triggered by a right click.",
+   "shadcn": "context-menu",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/context-menu.js",
+     "target": "{ui}/context-menu.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "overlay-extra",
+    "menu",
+    "icons"
+   ]
+  },
+  {
+   "name": "dialog",
+   "type": "registry:ui",
+   "title": "Dialog",
+   "description": "A window overlaid on either the primary window or another dialog window, rendering the content underneath inert.",
+   "shadcn": "dialog",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/dialog.js",
+     "target": "{ui}/dialog.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "direction",
+   "type": "registry:ui",
+   "title": "Direction",
+   "description": "A provider that sets the reading direction (ltr / rtl) for the components inside it.",
+   "shadcn": "direction",
+   "status": "partial",
+   "notes": "Sciter has no React context: DirectionProvider renders a wrapper element with dir=\"…\" and",
+   "files": [
+    {
+     "path": "ui/direction.js",
+     "target": "{ui}/direction.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "drawer",
+   "type": "registry:ui",
+   "title": "Drawer",
+   "description": "A drawer component that slides in from the edge of the screen.",
+   "shadcn": "drawer",
+   "status": "partial",
+   "notes": "Built on shadcn's vaul drawer markup (the Base UI drawer's CSS-variable transforms do not compute in Sciter). No snap points, nested-drawer stacking or background scaling. Drag the panel (or its handle) towards its edge to dismiss.",
+   "files": [
+    {
+     "path": "ui/drawer.js",
+     "target": "{ui}/drawer.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "overlay-extra"
+   ]
+  },
+  {
+   "name": "dropdown-menu",
+   "type": "registry:ui",
+   "title": "Dropdown Menu",
+   "description": "Displays a menu to the user, such as a set of actions or functions, triggered by a button.",
+   "shadcn": "dropdown-menu",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/dropdown-menu.js",
+     "target": "{ui}/dropdown-menu.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "menu",
+    "icons"
+   ]
+  },
+  {
+   "name": "empty",
+   "type": "registry:ui",
+   "title": "Empty",
+   "description": "Use the Empty component to display an empty state.",
+   "shadcn": "empty",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/empty.js",
+     "target": "{ui}/empty.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "field",
+   "type": "registry:ui",
+   "title": "Field",
+   "description": "Combine labels, controls, and help text to compose accessible form fields and grouped inputs.",
+   "shadcn": "field",
+   "status": "partial",
+   "notes": "orientation=\"responsive\" relies on @container queries, which Sciter lacks; it falls back to the window-width md: breakpoint.",
+   "files": [
+    {
+     "path": "ui/field.js",
+     "target": "{ui}/field.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "label",
+    "separator"
+   ]
+  },
+  {
+   "name": "form",
+   "type": "registry:ui",
+   "title": "Form",
+   "description": "Building forms with validation: a small form controller with FormField / FormItem / FormLabel / FormControl / FormDescription / FormMessage.",
+   "shadcn": "form",
+   "status": "partial",
+   "notes": "No react-hook-form/zod in Sciter: Form is a built-in controller with RHF-style `rules` (required, min, max, minLength, maxLength, pattern, validate) and an optional `resolver(values)`; no field arrays or nested names.",
+   "files": [
+    {
+     "path": "ui/form.js",
+     "target": "{ui}/form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "label"
+   ]
+  },
+  {
+   "name": "hover-card",
+   "type": "registry:ui",
+   "title": "Hover Card",
+   "description": "For sighted users to preview content available behind a link.",
+   "shadcn": "hover-card",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/hover-card.js",
+     "target": "{ui}/hover-card.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "overlay-extra"
+   ]
+  },
+  {
+   "name": "input-group",
+   "type": "registry:ui",
+   "title": "Input Group",
+   "description": "Display additional information or actions to an input or textarea.",
+   "shadcn": "input-group",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/input-group.js",
+     "target": "{ui}/input-group.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button",
+    "input",
+    "textarea"
+   ]
+  },
+  {
+   "name": "input-otp",
+   "type": "registry:ui",
+   "title": "Input Otp",
+   "description": "Accessible one-time password component with copy paste functionality.",
+   "shadcn": "input-otp",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/input-otp.js",
+     "target": "{ui}/input-otp.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "icons"
+   ]
+  },
+  {
+   "name": "input",
+   "type": "registry:ui",
+   "title": "Input",
+   "description": "Displays a form input field or a component that looks like an input field.",
+   "shadcn": "input",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/input.js",
+     "target": "{ui}/input.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "item",
+   "type": "registry:ui",
+   "title": "Item",
+   "description": "A versatile component that you can use to display any content.",
+   "shadcn": "item",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/item.js",
+     "target": "{ui}/item.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "separator"
+   ]
+  },
+  {
+   "name": "kbd",
+   "type": "registry:ui",
+   "title": "Kbd",
+   "description": "Used to display textual user input from keyboard.",
+   "shadcn": "kbd",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/kbd.js",
+     "target": "{ui}/kbd.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "label",
+   "type": "registry:ui",
+   "title": "Label",
+   "description": "Renders an accessible label associated with controls.",
+   "shadcn": "label",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/label.js",
+     "target": "{ui}/label.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "marker",
+   "type": "registry:ui",
+   "title": "Marker",
+   "description": "A small inline marker: an icon plus text, a labelled separator or a bordered heading line.",
+   "shadcn": "marker",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/marker.js",
+     "target": "{ui}/marker.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "menubar",
+   "type": "registry:ui",
+   "title": "Menubar",
+   "description": "A visually persistent menu common in desktop applications that provides quick access to a consistent set of commands.",
+   "shadcn": "menubar",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/menubar.js",
+     "target": "{ui}/menubar.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "menu",
+    "dropdown-menu",
+    "icons"
+   ]
+  },
+  {
+   "name": "message-scroller",
+   "type": "registry:ui",
+   "title": "Message Scroller",
+   "description": "A chat transcript scroller that stays pinned to the newest message while content streams in, with a scroll-to-end button.",
+   "shadcn": "message-scroller",
+   "status": "partial",
+   "notes": "The viewport is not hidden while the opening position is applied (data-pending-scroll stays",
+   "files": [
+    {
+     "path": "ui/message-scroller.js",
+     "target": "{ui}/message-scroller.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "message",
+   "type": "registry:ui",
+   "title": "Message",
+   "description": "A chat message row: avatar, content column, header and footer.",
+   "shadcn": "message",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/message.js",
+     "target": "{ui}/message.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "native-select",
+   "type": "registry:ui",
+   "title": "Native Select",
+   "description": "Displays a native select element styled like the rest of the inputs.",
+   "shadcn": "native-select",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/native-select.js",
+     "target": "{ui}/native-select.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons"
+   ]
+  },
+  {
+   "name": "navigation-menu",
+   "type": "registry:ui",
+   "title": "Navigation Menu",
+   "description": "A collection of links for navigating websites.",
+   "shadcn": "navigation-menu",
+   "status": "partial",
+   "notes": "Each item's content opens in its own native popup under its trigger (Base UI animates one shared popup between triggers; no size/position morph or activation-direction slide). No indicator arrow. Links inside the popup are reached with the arrow keys from the trigger (popups take no focus).",
+   "files": [
+    {
+     "path": "ui/navigation-menu.js",
+     "target": "{ui}/navigation-menu.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "overlay-extra",
+    "icons"
+   ]
+  },
+  {
+   "name": "pagination",
+   "type": "registry:ui",
+   "title": "Pagination",
+   "description": "Pagination with page navigation, next and previous links.",
+   "shadcn": "pagination",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/pagination.js",
+     "target": "{ui}/pagination.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons",
+    "button"
+   ]
+  },
+  {
+   "name": "popover",
+   "type": "registry:ui",
+   "title": "Popover",
+   "description": "Displays rich content in a portal, triggered by a button.",
+   "shadcn": "popover",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/popover.js",
+     "target": "{ui}/popover.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "progress",
+   "type": "registry:ui",
+   "title": "Progress",
+   "description": "Displays an indicator showing the completion progress of a task, typically displayed as a progress bar.",
+   "shadcn": "progress",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/progress.js",
+     "target": "{ui}/progress.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "questionnaire",
+   "type": "registry:ui",
+   "title": "Questionnaire",
+   "description": "A multi-step questionnaire: one question at a time, single or multiple choice, an optional free-text answer, progress, skip and validation.",
+   "shadcn": "questionnaire",
+   "status": "partial",
+   "notes": "The root is a <div role=\"form\"> instead of a native <form>: onSubmit(answers, event) gets a",
+   "files": [
+    {
+     "path": "ui/questionnaire.js",
+     "target": "{ui}/questionnaire.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "render-prop",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "radio-group",
+   "type": "registry:ui",
+   "title": "Radio Group",
+   "description": "A set of checkable buttons—known as radio buttons—where no more than one of the buttons can be checked at a time.",
+   "shadcn": "radio-group",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/radio-group.js",
+     "target": "{ui}/radio-group.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "resizable",
+   "type": "registry:ui",
+   "title": "Resizable",
+   "description": "Accessible resizable panel groups and layouts with keyboard support.",
+   "shadcn": "resizable",
+   "status": "partial",
+   "notes": "Native <frameset>/<splitter>. minSize/maxSize/collapsible and onResize are not supported; panel sizes are flex units from defaultSize; keyboard resize is 10px steps.",
+   "files": [
+    {
+     "path": "ui/resizable.js",
+     "target": "{ui}/resizable.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "scroll-area",
+   "type": "registry:ui",
+   "title": "Scroll Area",
+   "description": "Augments native scroll functionality for custom, cross-browser styling.",
+   "shadcn": "scroll-area",
+   "status": "partial",
+   "notes": "Native Sciter scroll indicators (overflow: scroll-indicator) instead of the custom Base UI scrollbar/thumb, so the cn-scroll-area-scrollbar/thumb style classes are unused. ScrollBar renders nothing.",
+   "files": [
+    {
+     "path": "ui/scroll-area.js",
+     "target": "{ui}/scroll-area.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "select",
+   "type": "registry:ui",
+   "title": "Select",
+   "description": "Displays a list of options for the user to pick from—triggered by a button.",
+   "shadcn": "select",
+   "status": "partial",
+   "notes": "The list opens below the trigger (no alignItemWithTrigger overlay positioning); no scroll arrows (the list scrolls natively). Items are matched by value; value may be any JS value, including null.",
+   "files": [
+    {
+     "path": "ui/select.js",
+     "target": "{ui}/select.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "overlay-extra",
+    "listbox",
+    "icons"
+   ]
+  },
+  {
+   "name": "separator",
+   "type": "registry:ui",
+   "title": "Separator",
+   "description": "Visually or semantically separates content.",
+   "shadcn": "separator",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/separator.js",
+     "target": "{ui}/separator.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "sheet",
+   "type": "registry:ui",
+   "title": "Sheet",
+   "description": "Extends the Dialog component to display content that complements the main content of the screen.",
+   "shadcn": "sheet",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/sheet.js",
+     "target": "{ui}/sheet.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "overlay-extra",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "sidebar",
+   "type": "registry:ui",
+   "title": "Sidebar",
+   "description": "A composable, themeable and customizable sidebar component.",
+   "shadcn": "sidebar",
+   "status": "partial",
+   "notes": "No React context: SidebarProvider is the state owner and its descendants find it through the",
+   "files": [
+    {
+     "path": "ui/sidebar.js",
+     "target": "{ui}/sidebar.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "button",
+    "input",
+    "separator",
+    "tooltip",
+    "icons"
+   ]
+  },
+  {
+   "name": "skeleton",
+   "type": "registry:ui",
+   "title": "Skeleton",
+   "description": "Use to show a placeholder while content is loading.",
+   "shadcn": "skeleton",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/skeleton.js",
+     "target": "{ui}/skeleton.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "slider",
+   "type": "registry:ui",
+   "title": "Slider",
+   "description": "An input where the user selects a value from within a given range.",
+   "shadcn": "slider",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/slider.js",
+     "target": "{ui}/slider.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "sonner",
+   "type": "registry:ui",
+   "title": "Sonner",
+   "description": "An opinionated toast component.",
+   "shadcn": "sonner",
+   "status": "partial",
+   "notes": "No sonner package: the Toaster and the toast() API are rebuilt on lib/toast-store.js with",
+   "files": [
+    {
+     "path": "ui/sonner.js",
+     "target": "{ui}/sonner.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "toast-store",
+    "icons"
+   ]
+  },
+  {
+   "name": "spinner",
+   "type": "registry:ui",
+   "title": "Spinner",
+   "description": "An indicator that can be used to show a loading state.",
+   "shadcn": "spinner",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/spinner.js",
+     "target": "{ui}/spinner.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons"
+   ]
+  },
+  {
+   "name": "switch",
+   "type": "registry:ui",
+   "title": "Switch",
+   "description": "A control that allows the user to toggle between checked and not checked.",
+   "shadcn": "switch",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/switch.js",
+     "target": "{ui}/switch.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "table",
+   "type": "registry:ui",
+   "title": "Table",
+   "description": "A responsive table component.",
+   "shadcn": "table",
+   "status": "partial",
+   "notes": "Caption is moved after the rows (Sciter ignores caption-side) and cells inherit the row border (Sciter does not paint <tr> borders).",
+   "files": [
+    {
+     "path": "ui/table.js",
+     "target": "{ui}/table.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "tabs",
+   "type": "registry:ui",
+   "title": "Tabs",
+   "description": "A set of layered sections of content—known as tab panels—that are displayed one at a time.",
+   "shadcn": "tabs",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/tabs.js",
+     "target": "{ui}/tabs.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "textarea",
+   "type": "registry:ui",
+   "title": "Textarea",
+   "description": "Displays a form textarea or a component that looks like a textarea.",
+   "shadcn": "textarea",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/textarea.js",
+     "target": "{ui}/textarea.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "toast",
+   "type": "registry:ui",
+   "title": "Toast",
+   "description": "A succinct message that is displayed temporarily.",
+   "shadcn": "toast",
+   "status": "partial",
+   "notes": "Base UI's toast manager is rebuilt on lib/toast-store.js (the queue Sonner uses): add/close/",
+   "files": [
+    {
+     "path": "ui/toast.js",
+     "target": "{ui}/toast.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "toast-store",
+    "button",
+    "icons"
+   ]
+  },
+  {
+   "name": "toggle-group",
+   "type": "registry:ui",
+   "title": "Toggle Group",
+   "description": "A set of two-state buttons that can be toggled on or off.",
+   "shadcn": "toggle-group",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/toggle-group.js",
+     "target": "{ui}/toggle-group.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "toggle"
+   ]
+  },
+  {
+   "name": "toggle",
+   "type": "registry:ui",
+   "title": "Toggle",
+   "description": "A two-state button that can be either on or off.",
+   "shadcn": "toggle",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/toggle.js",
+     "target": "{ui}/toggle.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils"
+   ]
+  },
+  {
+   "name": "tooltip",
+   "type": "registry:ui",
+   "title": "Tooltip",
+   "description": "A popup that displays information related to an element when the element receives keyboard focus or the mouse hovers over it.",
+   "shadcn": "tooltip",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "ui/tooltip.js",
+     "target": "{ui}/tooltip.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives"
+   ]
+  },
+  {
+   "name": "trace",
+   "type": "registry:ui",
+   "title": "Trace",
+   "description": "Agent activity rows: tool calls, reasoning, sources, collapsible step details.",
+   "shadcn": "trace",
+   "status": "partial",
+   "notes": "Running titles pulse instead of shimmering (no background-clip text in Sciter). The panel",
+   "files": [
+    {
+     "path": "ui/trace.js",
+     "target": "{ui}/trace.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "collapsible",
+    "icons"
+   ]
+  },
+  {
+   "name": "agent-client",
+   "type": "registry:agent",
+   "title": "Agent client",
+   "description": "Talk to Claude (raw HTTP Messages API) or an offline scripted agent; replies stream text + json-render specs into your UI.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "agent/agent-client.js",
+     "target": "{agent}/agent-client.js"
+    }
+   ],
+   "registryDependencies": [
+    "json-render"
+   ]
+  },
+  {
+   "name": "json-render",
+   "type": "registry:agent",
+   "title": "json-render core",
+   "description": "Generative UI for Sciter: flat specs, JSONL SpecStream patches, $state/$cond/$template expressions, visibility, actions, catalogs and LLM prompts — compatible with vercel-labs/json-render.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "agent/json-render.js",
+     "target": "{agent}/json-render.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "renderer",
+   "type": "registry:agent",
+   "title": "json-render Renderer",
+   "description": "Renders json-render specs with SciterCN components: repeat, visibility, two-way bindings, events → actions, watchers, live streaming updates.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "agent/renderer.js",
+     "target": "{agent}/renderer.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "json-render"
+   ]
+  },
+  {
+   "name": "shadcn-catalog",
+   "type": "registry:agent",
+   "title": "shadcn catalog (json-render)",
+   "description": "The 36 json-render shadcn component definitions (props, descriptions, examples) for agent-generated UI.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "agent/shadcn-catalog.js",
+     "target": "{agent}/shadcn-catalog.js"
+    }
+   ],
+   "registryDependencies": [
+    "json-render"
+   ]
+  },
+  {
+   "name": "shadcn-components",
+   "type": "registry:agent",
+   "title": "shadcn components (json-render)",
+   "description": "Implementations of the 36 json-render shadcn catalog types with SciterCN components, ready for <Renderer>.",
+   "shadcn": "-",
+   "status": "full",
+   "notes": "",
+   "files": [
+    {
+     "path": "agent/shadcn-components.js",
+     "target": "{agent}/shadcn-components.js"
+    }
+   ],
+   "registryDependencies": [
+    "shadcn-catalog",
+    "utils",
+    "primitives",
+    "icons",
+    "card",
+    "button",
+    "badge",
+    "alert",
+    "separator",
+    "tabs",
+    "accordion",
+    "collapsible",
+    "dialog",
+    "drawer",
+    "carousel",
+    "table",
+    "avatar",
+    "progress",
+    "skeleton",
+    "spinner",
+    "tooltip",
+    "popover",
+    "input",
+    "textarea",
+    "label",
+    "select",
+    "checkbox",
+    "radio-group",
+    "switch",
+    "slider",
+    "dropdown-menu",
+    "toggle",
+    "toggle-group",
+    "button-group",
+    "pagination"
+   ]
+  },
+  {
+   "name": "cartesian-chart",
+   "type": "registry:chart",
+   "title": "Cartesian Chart",
+   "description": "BarChart, LineChart, AreaChart and ComposedChart: recharts-style cartesian charts rendered to inline SVG.",
+   "shadcn": "-",
+   "status": "sciter",
+   "notes": "Same children API as recharts (XAxis, YAxis, CartesianGrid, Tooltip, Legend, Bar, Line, Area, Cell, LabelList). One x and one y axis per chart; no brush, reference areas or animations.",
+   "files": [
+    {
+     "path": "charts/cartesian-chart.js",
+     "target": "{charts}/cartesian-chart.js"
+    }
+   ],
+   "registryDependencies": [
+    "chart-core",
+    "primitives",
+    "chart-scale"
+   ]
+  },
+  {
+   "name": "chart-core",
+   "type": "registry:chart",
+   "title": "Chart Core",
+   "description": "recharts-style building blocks for the SVG charts: axes, grid, tooltip, legend, series descriptors, shapes and the responsive chart base.",
+   "shadcn": "-",
+   "status": "sciter",
+   "notes": "Declarative children (XAxis, Bar, Tooltip …) are descriptors read by the chart; they render nothing on their own. Text is HTML positioned over the SVG (Sciter's SVG <text> ignores fill and text-anchor), so label classes use text-* colours (fill-* classes are converted to a colour automatically).",
+   "files": [
+    {
+     "path": "charts/chart-core.js",
+     "target": "{charts}/chart-core.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "primitives",
+    "chart-scale"
+   ]
+  },
+  {
+   "name": "pie-chart",
+   "type": "registry:chart",
+   "title": "Pie Chart",
+   "description": "PieChart with Pie (pie/donut, padding, corner radius, labels, active slice), Cell, Label and LabelList, rendered to inline SVG.",
+   "shadcn": "-",
+   "status": "sciter",
+   "notes": "recharts API. Label content functions may return SVG <text>/<tspan> (converted to positioned HTML) or HTML. No animations.",
+   "files": [
+    {
+     "path": "charts/pie-chart.js",
+     "target": "{charts}/pie-chart.js"
+    }
+   ],
+   "registryDependencies": [
+    "chart-core",
+    "chart-scale"
+   ]
+  },
+  {
+   "name": "radar-chart",
+   "type": "registry:chart",
+   "title": "Radar Chart",
+   "description": "RadarChart with PolarGrid (polygon/circle), PolarAngleAxis, PolarRadiusAxis and Radar series, rendered to inline SVG.",
+   "shadcn": "-",
+   "status": "sciter",
+   "notes": "recharts API. Angle-axis ticks are HTML labels; custom `tick` render functions may return SVG <text> (converted). No animations.",
+   "files": [
+    {
+     "path": "charts/radar-chart.js",
+     "target": "{charts}/radar-chart.js"
+    }
+   ],
+   "registryDependencies": [
+    "chart-core",
+    "primitives",
+    "utils",
+    "chart-scale"
+   ]
+  },
+  {
+   "name": "radial-bar-chart",
+   "type": "registry:chart",
+   "title": "Radial Bar Chart",
+   "description": "RadialBarChart with RadialBar (background track, corner radius, stacking), PolarGrid, PolarAngleAxis, PolarRadiusAxis and Label, rendered to inline SVG.",
+   "shadcn": "-",
+   "status": "sciter",
+   "notes": "recharts API. Each datum is a ring (first datum innermost), values sweep from startAngle to endAngle. No animations.",
+   "files": [
+    {
+     "path": "charts/radial-bar-chart.js",
+     "target": "{charts}/radial-bar-chart.js"
+    }
+   ],
+   "registryDependencies": [
+    "chart-core",
+    "chart-scale"
+   ]
+  },
+  {
+   "name": "recharts",
+   "type": "registry:chart",
+   "title": "Recharts (SVG)",
+   "description": "Every SciterCN chart in one import, mirroring `import { … } from \"recharts\"`.",
+   "shadcn": "-",
+   "status": "sciter",
+   "notes": "Re-exports chart-core, cartesian-chart, pie-chart, radar-chart and radial-bar-chart.",
+   "files": [
+    {
+     "path": "charts/recharts.js",
+     "target": "{charts}/recharts.js"
+    }
+   ],
+   "registryDependencies": [
+    "chart-core",
+    "cartesian-chart",
+    "pie-chart",
+    "radar-chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-area-axes",
+   "type": "registry:block",
+   "title": "Area Chart - Axes",
+   "description": "An area chart with axes",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-axes",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-axes.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-axes/chart-area-axes.js",
+     "target": "{blocks}/chart-area-axes/chart-area-axes.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-default",
+   "type": "registry:block",
+   "title": "Area Chart",
+   "description": "A simple area chart",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-default",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-default.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-default/chart-area-default.js",
+     "target": "{blocks}/chart-area-default/chart-area-default.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-gradient",
+   "type": "registry:block",
+   "title": "Area Chart - Gradient",
+   "description": "An area chart with gradient fill",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-gradient",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-gradient.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-gradient/chart-area-gradient.js",
+     "target": "{blocks}/chart-area-gradient/chart-area-gradient.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-icons",
+   "type": "registry:block",
+   "title": "Area Chart - Icons",
+   "description": "An area chart with icons",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-icons",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-icons.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-icons/chart-area-icons.js",
+     "target": "{blocks}/chart-area-icons/chart-area-icons.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-interactive",
+   "type": "registry:block",
+   "title": "Area Chart - Interactive",
+   "description": "An interactive area chart",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-interactive",
+   "status": "full",
+   "notes": "Dates are formatted by hand (Sciter's toLocaleDateString ignores the format options). The component is a class to hold the selected range.",
+   "entry": "chart-area-interactive.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-interactive/chart-area-interactive.js",
+     "target": "{blocks}/chart-area-interactive/chart-area-interactive.js"
+    }
+   ],
+   "registryDependencies": [
+    "card",
+    "select",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-legend",
+   "type": "registry:block",
+   "title": "Area Chart - Legend",
+   "description": "An area chart with a legend",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-legend",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-legend.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-legend/chart-area-legend.js",
+     "target": "{blocks}/chart-area-legend/chart-area-legend.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-linear",
+   "type": "registry:block",
+   "title": "Area Chart - Linear",
+   "description": "A linear area chart",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-linear",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-linear.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-linear/chart-area-linear.js",
+     "target": "{blocks}/chart-area-linear/chart-area-linear.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-stacked",
+   "type": "registry:block",
+   "title": "Area Chart - Stacked",
+   "description": "A stacked area chart",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-stacked",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-stacked.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-stacked/chart-area-stacked.js",
+     "target": "{blocks}/chart-area-stacked/chart-area-stacked.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-stacked-expand",
+   "type": "registry:block",
+   "title": "Area Chart - Stacked Expanded",
+   "description": "A stacked area chart with expand stacking",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-stacked-expand",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-stacked-expand.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-stacked-expand/chart-area-stacked-expand.js",
+     "target": "{blocks}/chart-area-stacked-expand/chart-area-stacked-expand.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-area-step",
+   "type": "registry:block",
+   "title": "Area Chart - Step",
+   "description": "A step area chart",
+   "categories": [
+    "charts",
+    "chart-area"
+   ],
+   "shadcn": "chart-area-step",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-area-step.js",
+   "files": [
+    {
+     "path": "blocks/chart-area-step/chart-area-step.js",
+     "target": "{blocks}/chart-area-step/chart-area-step.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-active",
+   "type": "registry:block",
+   "title": "Bar Chart - Active",
+   "description": "A bar chart with an active bar",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-active",
+   "status": "full",
+   "notes": "Bar's shape prop is supported by the SciterCN cartesian chart (called with the bar's geometry, index and payload).",
+   "entry": "chart-bar-active.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-active/chart-bar-active.js",
+     "target": "{blocks}/chart-bar-active/chart-bar-active.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-default",
+   "type": "registry:block",
+   "title": "Bar Chart",
+   "description": "A bar chart",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-default",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-default.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-default/chart-bar-default.js",
+     "target": "{blocks}/chart-bar-default/chart-bar-default.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-horizontal",
+   "type": "registry:block",
+   "title": "Bar Chart - Horizontal",
+   "description": "A horizontal bar chart",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-horizontal",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-horizontal.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-horizontal/chart-bar-horizontal.js",
+     "target": "{blocks}/chart-bar-horizontal/chart-bar-horizontal.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-interactive",
+   "type": "registry:block",
+   "title": "Bar Chart - Interactive",
+   "description": "An interactive bar chart",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-interactive",
+   "status": "full",
+   "notes": "Dates are formatted by hand (toLocaleDateString ignores the format options). The component is a class holding the active series; the toggle buttons use data-active:.",
+   "entry": "chart-bar-interactive.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-interactive/chart-bar-interactive.js",
+     "target": "{blocks}/chart-bar-interactive/chart-bar-interactive.js"
+    }
+   ],
+   "registryDependencies": [
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-label",
+   "type": "registry:block",
+   "title": "Bar Chart - Label",
+   "description": "A bar chart with a label",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-label",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-label.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-label/chart-bar-label.js",
+     "target": "{blocks}/chart-bar-label/chart-bar-label.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-label-custom",
+   "type": "registry:block",
+   "title": "Bar Chart - Custom Label",
+   "description": "A bar chart with a custom label",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-label-custom",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-label-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-label-custom/chart-bar-label-custom.js",
+     "target": "{blocks}/chart-bar-label-custom/chart-bar-label-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-mixed",
+   "type": "registry:block",
+   "title": "Bar Chart - Mixed",
+   "description": "A mixed bar chart",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-mixed",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-mixed.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-mixed/chart-bar-mixed.js",
+     "target": "{blocks}/chart-bar-mixed/chart-bar-mixed.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-multiple",
+   "type": "registry:block",
+   "title": "Bar Chart - Multiple",
+   "description": "A multiple bar chart",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-multiple",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-multiple.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-multiple/chart-bar-multiple.js",
+     "target": "{blocks}/chart-bar-multiple/chart-bar-multiple.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-negative",
+   "type": "registry:block",
+   "title": "Bar Chart - Negative",
+   "description": "A bar chart with negative values",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-negative",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-negative.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-negative/chart-bar-negative.js",
+     "target": "{blocks}/chart-bar-negative/chart-bar-negative.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-bar-stacked",
+   "type": "registry:block",
+   "title": "Bar Chart - Stacked + Legend",
+   "description": "A stacked bar chart with a legend",
+   "categories": [
+    "charts",
+    "chart-bar"
+   ],
+   "shadcn": "chart-bar-stacked",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-bar-stacked.js",
+   "files": [
+    {
+     "path": "blocks/chart-bar-stacked/chart-bar-stacked.js",
+     "target": "{blocks}/chart-bar-stacked/chart-bar-stacked.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-default",
+   "type": "registry:block",
+   "title": "Line Chart",
+   "description": "A line chart",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-default",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-default.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-default/chart-line-default.js",
+     "target": "{blocks}/chart-line-default/chart-line-default.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-dots",
+   "type": "registry:block",
+   "title": "Line Chart - Dots",
+   "description": "A line chart with dots",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-dots",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-dots.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-dots/chart-line-dots.js",
+     "target": "{blocks}/chart-line-dots/chart-line-dots.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-dots-colors",
+   "type": "registry:block",
+   "title": "Line Chart - Dots Colors",
+   "description": "A line chart with dots and colors",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-dots-colors",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-dots-colors.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-dots-colors/chart-line-dots-colors.js",
+     "target": "{blocks}/chart-line-dots-colors/chart-line-dots-colors.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-dots-custom",
+   "type": "registry:block",
+   "title": "Line Chart - Custom Dots",
+   "description": "A line chart with custom dots",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-dots-custom",
+   "status": "full",
+   "notes": "The custom dot draws lucide's git-commit-vertical with SVG lines and a circle (an Icon cannot be nested in the chart's SVG).",
+   "entry": "chart-line-dots-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-dots-custom/chart-line-dots-custom.js",
+     "target": "{blocks}/chart-line-dots-custom/chart-line-dots-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-interactive",
+   "type": "registry:block",
+   "title": "Line Chart - Interactive",
+   "description": "An interactive line chart",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-interactive",
+   "status": "full",
+   "notes": "Dates are formatted by hand (toLocaleDateString ignores the format options). The component is a class holding the active series; the toggle buttons use data-active:.",
+   "entry": "chart-line-interactive.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-interactive/chart-line-interactive.js",
+     "target": "{blocks}/chart-line-interactive/chart-line-interactive.js"
+    }
+   ],
+   "registryDependencies": [
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-label",
+   "type": "registry:block",
+   "title": "Line Chart - Label",
+   "description": "A line chart with a label",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-label",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-label.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-label/chart-line-label.js",
+     "target": "{blocks}/chart-line-label/chart-line-label.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-label-custom",
+   "type": "registry:block",
+   "title": "Line Chart - Custom Label",
+   "description": "A line chart with a custom label",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-label-custom",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-label-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-label-custom/chart-line-label-custom.js",
+     "target": "{blocks}/chart-line-label-custom/chart-line-label-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-linear",
+   "type": "registry:block",
+   "title": "Line Chart - Linear",
+   "description": "A linear line chart",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-linear",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-linear.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-linear/chart-line-linear.js",
+     "target": "{blocks}/chart-line-linear/chart-line-linear.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-multiple",
+   "type": "registry:block",
+   "title": "Line Chart - Multiple",
+   "description": "A multiple line chart",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-multiple",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-multiple.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-multiple/chart-line-multiple.js",
+     "target": "{blocks}/chart-line-multiple/chart-line-multiple.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-line-step",
+   "type": "registry:block",
+   "title": "Line Chart - Step",
+   "description": "A line chart with step",
+   "categories": [
+    "charts",
+    "chart-line"
+   ],
+   "shadcn": "chart-line-step",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-line-step.js",
+   "files": [
+    {
+     "path": "blocks/chart-line-step/chart-line-step.js",
+     "target": "{blocks}/chart-line-step/chart-line-step.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "cartesian-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-donut",
+   "type": "registry:block",
+   "title": "Pie Chart - Donut",
+   "description": "A donut chart",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-donut",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-donut.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-donut/chart-pie-donut.js",
+     "target": "{blocks}/chart-pie-donut/chart-pie-donut.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-donut-active",
+   "type": "registry:block",
+   "title": "Pie Chart - Donut Active",
+   "description": "A donut chart with an active sector",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-donut-active",
+   "status": "full",
+   "notes": "The Sector shape is rendered by SciterCN's own SVG Sector; `shape` is supported next to `activeShape`.",
+   "entry": "chart-pie-donut-active.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-donut-active/chart-pie-donut-active.js",
+     "target": "{blocks}/chart-pie-donut-active/chart-pie-donut-active.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-donut-text",
+   "type": "registry:block",
+   "title": "Pie Chart - Donut with Text",
+   "description": "A donut chart with text",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-donut-text",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-donut-text.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-donut-text/chart-pie-donut-text.js",
+     "target": "{blocks}/chart-pie-donut-text/chart-pie-donut-text.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-interactive",
+   "type": "registry:block",
+   "title": "Pie Chart - Interactive",
+   "description": "An interactive pie chart",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-interactive",
+   "status": "full",
+   "notes": "The month select is the SciterCN Select; the card is a class component that keeps the active month (React state in shadcn).",
+   "entry": "chart-pie-interactive.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-interactive/chart-pie-interactive.js",
+     "target": "{blocks}/chart-pie-interactive/chart-pie-interactive.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "select",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-label",
+   "type": "registry:block",
+   "title": "Pie Chart - Label",
+   "description": "A pie chart with a label",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-label",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-label.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-label/chart-pie-label.js",
+     "target": "{blocks}/chart-pie-label/chart-pie-label.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-label-custom",
+   "type": "registry:block",
+   "title": "Pie Chart - Custom Label",
+   "description": "A pie chart with a custom label",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-label-custom",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-label-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-label-custom/chart-pie-label-custom.js",
+     "target": "{blocks}/chart-pie-label-custom/chart-pie-label-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-label-list",
+   "type": "registry:block",
+   "title": "Pie Chart - Label List",
+   "description": "A pie chart with a label list",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-label-list",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-label-list.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-label-list/chart-pie-label-list.js",
+     "target": "{blocks}/chart-pie-label-list/chart-pie-label-list.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-legend",
+   "type": "registry:block",
+   "title": "Pie Chart - Legend",
+   "description": "A pie chart with a legend",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-legend",
+   "status": "full",
+   "notes": "ChartLegend's className moves to ChartLegendContent's class (the legend wrapper is internal).",
+   "entry": "chart-pie-legend.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-legend/chart-pie-legend.js",
+     "target": "{blocks}/chart-pie-legend/chart-pie-legend.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-separator-none",
+   "type": "registry:block",
+   "title": "Pie Chart - Separator None",
+   "description": "A pie chart with no separator",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-separator-none",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-separator-none.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-separator-none/chart-pie-separator-none.js",
+     "target": "{blocks}/chart-pie-separator-none/chart-pie-separator-none.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-simple",
+   "type": "registry:block",
+   "title": "Pie Chart",
+   "description": "A simple pie chart",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-simple",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-simple.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-simple/chart-pie-simple.js",
+     "target": "{blocks}/chart-pie-simple/chart-pie-simple.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-pie-stacked",
+   "type": "registry:block",
+   "title": "Pie Chart - Stacked",
+   "description": "A pie chart with stacked sections",
+   "categories": [
+    "charts",
+    "chart-pie"
+   ],
+   "shadcn": "chart-pie-stacked",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-pie-stacked.js",
+   "files": [
+    {
+     "path": "blocks/chart-pie-stacked/chart-pie-stacked.js",
+     "target": "{blocks}/chart-pie-stacked/chart-pie-stacked.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "pie-chart"
+   ]
+  },
+  {
+   "name": "chart-radar-default",
+   "type": "registry:block",
+   "title": "Radar Chart",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-default",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-default.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-default/chart-radar-default.js",
+     "target": "{blocks}/chart-radar-default/chart-radar-default.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-dots",
+   "type": "registry:block",
+   "title": "Radar Chart - Dots",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-dots",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-dots.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-dots/chart-radar-dots.js",
+     "target": "{blocks}/chart-radar-dots/chart-radar-dots.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-grid-circle",
+   "type": "registry:block",
+   "title": "Radar Chart - Grid Circle",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-grid-circle",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-grid-circle.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-grid-circle/chart-radar-grid-circle.js",
+     "target": "{blocks}/chart-radar-grid-circle/chart-radar-grid-circle.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-grid-circle-fill",
+   "type": "registry:block",
+   "title": "Radar Chart - Grid Circle Filled",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-grid-circle-fill",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-grid-circle-fill.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-grid-circle-fill/chart-radar-grid-circle-fill.js",
+     "target": "{blocks}/chart-radar-grid-circle-fill/chart-radar-grid-circle-fill.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-grid-circle-no-lines",
+   "type": "registry:block",
+   "title": "Radar Chart - Grid Circle - No lines",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-grid-circle-no-lines",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-grid-circle-no-lines.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-grid-circle-no-lines/chart-radar-grid-circle-no-lines.js",
+     "target": "{blocks}/chart-radar-grid-circle-no-lines/chart-radar-grid-circle-no-lines.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-grid-custom",
+   "type": "registry:block",
+   "title": "Radar Chart - Grid Custom",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-grid-custom",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-grid-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-grid-custom/chart-radar-grid-custom.js",
+     "target": "{blocks}/chart-radar-grid-custom/chart-radar-grid-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-grid-fill",
+   "type": "registry:block",
+   "title": "Radar Chart - Grid Filled",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-grid-fill",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-grid-fill.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-grid-fill/chart-radar-grid-fill.js",
+     "target": "{blocks}/chart-radar-grid-fill/chart-radar-grid-fill.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-grid-none",
+   "type": "registry:block",
+   "title": "Radar Chart - Grid None",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-grid-none",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-grid-none.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-grid-none/chart-radar-grid-none.js",
+     "target": "{blocks}/chart-radar-grid-none/chart-radar-grid-none.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-icons",
+   "type": "registry:block",
+   "title": "Radar Chart - Icons",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-icons",
+   "status": "full",
+   "notes": "Config icons are function components (`icon: () => <Icon name=\"arrow-down-from-line\" />`). ChartLegend's className moves to ChartLegendContent as `class` (translate-y-3 instead of mt-8: a margin would grow the legend height used for the plot area).",
+   "entry": "chart-radar-icons.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-icons/chart-radar-icons.js",
+     "target": "{blocks}/chart-radar-icons/chart-radar-icons.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-label-custom",
+   "type": "registry:block",
+   "title": "Radar Chart - Custom Label",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-label-custom",
+   "status": "full",
+   "notes": "The custom angle tick returns SVG <text>/<tspan>; SciterCN converts it to positioned HTML (tspans flow inline, x/dy start a new line, fill-* classes become colours). Uses `class` instead of `className`.",
+   "entry": "chart-radar-label-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-label-custom/chart-radar-label-custom.js",
+     "target": "{blocks}/chart-radar-label-custom/chart-radar-label-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-legend",
+   "type": "registry:block",
+   "title": "Radar Chart - Legend",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-legend",
+   "status": "full",
+   "notes": "ChartLegend's className moves to ChartLegendContent as `class` (translate-y-3 instead of mt-8: a margin would grow the legend height used for the plot area).",
+   "entry": "chart-radar-legend.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-legend/chart-radar-legend.js",
+     "target": "{blocks}/chart-radar-legend/chart-radar-legend.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-lines-only",
+   "type": "registry:block",
+   "title": "Radar Chart - Lines Only",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-lines-only",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-lines-only.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-lines-only/chart-radar-lines-only.js",
+     "target": "{blocks}/chart-radar-lines-only/chart-radar-lines-only.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-multiple",
+   "type": "registry:block",
+   "title": "Radar Chart - Multiple",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-multiple",
+   "status": "full",
+   "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />.",
+   "entry": "chart-radar-multiple.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-multiple/chart-radar-multiple.js",
+     "target": "{blocks}/chart-radar-multiple/chart-radar-multiple.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radar-radius",
+   "type": "registry:block",
+   "title": "Radar Chart - Radius Axis",
+   "description": "Showing total visitors for the last 6 months",
+   "categories": [
+    "charts",
+    "chart-radar"
+   ],
+   "shadcn": "chart-radar-radius",
+   "status": "full",
+   "notes": "The radius axis stroke only colours the axis line; tick labels use the muted foreground colour.",
+   "entry": "chart-radar-radius.js",
+   "files": [
+    {
+     "path": "blocks/chart-radar-radius/chart-radar-radius.js",
+     "target": "{blocks}/chart-radar-radius/chart-radar-radius.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "radar-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-radial-grid",
+   "type": "registry:block",
+   "title": "Radial Chart - Grid",
+   "description": "A radial chart with a grid",
+   "categories": [
+    "charts",
+    "chart-radial"
+   ],
+   "shadcn": "chart-radial-grid",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-radial-grid.js",
+   "files": [
+    {
+     "path": "blocks/chart-radial-grid/chart-radial-grid.js",
+     "target": "{blocks}/chart-radial-grid/chart-radial-grid.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-radial-label",
+   "type": "registry:block",
+   "title": "Radial Chart - Label",
+   "description": "A radial chart with a label",
+   "categories": [
+    "charts",
+    "chart-radial"
+   ],
+   "shadcn": "chart-radial-label",
+   "status": "full",
+   "notes": "mix-blend-luminosity is not supported by Sciter (ignored).",
+   "entry": "chart-radial-label.js",
+   "files": [
+    {
+     "path": "blocks/chart-radial-label/chart-radial-label.js",
+     "target": "{blocks}/chart-radial-label/chart-radial-label.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-radial-shape",
+   "type": "registry:block",
+   "title": "Radial Chart - Shape",
+   "description": "A radial chart with a custom shape",
+   "categories": [
+    "charts",
+    "chart-radial"
+   ],
+   "shadcn": "chart-radial-shape",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-radial-shape.js",
+   "files": [
+    {
+     "path": "blocks/chart-radial-shape/chart-radial-shape.js",
+     "target": "{blocks}/chart-radial-shape/chart-radial-shape.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-radial-simple",
+   "type": "registry:block",
+   "title": "Radial Chart",
+   "description": "A radial chart",
+   "categories": [
+    "charts",
+    "chart-radial"
+   ],
+   "shadcn": "chart-radial-simple",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-radial-simple.js",
+   "files": [
+    {
+     "path": "blocks/chart-radial-simple/chart-radial-simple.js",
+     "target": "{blocks}/chart-radial-simple/chart-radial-simple.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-radial-stacked",
+   "type": "registry:block",
+   "title": "Radial Chart - Stacked",
+   "description": "A radial chart with stacked sections",
+   "categories": [
+    "charts",
+    "chart-radial"
+   ],
+   "shadcn": "chart-radial-stacked",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-radial-stacked.js",
+   "files": [
+    {
+     "path": "blocks/chart-radial-stacked/chart-radial-stacked.js",
+     "target": "{blocks}/chart-radial-stacked/chart-radial-stacked.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-radial-text",
+   "type": "registry:block",
+   "title": "Radial Chart - Text",
+   "description": "A radial chart with text",
+   "categories": [
+    "charts",
+    "chart-radial"
+   ],
+   "shadcn": "chart-radial-text",
+   "status": "full",
+   "notes": "",
+   "entry": "chart-radial-text.js",
+   "files": [
+    {
+     "path": "blocks/chart-radial-text/chart-radial-text.js",
+     "target": "{blocks}/chart-radial-text/chart-radial-text.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "card",
+    "chart",
+    "radial-bar-chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-advanced",
+   "type": "registry:block",
+   "title": "Tooltip - Advanced",
+   "description": "Tooltip with custom formatter and total.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-advanced",
+   "status": "full",
+   "notes": "The formatter returns an array of children instead of a fragment (Reactor has no <></> shorthand in this setup); `className` is `class`.",
+   "entry": "chart-tooltip-advanced.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-advanced/chart-tooltip-advanced.js",
+     "target": "{blocks}/chart-tooltip-advanced/chart-tooltip-advanced.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-default",
+   "type": "registry:block",
+   "title": "Tooltip - Default",
+   "description": "Default tooltip with ChartTooltipContent.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-default",
+   "status": "full",
+   "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay().",
+   "entry": "chart-tooltip-default.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-default/chart-tooltip-default.js",
+     "target": "{blocks}/chart-tooltip-default/chart-tooltip-default.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-formatter",
+   "type": "registry:block",
+   "title": "Tooltip - Formatter",
+   "description": "Tooltip with custom formatter .",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-formatter",
+   "status": "full",
+   "notes": "The formatter row uses w-[130px] instead of min-w-[130px]: the tooltip box does not grow to a child's min-width in Sciter (it sized to the text and the row overflowed). Dates for tick labels computed with getDay().",
+   "entry": "chart-tooltip-formatter.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-formatter/chart-tooltip-formatter.js",
+     "target": "{blocks}/chart-tooltip-formatter/chart-tooltip-formatter.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-icons",
+   "type": "registry:block",
+   "title": "Tooltip - Icons",
+   "description": "Tooltip with icons.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-icons",
+   "status": "full",
+   "notes": "Config icons are function components (`icon: () => <Icon name=\"footprints\" />`) instead of lucide-react components.",
+   "entry": "chart-tooltip-icons.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-icons/chart-tooltip-icons.js",
+     "target": "{blocks}/chart-tooltip-icons/chart-tooltip-icons.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-indicator-line",
+   "type": "registry:block",
+   "title": "Tooltip - Line Indicator",
+   "description": "Tooltip with line indicator.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-indicator-line",
+   "status": "full",
+   "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay().",
+   "entry": "chart-tooltip-indicator-line.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-indicator-line/chart-tooltip-indicator-line.js",
+     "target": "{blocks}/chart-tooltip-indicator-line/chart-tooltip-indicator-line.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-indicator-none",
+   "type": "registry:block",
+   "title": "Tooltip - No Indicator",
+   "description": "Tooltip with no indicator.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-indicator-none",
+   "status": "full",
+   "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay().",
+   "entry": "chart-tooltip-indicator-none.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-indicator-none/chart-tooltip-indicator-none.js",
+     "target": "{blocks}/chart-tooltip-indicator-none/chart-tooltip-indicator-none.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-label-custom",
+   "type": "registry:block",
+   "title": "Tooltip - Custom label",
+   "description": "Tooltip with custom label from chartConfig.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-label-custom",
+   "status": "full",
+   "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay().",
+   "entry": "chart-tooltip-label-custom.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-label-custom/chart-tooltip-label-custom.js",
+     "target": "{blocks}/chart-tooltip-label-custom/chart-tooltip-label-custom.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-label-formatter",
+   "type": "registry:block",
+   "title": "Tooltip - Label Formatter",
+   "description": "Tooltip with label formatter.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-label-formatter",
+   "status": "full",
+   "notes": "Dates are formatted by hand (no Intl/toLocaleDateString in Sciter's QuickJS).",
+   "entry": "chart-tooltip-label-formatter.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-label-formatter/chart-tooltip-label-formatter.js",
+     "target": "{blocks}/chart-tooltip-label-formatter/chart-tooltip-label-formatter.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "chart-tooltip-label-none",
+   "type": "registry:block",
+   "title": "Tooltip - No Label",
+   "description": "Tooltip with no label.",
+   "categories": [
+    "charts",
+    "chart-tooltip"
+   ],
+   "shadcn": "chart-tooltip-label-none",
+   "status": "full",
+   "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay().",
+   "entry": "chart-tooltip-label-none.js",
+   "files": [
+    {
+     "path": "blocks/chart-tooltip-label-none/chart-tooltip-label-none.js",
+     "target": "{blocks}/chart-tooltip-label-none/chart-tooltip-label-none.js"
+    }
+   ],
+   "registryDependencies": [
+    "cartesian-chart",
+    "card",
+    "chart"
+   ]
+  },
+  {
+   "name": "dashboard-01",
+   "type": "registry:block",
+   "title": "Dashboard 01",
+   "description": "A dashboard with sidebar, charts and data table.",
+   "categories": [
+    "dashboard"
+   ],
+   "shadcn": "dashboard-01",
+   "status": "full",
+   "notes": "The page fills its container (h-full): the provider is relative, the inset sidebar container absolute (not fixed) and the inset scrolls. No container queries in Sciter: @container/main and @container/card breakpoints become window breakpoints (@xl/main → sm, @5xl/main and @[767px]/card and @4xl/main → xl, @[540px]/card → sm). The chart uses SciterCN's recharts-style AreaChart. The data table is a small built-in model instead of @tanstack/react-table + dnd-kit: click a column header to sort (asc → desc → off, an addition), row selection with a select-all checkbox, column visibility menu, pagination with rows-per-page, tabs (select below xl); rows reorder by dragging the grip (while unsorted). Cell inputs save (toast) on Enter. Dates are formatted without Intl. No avatar image. aspect-video placeholders use height: width(56.25%).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/dashboard-01/data-table.js",
+     "target": "{blocks}/dashboard-01/data-table.js"
+    },
+    {
+     "path": "blocks/dashboard-01/app-sidebar.js",
+     "target": "{blocks}/dashboard-01/app-sidebar.js"
+    },
+    {
+     "path": "blocks/dashboard-01/section-cards.js",
+     "target": "{blocks}/dashboard-01/section-cards.js"
+    },
+    {
+     "path": "blocks/dashboard-01/page.js",
+     "target": "{blocks}/dashboard-01/page.js"
+    },
+    {
+     "path": "blocks/dashboard-01/site-header.js",
+     "target": "{blocks}/dashboard-01/site-header.js"
+    },
+    {
+     "path": "blocks/dashboard-01/nav-main.js",
+     "target": "{blocks}/dashboard-01/nav-main.js"
+    },
+    {
+     "path": "blocks/dashboard-01/chart-area-interactive.js",
+     "target": "{blocks}/dashboard-01/chart-area-interactive.js"
+    },
+    {
+     "path": "blocks/dashboard-01/nav-user.js",
+     "target": "{blocks}/dashboard-01/nav-user.js"
+    },
+    {
+     "path": "blocks/dashboard-01/data.js",
+     "target": "{blocks}/dashboard-01/data.js"
+    },
+    {
+     "path": "blocks/dashboard-01/nav-secondary.js",
+     "target": "{blocks}/dashboard-01/nav-secondary.js"
+    },
+    {
+     "path": "blocks/dashboard-01/nav-documents.js",
+     "target": "{blocks}/dashboard-01/nav-documents.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "badge",
+    "button",
+    "chart",
+    "recharts",
+    "checkbox",
+    "drawer",
+    "dropdown-menu",
+    "input",
+    "label",
+    "select",
+    "separator",
+    "sonner",
+    "table",
+    "tabs",
+    "icons",
+    "sidebar",
+    "card",
+    "toggle-group",
+    "avatar"
+   ]
+  },
+  {
+   "name": "login-01",
+   "type": "registry:block",
+   "title": "Login 01",
+   "description": "A simple login form.",
+   "categories": [
+    "authentication",
+    "login"
+   ],
+   "shadcn": "login-01",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\").",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/login-01/page.js",
+     "target": "{blocks}/login-01/page.js"
+    },
+    {
+     "path": "blocks/login-01/login-form.js",
+     "target": "{blocks}/login-01/login-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "button",
+    "card",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "login-02",
+   "type": "registry:block",
+   "title": "Login 02",
+   "description": "A two column login page with a cover image.",
+   "categories": [
+    "authentication",
+    "login"
+   ],
+   "shadcn": "login-02",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\"). The cover image is an inline, theme-coloured SVG redraw of shadcn's placeholder.svg (no object-fit/filters in Sciter).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/login-02/page.js",
+     "target": "{blocks}/login-02/page.js"
+    },
+    {
+     "path": "blocks/login-02/login-form.js",
+     "target": "{blocks}/login-02/login-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "utils",
+    "button",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "login-03",
+   "type": "registry:block",
+   "title": "Login 03",
+   "description": "A login page with a muted background color.",
+   "categories": [
+    "authentication",
+    "login"
+   ],
+   "shadcn": "login-03",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\").",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/login-03/page.js",
+     "target": "{blocks}/login-03/page.js"
+    },
+    {
+     "path": "blocks/login-03/login-form.js",
+     "target": "{blocks}/login-03/login-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "utils",
+    "button",
+    "card",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "login-04",
+   "type": "registry:block",
+   "title": "Login 04",
+   "description": "A login page with form and image.",
+   "categories": [
+    "authentication",
+    "login"
+   ],
+   "shadcn": "login-04",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\"). The cover image is an inline, theme-coloured SVG redraw of shadcn's placeholder.svg (no object-fit/filters in Sciter).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/login-04/page.js",
+     "target": "{blocks}/login-04/page.js"
+    },
+    {
+     "path": "blocks/login-04/login-form.js",
+     "target": "{blocks}/login-04/login-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "button",
+    "card",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "login-05",
+   "type": "registry:block",
+   "title": "Login 05",
+   "description": "A simple email-only login page.",
+   "categories": [
+    "authentication",
+    "login"
+   ],
+   "shadcn": "login-05",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\").",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/login-05/page.js",
+     "target": "{blocks}/login-05/page.js"
+    },
+    {
+     "path": "blocks/login-05/login-form.js",
+     "target": "{blocks}/login-05/login-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons",
+    "button",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "preview",
+   "type": "registry:block",
+   "title": "Preview",
+   "description": "A showcase page of ~30 cards: charts, forms, empty states, settings and dashboards.",
+   "categories": [],
+   "shadcn": "preview",
+   "status": "full",
+   "notes": "Layout: shadcn's fixed 3000px 7-column grid becomes seven 380px flex columns in a wrapping row (3 side by side at 1280px, 1 at 700px; 24px gaps instead of 40px). assign-issue and bar-visualizer exist in shadcn's cards folder but are not on its page; they are included here (columns 3 and 7). UIElements appears once (shadcn swaps its column at md). No network images: avatars show initials, the Observability photo is a muted 16:9 placeholder. Style Overview / Typography / Bar chart read the design-system URL params in shadcn; here they show the defaults (Nova, Inter, rounded bars). Live Waveform: no microphone/Web Audio in Sciter, so 'listening' is a simulated signal drawn as SVG bars (shadcn: canvas); Bar Visualizer runs demo mode only. Style Overview swatches are two flex rows (aspect-square grid cells collapse). Invoice: Item column is w-[*] (Sciter table auto layout left it too narrow). Weekly fitness bars use px heights. Activate Agent: circle-check icon with fill is drawn as a primary round badge + check; item content uses w-[*] and the title line-clamp-none so text wraps. Charts with h-* get aspect-auto (ChartContainer's aspect emulation otherwise overrides the height). Native selects in Feedback/Profile are w-full. File Upload uses the 'upload' icon (lucide cloud-upload path does not render in Sciter). Intl.NumberFormat/toLocaleString replaced with a manual formatter. Dialog/AlertDialog/Dropdown triggers use child buttons instead of Base UI render props. Assign Issue chips box stays content-width.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/preview/shipping-address.js",
+     "target": "{blocks}/preview/shipping-address.js"
+    },
+    {
+     "path": "blocks/preview/github-profile.js",
+     "target": "{blocks}/preview/github-profile.js"
+    },
+    {
+     "path": "blocks/preview/visitors.js",
+     "target": "{blocks}/preview/visitors.js"
+    },
+    {
+     "path": "blocks/preview/book-appointment.js",
+     "target": "{blocks}/preview/book-appointment.js"
+    },
+    {
+     "path": "blocks/preview/activate-agent-dialog.js",
+     "target": "{blocks}/preview/activate-agent-dialog.js"
+    },
+    {
+     "path": "blocks/preview/usage-card.js",
+     "target": "{blocks}/preview/usage-card.js"
+    },
+    {
+     "path": "blocks/preview/pie-chart-card.js",
+     "target": "{blocks}/preview/pie-chart-card.js"
+    },
+    {
+     "path": "blocks/preview/page.js",
+     "target": "{blocks}/preview/page.js"
+    },
+    {
+     "path": "blocks/preview/contributors.js",
+     "target": "{blocks}/preview/contributors.js"
+    },
+    {
+     "path": "blocks/preview/skeleton-loading.js",
+     "target": "{blocks}/preview/skeleton-loading.js"
+    },
+    {
+     "path": "blocks/preview/shortcuts.js",
+     "target": "{blocks}/preview/shortcuts.js"
+    },
+    {
+     "path": "blocks/preview/no-team-members.js",
+     "target": "{blocks}/preview/no-team-members.js"
+    },
+    {
+     "path": "blocks/preview/codespaces-card.js",
+     "target": "{blocks}/preview/codespaces-card.js"
+    },
+    {
+     "path": "blocks/preview/file-upload.js",
+     "target": "{blocks}/preview/file-upload.js"
+    },
+    {
+     "path": "blocks/preview/assign-issue.js",
+     "target": "{blocks}/preview/assign-issue.js"
+    },
+    {
+     "path": "blocks/preview/not-found.js",
+     "target": "{blocks}/preview/not-found.js"
+    },
+    {
+     "path": "blocks/preview/ui-elements.js",
+     "target": "{blocks}/preview/ui-elements.js"
+    },
+    {
+     "path": "blocks/preview/bar-visualizer.js",
+     "target": "{blocks}/preview/bar-visualizer.js"
+    },
+    {
+     "path": "blocks/preview/analytics-card.js",
+     "target": "{blocks}/preview/analytics-card.js"
+    },
+    {
+     "path": "blocks/preview/invoice.js",
+     "target": "{blocks}/preview/invoice.js"
+    },
+    {
+     "path": "blocks/preview/report-bug.js",
+     "target": "{blocks}/preview/report-bug.js"
+    },
+    {
+     "path": "blocks/preview/icon-preview-grid.js",
+     "target": "{blocks}/preview/icon-preview-grid.js"
+    },
+    {
+     "path": "blocks/preview/invite-team.js",
+     "target": "{blocks}/preview/invite-team.js"
+    },
+    {
+     "path": "blocks/preview/typography-specimen.js",
+     "target": "{blocks}/preview/typography-specimen.js"
+    },
+    {
+     "path": "blocks/preview/anomaly-alert.js",
+     "target": "{blocks}/preview/anomaly-alert.js"
+    },
+    {
+     "path": "blocks/preview/weekly-fitness-summary.js",
+     "target": "{blocks}/preview/weekly-fitness-summary.js"
+    },
+    {
+     "path": "blocks/preview/sleep-report.js",
+     "target": "{blocks}/preview/sleep-report.js"
+    },
+    {
+     "path": "blocks/preview/bar-chart-card.js",
+     "target": "{blocks}/preview/bar-chart-card.js"
+    },
+    {
+     "path": "blocks/preview/contributions-activity.js",
+     "target": "{blocks}/preview/contributions-activity.js"
+    },
+    {
+     "path": "blocks/preview/observability-card.js",
+     "target": "{blocks}/preview/observability-card.js"
+    },
+    {
+     "path": "blocks/preview/environment-variables.js",
+     "target": "{blocks}/preview/environment-variables.js"
+    },
+    {
+     "path": "blocks/preview/style-overview.js",
+     "target": "{blocks}/preview/style-overview.js"
+    },
+    {
+     "path": "blocks/preview/feedback-form.js",
+     "target": "{blocks}/preview/feedback-form.js"
+    },
+    {
+     "path": "blocks/preview/live-waveform.js",
+     "target": "{blocks}/preview/live-waveform.js"
+    }
+   ],
+   "registryDependencies": [
+    "button",
+    "card",
+    "checkbox",
+    "field",
+    "input",
+    "select",
+    "native-select",
+    "textarea",
+    "recharts",
+    "badge",
+    "chart",
+    "alert",
+    "toggle-group",
+    "icons",
+    "item",
+    "progress",
+    "avatar",
+    "skeleton",
+    "kbd",
+    "empty",
+    "utils",
+    "dropdown-menu",
+    "input-group",
+    "separator",
+    "spinner",
+    "tabs",
+    "tooltip",
+    "combobox",
+    "alert-dialog",
+    "button-group",
+    "radio-group",
+    "slider",
+    "switch",
+    "table",
+    "dialog"
+   ]
+  },
+  {
+   "name": "preview-02",
+   "type": "registry:block",
+   "title": "Preview 02",
+   "description": "A showcase page of finance, music and smart-home cards.",
+   "categories": [],
+   "shadcn": "preview-02",
+   "status": "full",
+   "notes": "Layout: shadcn's fixed 3000px 7-column grid (one col-span-2 column) becomes 380px flex columns in a wrapping row (the double column is 784px from md up, its pair rows 376px; 2 columns fit at 1280px, 1 at 700px). album-card and catalog-toolbar are ported but, like shadcn, not placed on the page. react-qr-code is replaced by a decorative deterministic SVG pattern (not scannable). No network images: cover art / album art are muted placeholders. Card grids (savings-targets pair, sidebar-nav pair, card-overview, radio cards, two-field rows) are flex rows (Sciter grids can collapse); sidebar-nav cards are 176px wide with Sidebar h-auto and SidebarContent flex-none (h-full/overflow-auto chain collapsed to 0). Muted summary Items that are flex-col items-stretch use [&>*]:w-full and ItemContent flex-none instead (SciterWind maps items-stretch to child height:* even in a column, and flex-1 in a column to height:*, which made them very tall). Row ItemContents get w-[*] so text wraps beside the icon (flex-wrap items otherwise dropped to a new line). Claimable Balance header is flex-col (grid header overlapped the badge). Cover Art upload opens Window.this.selectFile instead of a hidden file input. Roller shade height is in px. Base UI render props → child triggers; indeterminate → checked=\"indeterminate\".",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/preview-02/notification-settings.js",
+     "target": "{blocks}/preview-02/notification-settings.js"
+    },
+    {
+     "path": "blocks/preview-02/social-links.js",
+     "target": "{blocks}/preview-02/social-links.js"
+    },
+    {
+     "path": "blocks/preview-02/payout-threshold.js",
+     "target": "{blocks}/preview-02/payout-threshold.js"
+    },
+    {
+     "path": "blocks/preview-02/qr-connect.js",
+     "target": "{blocks}/preview-02/qr-connect.js"
+    },
+    {
+     "path": "blocks/preview-02/kitchen-island.js",
+     "target": "{blocks}/preview-02/kitchen-island.js"
+    },
+    {
+     "path": "blocks/preview-02/loading-card.js",
+     "target": "{blocks}/preview-02/loading-card.js"
+    },
+    {
+     "path": "blocks/preview-02/release-catalog.js",
+     "target": "{blocks}/preview-02/release-catalog.js"
+    },
+    {
+     "path": "blocks/preview-02/empty-explore-catalog.js",
+     "target": "{blocks}/preview-02/empty-explore-catalog.js"
+    },
+    {
+     "path": "blocks/preview-02/sidebar-nav.js",
+     "target": "{blocks}/preview-02/sidebar-nav.js"
+    },
+    {
+     "path": "blocks/preview-02/front-door.js",
+     "target": "{blocks}/preview-02/front-door.js"
+    },
+    {
+     "path": "blocks/preview-02/page.js",
+     "target": "{blocks}/preview-02/page.js"
+    },
+    {
+     "path": "blocks/preview-02/preferences.js",
+     "target": "{blocks}/preview-02/preferences.js"
+    },
+    {
+     "path": "blocks/preview-02/upcoming-payments.js",
+     "target": "{blocks}/preview-02/upcoming-payments.js"
+    },
+    {
+     "path": "blocks/preview-02/new-milestone.js",
+     "target": "{blocks}/preview-02/new-milestone.js"
+    },
+    {
+     "path": "blocks/preview-02/index-investing.js",
+     "target": "{blocks}/preview-02/index-investing.js"
+    },
+    {
+     "path": "blocks/preview-02/account-access.js",
+     "target": "{blocks}/preview-02/account-access.js"
+    },
+    {
+     "path": "blocks/preview-02/stock-performance.js",
+     "target": "{blocks}/preview-02/stock-performance.js"
+    },
+    {
+     "path": "blocks/preview-02/power-usage.js",
+     "target": "{blocks}/preview-02/power-usage.js"
+    },
+    {
+     "path": "blocks/preview-02/payments.js",
+     "target": "{blocks}/preview-02/payments.js"
+    },
+    {
+     "path": "blocks/preview-02/roller-shades.js",
+     "target": "{blocks}/preview-02/roller-shades.js"
+    },
+    {
+     "path": "blocks/preview-02/faq.js",
+     "target": "{blocks}/preview-02/faq.js"
+    },
+    {
+     "path": "blocks/preview-02/dividend-income.js",
+     "target": "{blocks}/preview-02/dividend-income.js"
+    },
+    {
+     "path": "blocks/preview-02/cover-art.js",
+     "target": "{blocks}/preview-02/cover-art.js"
+    },
+    {
+     "path": "blocks/preview-02/recent-transactions.js",
+     "target": "{blocks}/preview-02/recent-transactions.js"
+    },
+    {
+     "path": "blocks/preview-02/catalog-toolbar.js",
+     "target": "{blocks}/preview-02/catalog-toolbar.js"
+    },
+    {
+     "path": "blocks/preview-02/savings-progress.js",
+     "target": "{blocks}/preview-02/savings-progress.js"
+    },
+    {
+     "path": "blocks/preview-02/card-overview.js",
+     "target": "{blocks}/preview-02/card-overview.js"
+    },
+    {
+     "path": "blocks/preview-02/receiving-method.js",
+     "target": "{blocks}/preview-02/receiving-method.js"
+    },
+    {
+     "path": "blocks/preview-02/savings-targets.js",
+     "target": "{blocks}/preview-02/savings-targets.js"
+    },
+    {
+     "path": "blocks/preview-02/transfer-funds.js",
+     "target": "{blocks}/preview-02/transfer-funds.js"
+    },
+    {
+     "path": "blocks/preview-02/empty-distribute-track.js",
+     "target": "{blocks}/preview-02/empty-distribute-track.js"
+    },
+    {
+     "path": "blocks/preview-02/empty-connect-bank.js",
+     "target": "{blocks}/preview-02/empty-connect-bank.js"
+    },
+    {
+     "path": "blocks/preview-02/claimable-balance.js",
+     "target": "{blocks}/preview-02/claimable-balance.js"
+    },
+    {
+     "path": "blocks/preview-02/syncing-state.js",
+     "target": "{blocks}/preview-02/syncing-state.js"
+    },
+    {
+     "path": "blocks/preview-02/contribution-history.js",
+     "target": "{blocks}/preview-02/contribution-history.js"
+    },
+    {
+     "path": "blocks/preview-02/album-card.js",
+     "target": "{blocks}/preview-02/album-card.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "button",
+    "card",
+    "checkbox",
+    "field",
+    "icons",
+    "input-group",
+    "select",
+    "slider",
+    "textarea",
+    "item",
+    "switch",
+    "toggle-group",
+    "skeleton",
+    "badge",
+    "empty",
+    "sidebar",
+    "calendar",
+    "input",
+    "chart",
+    "recharts",
+    "combobox",
+    "separator",
+    "progress",
+    "breadcrumb",
+    "dropdown-menu",
+    "accordion",
+    "tabs",
+    "label",
+    "table",
+    "radio-group",
+    "native-select",
+    "spinner"
+   ]
+  },
+  {
+   "name": "preview-03",
+   "type": "registry:block",
+   "title": "Preview 03",
+   "description": "A placeholder preview page.",
+   "categories": [],
+   "shadcn": "preview-03",
+   "status": "full",
+   "notes": "shadcn's preview-03 is a placeholder (<div>Preview 03</div>); ported verbatim.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/preview-03/page.js",
+     "target": "{blocks}/preview-03/page.js"
+    }
+   ],
+   "registryDependencies": []
+  },
+  {
+   "name": "sidebar-01",
+   "type": "registry:block",
+   "title": "Sidebar 01",
+   "description": "A simple sidebar with navigation grouped by section.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-01",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%). Base UI render={<a/>} becomes asChild. The version DropdownMenu root gets block! w-full (it renders an inline-block span).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-01/version-switcher.js",
+     "target": "{blocks}/sidebar-01/version-switcher.js"
+    },
+    {
+     "path": "blocks/sidebar-01/app-sidebar.js",
+     "target": "{blocks}/sidebar-01/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-01/page.js",
+     "target": "{blocks}/sidebar-01/page.js"
+    },
+    {
+     "path": "blocks/sidebar-01/search-form.js",
+     "target": "{blocks}/sidebar-01/search-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons",
+    "dropdown-menu",
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "label"
+   ]
+  },
+  {
+   "name": "sidebar-02",
+   "type": "registry:block",
+   "title": "Sidebar 02",
+   "description": "A sidebar with collapsible sections.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-02",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. Group labels render as <button> triggers (SidebarGroupLabel asChild; Sciter does not reliably post click on a div), so the label text sits about 2px further right. Collapsibles are built in a function component so their class survives the mobile sheet re-mount.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-02/version-switcher.js",
+     "target": "{blocks}/sidebar-02/version-switcher.js"
+    },
+    {
+     "path": "blocks/sidebar-02/app-sidebar.js",
+     "target": "{blocks}/sidebar-02/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-02/page.js",
+     "target": "{blocks}/sidebar-02/page.js"
+    },
+    {
+     "path": "blocks/sidebar-02/search-form.js",
+     "target": "{blocks}/sidebar-02/search-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons",
+    "dropdown-menu",
+    "sidebar",
+    "collapsible",
+    "breadcrumb",
+    "separator",
+    "label"
+   ]
+  },
+  {
+   "name": "sidebar-03",
+   "type": "registry:block",
+   "title": "Sidebar 03",
+   "description": "A sidebar with submenus.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-03",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-03/app-sidebar.js",
+     "target": "{blocks}/sidebar-03/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-03/page.js",
+     "target": "{blocks}/sidebar-03/page.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "sidebar",
+    "breadcrumb",
+    "separator"
+   ]
+  },
+  {
+   "name": "sidebar-04",
+   "type": "registry:block",
+   "title": "Sidebar 04",
+   "description": "A floating sidebar with submenus.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-04",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-04/app-sidebar.js",
+     "target": "{blocks}/sidebar-04/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-04/page.js",
+     "target": "{blocks}/sidebar-04/page.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "sidebar",
+    "breadcrumb",
+    "separator"
+   ]
+  },
+  {
+   "name": "sidebar-05",
+   "type": "registry:block",
+   "title": "Sidebar 05",
+   "description": "A sidebar with collapsible submenus.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-05",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. Collapsibles are built in a function component so their class survives the mobile sheet re-mount.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-05/app-sidebar.js",
+     "target": "{blocks}/sidebar-05/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-05/page.js",
+     "target": "{blocks}/sidebar-05/page.js"
+    },
+    {
+     "path": "blocks/sidebar-05/search-form.js",
+     "target": "{blocks}/sidebar-05/search-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "collapsible",
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "utils",
+    "label"
+   ]
+  },
+  {
+   "name": "sidebar-06",
+   "type": "registry:block",
+   "title": "Sidebar 06",
+   "description": "A sidebar with submenus as dropdowns.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-06",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. NavMain is a class (useSidebar needs an element) and subscribes to the provider for isMobile. The opt-in email input is type=\"text\" (no editable type=\"email\" in Sciter). DropdownMenuItem render={<a/>} is a plain item.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-06/app-sidebar.js",
+     "target": "{blocks}/sidebar-06/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-06/page.js",
+     "target": "{blocks}/sidebar-06/page.js"
+    },
+    {
+     "path": "blocks/sidebar-06/nav-main.js",
+     "target": "{blocks}/sidebar-06/nav-main.js"
+    },
+    {
+     "path": "blocks/sidebar-06/sidebar-opt-in-form.js",
+     "target": "{blocks}/sidebar-06/sidebar-opt-in-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "utils",
+    "dropdown-menu",
+    "button",
+    "card"
+   ]
+  },
+  {
+   "name": "sidebar-07",
+   "type": "registry:block",
+   "title": "Sidebar 07",
+   "description": "A sidebar that collapses to icons.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-07",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. TeamSwitcher/NavProjects/NavUser are classes subscribing to the provider for isMobile. No network avatar: AvatarFallback \"CN\" shows. Project action DropdownMenu root is block! h-0 so its inline-block span does not add row height. CollapsibleContent is hidden in icon mode (Sciter keeps a whitespace line box otherwise).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-07/app-sidebar.js",
+     "target": "{blocks}/sidebar-07/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-07/page.js",
+     "target": "{blocks}/sidebar-07/page.js"
+    },
+    {
+     "path": "blocks/sidebar-07/nav-main.js",
+     "target": "{blocks}/sidebar-07/nav-main.js"
+    },
+    {
+     "path": "blocks/sidebar-07/nav-user.js",
+     "target": "{blocks}/sidebar-07/nav-user.js"
+    },
+    {
+     "path": "blocks/sidebar-07/team-switcher.js",
+     "target": "{blocks}/sidebar-07/team-switcher.js"
+    },
+    {
+     "path": "blocks/sidebar-07/nav-projects.js",
+     "target": "{blocks}/sidebar-07/nav-projects.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "collapsible",
+    "utils",
+    "avatar",
+    "dropdown-menu"
+   ]
+  },
+  {
+   "name": "sidebar-08",
+   "type": "registry:block",
+   "title": "Sidebar 08",
+   "description": "An inset sidebar with secondary navigation.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-08",
+   "status": "full",
+   "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. NavProjects/NavUser are classes subscribing to the provider for isMobile. No network avatar: AvatarFallback \"CN\" shows. Project action DropdownMenu root is block! h-0. CollapsibleContent is hidden in icon mode.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-08/app-sidebar.js",
+     "target": "{blocks}/sidebar-08/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-08/page.js",
+     "target": "{blocks}/sidebar-08/page.js"
+    },
+    {
+     "path": "blocks/sidebar-08/nav-main.js",
+     "target": "{blocks}/sidebar-08/nav-main.js"
+    },
+    {
+     "path": "blocks/sidebar-08/nav-user.js",
+     "target": "{blocks}/sidebar-08/nav-user.js"
+    },
+    {
+     "path": "blocks/sidebar-08/nav-projects.js",
+     "target": "{blocks}/sidebar-08/nav-projects.js"
+    },
+    {
+     "path": "blocks/sidebar-08/nav-secondary.js",
+     "target": "{blocks}/sidebar-08/nav-secondary.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "collapsible",
+    "utils",
+    "avatar",
+    "dropdown-menu"
+   ]
+  },
+  {
+   "name": "sidebar-09",
+   "type": "registry:block",
+   "title": "Sidebar 09",
+   "description": "Collapsible nested sidebars.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-09",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed). Sciter has no position: sticky, so the header stays on top because only the content below it scrolls. The nested collapsible=\"none\" sidebars add md:flex-col (a later display: flex resets the direction in Sciter). aspect-video h-12 boxes are plain h-12 boxes. The mail teaser drops line-clamp-2 (no line-clamp in Sciter) and is capped with a max height; whitespace-break-spaces is replaced by whitespace-pre-line. The second sidebar adds w-[*] (Sciter never shrinks its w-(--sidebar-width) flex item). No avatar image (no sample images). isMobile (menu side) comes from the window width; data-vertical:self-auto becomes self-center.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-09/app-sidebar.js",
+     "target": "{blocks}/sidebar-09/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-09/page.js",
+     "target": "{blocks}/sidebar-09/page.js"
+    },
+    {
+     "path": "blocks/sidebar-09/nav-user.js",
+     "target": "{blocks}/sidebar-09/nav-user.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "label",
+    "sidebar",
+    "switch",
+    "icons",
+    "breadcrumb",
+    "separator",
+    "avatar",
+    "dropdown-menu"
+   ]
+  },
+  {
+   "name": "sidebar-10",
+   "type": "registry:block",
+   "title": "Sidebar 10",
+   "description": "A sidebar in a popover.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-10",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed) and the inset scrolls. The actions popover opens on mount like shadcn's (a native popup window). isMobile (menu side) comes from the window width. data-vertical:self-auto becomes self-center (align-self: auto does not fall back to the parent's align-items in Sciter). Favorite items with a dropdown get flex flex-col (the menu root's inline-block span otherwise adds a text line); the workspace chevron action adds right-auto (left + right + width stretch the box in Sciter); the breadcrumb title adds whitespace-nowrap (line-clamp-1 is unsupported and the inline-flex item shrank to min-content).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-10/nav-favorites.js",
+     "target": "{blocks}/sidebar-10/nav-favorites.js"
+    },
+    {
+     "path": "blocks/sidebar-10/nav-workspaces.js",
+     "target": "{blocks}/sidebar-10/nav-workspaces.js"
+    },
+    {
+     "path": "blocks/sidebar-10/app-sidebar.js",
+     "target": "{blocks}/sidebar-10/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-10/page.js",
+     "target": "{blocks}/sidebar-10/page.js"
+    },
+    {
+     "path": "blocks/sidebar-10/nav-main.js",
+     "target": "{blocks}/sidebar-10/nav-main.js"
+    },
+    {
+     "path": "blocks/sidebar-10/team-switcher.js",
+     "target": "{blocks}/sidebar-10/team-switcher.js"
+    },
+    {
+     "path": "blocks/sidebar-10/nav-secondary.js",
+     "target": "{blocks}/sidebar-10/nav-secondary.js"
+    },
+    {
+     "path": "blocks/sidebar-10/nav-actions.js",
+     "target": "{blocks}/sidebar-10/nav-actions.js"
+    }
+   ],
+   "registryDependencies": [
+    "dropdown-menu",
+    "sidebar",
+    "icons",
+    "collapsible",
+    "utils",
+    "breadcrumb",
+    "separator",
+    "button",
+    "popover"
+   ]
+  },
+  {
+   "name": "sidebar-11",
+   "type": "registry:block",
+   "title": "Sidebar 11",
+   "description": "A sidebar with a collapsible file tree.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-11",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed) and the inset scrolls. aspect-video boxes use height: width(56.25%). SciterCN marks the active button with a valueless data-active, so the file tree adds data-active:bg-transparent next to shadcn's data-[active=true]:bg-transparent.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-11/app-sidebar.js",
+     "target": "{blocks}/sidebar-11/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-11/page.js",
+     "target": "{blocks}/sidebar-11/page.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "collapsible",
+    "sidebar",
+    "icons",
+    "breadcrumb",
+    "separator"
+   ]
+  },
+  {
+   "name": "sidebar-12",
+   "type": "registry:block",
+   "title": "Sidebar 12",
+   "description": "A sidebar with a calendar.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-12",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed). Sciter has no position: sticky, so the header stays put because only the content below it scrolls. aspect-square boxes use height: width(100%). No avatar image (no network/sample images): the avatar shows its fallback. data-vertical:self-auto becomes self-center (align-self: auto does not fall back to the parent's align-items in Sciter).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-12/app-sidebar.js",
+     "target": "{blocks}/sidebar-12/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-12/page.js",
+     "target": "{blocks}/sidebar-12/page.js"
+    },
+    {
+     "path": "blocks/sidebar-12/date-picker.js",
+     "target": "{blocks}/sidebar-12/date-picker.js"
+    },
+    {
+     "path": "blocks/sidebar-12/nav-user.js",
+     "target": "{blocks}/sidebar-12/nav-user.js"
+    },
+    {
+     "path": "blocks/sidebar-12/calendars.js",
+     "target": "{blocks}/sidebar-12/calendars.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "sidebar",
+    "icons",
+    "breadcrumb",
+    "separator",
+    "calendar",
+    "avatar",
+    "dropdown-menu",
+    "collapsible"
+   ]
+  },
+  {
+   "name": "sidebar-13",
+   "type": "registry:block",
+   "title": "Sidebar 13",
+   "description": "A sidebar in a dialog.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-13",
+   "status": "full",
+   "notes": "The page fills its container (h-full instead of h-svh). The dialog is an in-window layer and opens on mount like shadcn's (useState(true)). The nav sidebar adds md:flex-col (a later display: flex resets the direction in Sciter). aspect-video boxes use height: width(56.25%).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-13/page.js",
+     "target": "{blocks}/sidebar-13/page.js"
+    },
+    {
+     "path": "blocks/sidebar-13/settings-dialog.js",
+     "target": "{blocks}/sidebar-13/settings-dialog.js"
+    }
+   ],
+   "registryDependencies": [
+    "breadcrumb",
+    "button",
+    "dialog",
+    "sidebar",
+    "icons"
+   ]
+  },
+  {
+   "name": "sidebar-14",
+   "type": "registry:block",
+   "title": "Sidebar 14",
+   "description": "A sidebar on the right.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-14",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative and the sidebar container absolute (not fixed), and the inset scrolls. aspect-video boxes use height: width(56.25%).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-14/app-sidebar.js",
+     "target": "{blocks}/sidebar-14/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-14/page.js",
+     "target": "{blocks}/sidebar-14/page.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "sidebar",
+    "breadcrumb"
+   ]
+  },
+  {
+   "name": "sidebar-15",
+   "type": "registry:block",
+   "title": "Sidebar 15",
+   "description": "A left and right sidebar.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-15",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the left sidebar container absolute (not fixed) and the right sidebar h-full instead of sticky h-svh. Sciter has no position: sticky, so the header stays on top because only the content below it scrolls. The actions popover of sidebar-10 is not part of this block. No avatar image (no sample images): the avatar shows its fallback. isMobile (menu side) comes from the window width. Favorite items with a dropdown get flex flex-col; the workspace chevron action adds right-auto; the breadcrumb title adds whitespace-nowrap; the right sidebar adds lg:flex-col (a later display: flex resets the direction in Sciter).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-15/nav-favorites.js",
+     "target": "{blocks}/sidebar-15/nav-favorites.js"
+    },
+    {
+     "path": "blocks/sidebar-15/nav-workspaces.js",
+     "target": "{blocks}/sidebar-15/nav-workspaces.js"
+    },
+    {
+     "path": "blocks/sidebar-15/page.js",
+     "target": "{blocks}/sidebar-15/page.js"
+    },
+    {
+     "path": "blocks/sidebar-15/date-picker.js",
+     "target": "{blocks}/sidebar-15/date-picker.js"
+    },
+    {
+     "path": "blocks/sidebar-15/nav-main.js",
+     "target": "{blocks}/sidebar-15/nav-main.js"
+    },
+    {
+     "path": "blocks/sidebar-15/nav-user.js",
+     "target": "{blocks}/sidebar-15/nav-user.js"
+    },
+    {
+     "path": "blocks/sidebar-15/sidebar-left.js",
+     "target": "{blocks}/sidebar-15/sidebar-left.js"
+    },
+    {
+     "path": "blocks/sidebar-15/calendars.js",
+     "target": "{blocks}/sidebar-15/calendars.js"
+    },
+    {
+     "path": "blocks/sidebar-15/team-switcher.js",
+     "target": "{blocks}/sidebar-15/team-switcher.js"
+    },
+    {
+     "path": "blocks/sidebar-15/nav-secondary.js",
+     "target": "{blocks}/sidebar-15/nav-secondary.js"
+    },
+    {
+     "path": "blocks/sidebar-15/sidebar-right.js",
+     "target": "{blocks}/sidebar-15/sidebar-right.js"
+    }
+   ],
+   "registryDependencies": [
+    "dropdown-menu",
+    "sidebar",
+    "icons",
+    "collapsible",
+    "breadcrumb",
+    "separator",
+    "calendar",
+    "avatar",
+    "utils"
+   ]
+  },
+  {
+   "name": "sidebar-16",
+   "type": "registry:block",
+   "title": "Sidebar 16",
+   "description": "A sidebar with a sticky site header.",
+   "categories": [
+    "sidebar",
+    "dashboard"
+   ],
+   "shadcn": "sidebar-16",
+   "status": "full",
+   "notes": "The page fills its container (h-full) instead of the window. The sidebar container is absolute inside the row below the header (top-0 h-full instead of fixed top-(--header-height) h-[calc(100svh-var(--header-height))]), and only the inset scrolls, so the header stays on top without position: sticky. The header's toggle button is a sidebar trigger (data-sidebar=trigger) instead of calling useSidebar().toggleSidebar. No avatar image (no sample images). aspect-video boxes use height: width(56.25%). data-vertical:self-auto becomes self-center. The search form is max-sm:w-full and from sm up absolutely pinned right (sm:absolute sm:top-3 sm:right-4 sm:w-56) instead of w-full sm:ml-auto sm:w-auto: next to the breadcrumb any spring in that row made the window grow. Project items with a dropdown get flex flex-col.",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/sidebar-16/app-sidebar.js",
+     "target": "{blocks}/sidebar-16/app-sidebar.js"
+    },
+    {
+     "path": "blocks/sidebar-16/page.js",
+     "target": "{blocks}/sidebar-16/page.js"
+    },
+    {
+     "path": "blocks/sidebar-16/site-header.js",
+     "target": "{blocks}/sidebar-16/site-header.js"
+    },
+    {
+     "path": "blocks/sidebar-16/nav-main.js",
+     "target": "{blocks}/sidebar-16/nav-main.js"
+    },
+    {
+     "path": "blocks/sidebar-16/search-form.js",
+     "target": "{blocks}/sidebar-16/search-form.js"
+    },
+    {
+     "path": "blocks/sidebar-16/nav-user.js",
+     "target": "{blocks}/sidebar-16/nav-user.js"
+    },
+    {
+     "path": "blocks/sidebar-16/nav-projects.js",
+     "target": "{blocks}/sidebar-16/nav-projects.js"
+    },
+    {
+     "path": "blocks/sidebar-16/nav-secondary.js",
+     "target": "{blocks}/sidebar-16/nav-secondary.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "sidebar",
+    "icons",
+    "breadcrumb",
+    "button",
+    "separator",
+    "collapsible",
+    "label",
+    "avatar",
+    "dropdown-menu"
+   ]
+  },
+  {
+   "name": "signup-01",
+   "type": "registry:block",
+   "title": "Signup 01",
+   "description": "A simple signup form.",
+   "categories": [
+    "authentication",
+    "signup"
+   ],
+   "shadcn": "signup-01",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\").",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/signup-01/page.js",
+     "target": "{blocks}/signup-01/page.js"
+    },
+    {
+     "path": "blocks/signup-01/signup-form.js",
+     "target": "{blocks}/signup-01/signup-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "button",
+    "card",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "signup-02",
+   "type": "registry:block",
+   "title": "Signup 02",
+   "description": "A two column signup page with a cover image.",
+   "categories": [
+    "authentication",
+    "signup"
+   ],
+   "shadcn": "signup-02",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\"). The cover image is an inline, theme-coloured SVG redraw of shadcn's placeholder.svg (no object-fit/filters in Sciter).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/signup-02/page.js",
+     "target": "{blocks}/signup-02/page.js"
+    },
+    {
+     "path": "blocks/signup-02/signup-form.js",
+     "target": "{blocks}/signup-02/signup-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "utils",
+    "button",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "signup-03",
+   "type": "registry:block",
+   "title": "Signup 03",
+   "description": "A signup page with a muted background color.",
+   "categories": [
+    "authentication",
+    "signup"
+   ],
+   "shadcn": "signup-03",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\").",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/signup-03/page.js",
+     "target": "{blocks}/signup-03/page.js"
+    },
+    {
+     "path": "blocks/signup-03/signup-form.js",
+     "target": "{blocks}/signup-03/signup-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "icons",
+    "utils",
+    "button",
+    "card",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "signup-04",
+   "type": "registry:block",
+   "title": "Signup 04",
+   "description": "A signup page with form and image.",
+   "categories": [
+    "authentication",
+    "signup"
+   ],
+   "shadcn": "signup-04",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\"). The cover image is an inline, theme-coloured SVG redraw of shadcn's placeholder.svg (no object-fit/filters in Sciter).",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/signup-04/page.js",
+     "target": "{blocks}/signup-04/page.js"
+    },
+    {
+     "path": "blocks/signup-04/signup-form.js",
+     "target": "{blocks}/signup-04/signup-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "button",
+    "card",
+    "field",
+    "input"
+   ]
+  },
+  {
+   "name": "signup-05",
+   "type": "registry:block",
+   "title": "Signup 05",
+   "description": "A simple signup form with social providers.",
+   "categories": [
+    "authentication",
+    "signup"
+   ],
+   "shadcn": "signup-05",
+   "status": "full",
+   "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\").",
+   "entry": "page.js",
+   "files": [
+    {
+     "path": "blocks/signup-05/page.js",
+     "target": "{blocks}/signup-05/page.js"
+    },
+    {
+     "path": "blocks/signup-05/signup-form.js",
+     "target": "{blocks}/signup-05/signup-form.js"
+    }
+   ],
+   "registryDependencies": [
+    "utils",
+    "icons",
+    "button",
+    "field",
+    "input"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Horizontal",
+ "description": "A horizontal bar chart",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-horizontal.js",
+ "notes": ""
+}

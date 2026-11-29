@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - No Indicator",
+ "description": "Tooltip with no indicator.",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-indicator-none.js",
+ "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay()."
+}

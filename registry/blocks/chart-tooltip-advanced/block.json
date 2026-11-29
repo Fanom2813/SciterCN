@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - Advanced",
+ "description": "Tooltip with custom formatter and total.",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-advanced.js",
+ "notes": "The formatter returns an array of children instead of a fragment (Reactor has no <></> shorthand in this setup); `className` is `class`."
+}

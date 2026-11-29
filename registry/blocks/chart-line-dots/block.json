@@ -1,0 +1,10 @@
+{
+ "title": "Line Chart - Dots",
+ "description": "A line chart with dots",
+ "categories": [
+  "charts",
+  "chart-line"
+ ],
+ "entry": "chart-line-dots.js",
+ "notes": ""
+}

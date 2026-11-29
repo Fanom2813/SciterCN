@@ -1,0 +1,10 @@
+{
+ "title": "Area Chart - Gradient",
+ "description": "An area chart with gradient fill",
+ "categories": [
+  "charts",
+  "chart-area"
+ ],
+ "entry": "chart-area-gradient.js",
+ "notes": ""
+}

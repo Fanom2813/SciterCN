@@ -1,0 +1,10 @@
+{
+ "title": "Area Chart - Legend",
+ "description": "An area chart with a legend",
+ "categories": [
+  "charts",
+  "chart-area"
+ ],
+ "entry": "chart-area-legend.js",
+ "notes": ""
+}

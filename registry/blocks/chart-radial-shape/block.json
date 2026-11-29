@@ -1,0 +1,9 @@
+{
+ "title": "Radial Chart - Shape",
+ "description": "A radial chart with a custom shape",
+ "categories": [
+  "charts",
+  "chart-radial"
+ ],
+ "entry": "chart-radial-shape.js"
+}

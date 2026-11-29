@@ -1,0 +1,9 @@
+{
+ "title": "Pie Chart - Separator None",
+ "description": "A pie chart with no separator",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-separator-none.js"
+}

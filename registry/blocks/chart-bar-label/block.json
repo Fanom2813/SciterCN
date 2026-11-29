@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Label",
+ "description": "A bar chart with a label",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-label.js",
+ "notes": ""
+}

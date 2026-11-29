@@ -1,0 +1,10 @@
+{
+ "title": "Signup 03",
+ "description": "A signup page with a muted background color.",
+ "categories": [
+  "authentication",
+  "signup"
+ ],
+ "entry": "page.js",
+ "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\")."
+}

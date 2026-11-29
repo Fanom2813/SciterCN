@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Multiple",
+ "description": "A multiple bar chart",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-multiple.js",
+ "notes": ""
+}

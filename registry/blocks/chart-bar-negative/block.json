@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Negative",
+ "description": "A bar chart with negative values",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-negative.js",
+ "notes": ""
+}

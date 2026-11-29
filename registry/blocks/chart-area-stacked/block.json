@@ -1,0 +1,10 @@
+{
+ "title": "Area Chart - Stacked",
+ "description": "A stacked area chart",
+ "categories": [
+  "charts",
+  "chart-area"
+ ],
+ "entry": "chart-area-stacked.js",
+ "notes": ""
+}

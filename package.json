@@ -1,0 +1,35 @@
+{
+  "name": "sciter-cn",
+  "version": "0.1.0",
+  "description": "shadcn/ui for Sciter: the component catalog, themes and CLI, built on SciterWind",
+  "type": "module",
+  "bin": {
+    "sciter-cn": "bin/sciter-cn.mjs"
+  },
+  "license": "MIT",
+  "scripts": {
+    "registry": "bun tools/build-registry.mjs",
+    "test": "bun test test/"
+  },
+  "devDependencies": {
+    "@fluentui/svg-icons": "^1.1.347",
+    "@fontsource/inter": "^5.3.0",
+    "@hugeicons/core-free-icons": "^4.4.0",
+    "@material-symbols/svg-400": "^0.49.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "@tabler/icons": "^3.53.0",
+    "bootstrap-icons": "^1.13.2",
+    "heroicons": "^2.2.0",
+    "iconoir": "^7.12.2",
+    "ionicons": "^8.1.1",
+    "lucide-static": "^1.84.0",
+    "mingcute_icon": "^2.9.72",
+    "postcss": "^8.5.34",
+    "postcss-selector-parser": "^7.2.1",
+    "remixicon": "^4.9.1",
+    "simple-icons": "^16.39.0"
+  },
+  "dependencies": {
+    "tailwind-merge": "^3.7.1"
+  }
+}

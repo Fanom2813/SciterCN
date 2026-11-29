@@ -1,0 +1,10 @@
+{
+ "title": "Login 05",
+ "description": "A simple email-only login page.",
+ "categories": [
+  "authentication",
+  "login"
+ ],
+ "entry": "page.js",
+ "notes": "Email inputs use type=\"text\" (Sciter has no editable type=\"email\")."
+}

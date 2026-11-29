@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Active",
+ "description": "A bar chart with an active bar",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-active.js",
+ "notes": "Bar's shape prop is supported by the SciterCN cartesian chart (called with the bar's geometry, index and payload)."
+}

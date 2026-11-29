@@ -1,0 +1,9 @@
+{
+ "title": "Radial Chart - Grid",
+ "description": "A radial chart with a grid",
+ "categories": [
+  "charts",
+  "chart-radial"
+ ],
+ "entry": "chart-radial-grid.js"
+}

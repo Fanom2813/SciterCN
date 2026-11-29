@@ -1,0 +1,10 @@
+{
+ "title": "Area Chart - Interactive",
+ "description": "An interactive area chart",
+ "categories": [
+  "charts",
+  "chart-area"
+ ],
+ "entry": "chart-area-interactive.js",
+ "notes": "Dates are formatted by hand (Sciter's toLocaleDateString ignores the format options). The component is a class to hold the selected range."
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Radial Chart - Label",
+ "description": "A radial chart with a label",
+ "categories": [
+  "charts",
+  "chart-radial"
+ ],
+ "entry": "chart-radial-label.js",
+ "notes": "mix-blend-luminosity is not supported by Sciter (ignored)."
+}

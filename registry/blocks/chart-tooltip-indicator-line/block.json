@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - Line Indicator",
+ "description": "Tooltip with line indicator.",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-indicator-line.js",
+ "notes": "Sciter: the tooltip is shown statically with defaultIndex={1}; `accessibilityLayer` is dropped; X-axis weekday labels are computed with getDay()."
+}

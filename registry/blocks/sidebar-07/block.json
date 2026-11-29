@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 07",
+ "description": "A sidebar that collapses to icons.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%); the header separator uses self-center (align-self:auto does not centre in Sciter). Base UI render={<X/>} becomes asChild / slot composition. TeamSwitcher/NavProjects/NavUser are classes subscribing to the provider for isMobile. No network avatar: AvatarFallback \"CN\" shows. Project action DropdownMenu root is block! h-0 so its inline-block span does not add row height. CollapsibleContent is hidden in icon mode (Sciter keeps a whitespace line box otherwise)."
+}

@@ -1,0 +1,9 @@
+{
+ "title": "Pie Chart",
+ "description": "A simple pie chart",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-simple.js"
+}

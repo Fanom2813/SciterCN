@@ -1,0 +1,10 @@
+{
+ "title": "Bar Chart - Stacked + Legend",
+ "description": "A stacked bar chart with a legend",
+ "categories": [
+  "charts",
+  "chart-bar"
+ ],
+ "entry": "chart-bar-stacked.js",
+ "notes": ""
+}

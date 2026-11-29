@@ -1,0 +1,9 @@
+{
+ "title": "Radial Chart - Text",
+ "description": "A radial chart with text",
+ "categories": [
+  "charts",
+  "chart-radial"
+ ],
+ "entry": "chart-radial-text.js"
+}

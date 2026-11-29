@@ -1,0 +1,10 @@
+{
+ "title": "Pie Chart - Legend",
+ "description": "A pie chart with a legend",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-legend.js",
+ "notes": "ChartLegend's className moves to ChartLegendContent's class (the legend wrapper is internal)."
+}

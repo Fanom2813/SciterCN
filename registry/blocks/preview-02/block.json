@@ -1,0 +1,7 @@
+{
+ "title": "Preview 02",
+ "description": "A showcase page of finance, music and smart-home cards.",
+ "categories": [],
+ "entry": "page.js",
+ "notes": "Layout: shadcn's fixed 3000px 7-column grid (one col-span-2 column) becomes 380px flex columns in a wrapping row (the double column is 784px from md up, its pair rows 376px; 2 columns fit at 1280px, 1 at 700px). album-card and catalog-toolbar are ported but, like shadcn, not placed on the page. react-qr-code is replaced by a decorative deterministic SVG pattern (not scannable). No network images: cover art / album art are muted placeholders. Card grids (savings-targets pair, sidebar-nav pair, card-overview, radio cards, two-field rows) are flex rows (Sciter grids can collapse); sidebar-nav cards are 176px wide with Sidebar h-auto and SidebarContent flex-none (h-full/overflow-auto chain collapsed to 0). Muted summary Items that are flex-col items-stretch use [&>*]:w-full and ItemContent flex-none instead (SciterWind maps items-stretch to child height:* even in a column, and flex-1 in a column to height:*, which made them very tall). Row ItemContents get w-[*] so text wraps beside the icon (flex-wrap items otherwise dropped to a new line). Claimable Balance header is flex-col (grid header overlapped the badge). Cover Art upload opens Window.this.selectFile instead of a hidden file input. Roller shade height is in px. Base UI render props → child triggers; indeterminate → checked=\"indeterminate\"."
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 14",
+ "description": "A sidebar on the right.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full) instead of the window: the provider is relative and the sidebar container absolute (not fixed), and the inset scrolls. aspect-video boxes use height: width(56.25%)."
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 01",
+ "description": "A simple sidebar with navigation grouped by section.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The provider fills its container (h-full) and the sidebar container is absolute rather than fixed, so the page works in a bounded box; the inset scrolls. aspect-video uses height: width(56.25%). Base UI render={<a/>} becomes asChild. The version DropdownMenu root gets block! w-full (it renders an inline-block span)."
+}

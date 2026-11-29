@@ -1,0 +1,10 @@
+{
+ "title": "Area Chart - Step",
+ "description": "A step area chart",
+ "categories": [
+  "charts",
+  "chart-area"
+ ],
+ "entry": "chart-area-step.js",
+ "notes": ""
+}

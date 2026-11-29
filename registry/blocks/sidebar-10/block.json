@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 10",
+ "description": "A sidebar in a popover.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed) and the inset scrolls. The actions popover opens on mount like shadcn's (a native popup window). isMobile (menu side) comes from the window width. data-vertical:self-auto becomes self-center (align-self: auto does not fall back to the parent's align-items in Sciter). Favorite items with a dropdown get flex flex-col (the menu root's inline-block span otherwise adds a text line); the workspace chevron action adds right-auto (left + right + width stretch the box in Sciter); the breadcrumb title adds whitespace-nowrap (line-clamp-1 is unsupported and the inline-flex item shrank to min-content)."
+}

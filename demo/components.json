@@ -1,0 +1,1300 @@
+{
+  "$schema": "https://sciter-cn.dev/schema.json",
+  "style": "nova",
+  "baseColor": "neutral",
+  "theme": "neutral",
+  "chartColor": "neutral",
+  "iconLibrary": "lucide",
+  "font": "inter",
+  "fontHeading": "inherit",
+  "radius": "default",
+  "menuAccent": "subtle",
+  "menuColor": "default",
+  "css": "sciterwind.css",
+  "output": "tw.css",
+  "fontsDir": "fonts",
+  "aliases": {
+    "components": "components",
+    "ui": "components/ui",
+    "blocks": "components/blocks",
+    "agent": "components/agent",
+    "charts": "components/charts",
+    "lib": "lib",
+    "hooks": "hooks"
+  },
+  "icons": [],
+  "installed": {
+    "tailwind-merge": {
+      "type": "registry:lib",
+      "files": {
+        "lib/tailwind-merge.js": "d689cf37ad8f"
+      }
+    },
+    "utils": {
+      "type": "registry:lib",
+      "files": {
+        "lib/utils.js": "84019734a5d8"
+      }
+    },
+    "primitives": {
+      "type": "registry:lib",
+      "files": {
+        "lib/primitives.js": "a84071e363c4"
+      }
+    },
+    "theme": {
+      "type": "registry:lib",
+      "files": {
+        "lib/theme.js": "a20171e9e788"
+      }
+    },
+    "accordion": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/accordion.js": "aaf770da3954"
+      }
+    },
+    "button": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/button.js": "0bdbe279d058"
+      }
+    },
+    "alert-dialog": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/alert-dialog.js": "254dbeb8a81d"
+      }
+    },
+    "alert": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/alert.js": "fa3d14172443"
+      }
+    },
+    "aspect-ratio": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/aspect-ratio.js": "2667fe341eac"
+      }
+    },
+    "render-prop": {
+      "type": "registry:lib",
+      "files": {
+        "lib/render-prop.js": "f4f36148d7e3"
+      }
+    },
+    "attachment": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/attachment.js": "cd84f0fe3c7b"
+      }
+    },
+    "avatar": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/avatar.js": "70d3c4bcad9d"
+      }
+    },
+    "badge": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/badge.js": "6594ae925d52"
+      }
+    },
+    "breadcrumb": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/breadcrumb.js": "3f311e6fbac7"
+      }
+    },
+    "bubble": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/bubble.js": "7cb22637300e"
+      }
+    },
+    "separator": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/separator.js": "a2f9f7c84c6c"
+      }
+    },
+    "button-group": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/button-group.js": "8afcda6ba473"
+      }
+    },
+    "calendar": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/calendar.js": "3a072a87057c"
+      }
+    },
+    "card": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/card.js": "147d04d09bab"
+      }
+    },
+    "carousel": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/carousel.js": "8c80ebbbf571"
+      }
+    },
+    "chart-scale": {
+      "type": "registry:lib",
+      "files": {
+        "lib/chart-scale.js": "8fd2897a41a3"
+      }
+    },
+    "chart-core": {
+      "type": "registry:chart",
+      "files": {
+        "components/charts/chart-core.js": "4787b850536b"
+      }
+    },
+    "chart": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/chart.js": "234c3a2a6451"
+      }
+    },
+    "checkbox": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/checkbox.js": "ac43d5a77fac"
+      }
+    },
+    "highlight": {
+      "type": "registry:lib",
+      "files": {
+        "lib/highlight.js": "d846bc4a481b"
+      }
+    },
+    "code-block": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/code-block.js": "16e6abf4efff"
+      }
+    },
+    "collapsible": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/collapsible.js": "d3c28f9cfd70"
+      }
+    },
+    "listbox": {
+      "type": "registry:lib",
+      "files": {
+        "lib/listbox.js": "8adbc7051c48"
+      }
+    },
+    "overlay-extra": {
+      "type": "registry:lib",
+      "files": {
+        "lib/overlay-extra.js": "7a18ab6f057d"
+      }
+    },
+    "input": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/input.js": "d03f50974460"
+      }
+    },
+    "combobox": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/combobox.js": "3b9ce3e42cb3"
+      }
+    },
+    "dialog": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/dialog.js": "34d72b5226fd"
+      }
+    },
+    "command": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/command.js": "b41c264951ff"
+      }
+    },
+    "menu": {
+      "type": "registry:lib",
+      "files": {
+        "lib/menu.js": "733a1cfa33d8"
+      }
+    },
+    "context-menu": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/context-menu.js": "442634415d41"
+      }
+    },
+    "direction": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/direction.js": "555ef649cdf0"
+      }
+    },
+    "drawer": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/drawer.js": "c0d1615cac33"
+      }
+    },
+    "dropdown-menu": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/dropdown-menu.js": "0806639286bb"
+      }
+    },
+    "empty": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/empty.js": "3745e209a1ac"
+      }
+    },
+    "label": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/label.js": "fbfa874692c4"
+      }
+    },
+    "field": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/field.js": "e5834758af94"
+      }
+    },
+    "form": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/form.js": "1a4ea8681ad5"
+      }
+    },
+    "hover-card": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/hover-card.js": "2ed207bff9d7"
+      }
+    },
+    "textarea": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/textarea.js": "92b6809271ce"
+      }
+    },
+    "input-group": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/input-group.js": "c1b786617d17"
+      }
+    },
+    "input-otp": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/input-otp.js": "004bff77ec85"
+      }
+    },
+    "item": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/item.js": "a0de8189ae5f"
+      }
+    },
+    "kbd": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/kbd.js": "0e65c6c66c55"
+      }
+    },
+    "marker": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/marker.js": "b8dbd6b90512"
+      }
+    },
+    "menubar": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/menubar.js": "3a19eb230420"
+      }
+    },
+    "message-scroller": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/message-scroller.js": "3051f588bc3d"
+      }
+    },
+    "message": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/message.js": "ca40e83c30e6"
+      }
+    },
+    "native-select": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/native-select.js": "1d0db3a9eb98"
+      }
+    },
+    "navigation-menu": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/navigation-menu.js": "bba174f48e79"
+      }
+    },
+    "pagination": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/pagination.js": "70a41b394a42"
+      }
+    },
+    "popover": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/popover.js": "14742c1d2fd3"
+      }
+    },
+    "progress": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/progress.js": "2201b0b23d34"
+      }
+    },
+    "questionnaire": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/questionnaire.js": "a5ccf0674bba"
+      }
+    },
+    "radio-group": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/radio-group.js": "cdc2292a2cb6"
+      }
+    },
+    "resizable": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/resizable.js": "d1d9193df814"
+      }
+    },
+    "scroll-area": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/scroll-area.js": "f9cb052cad9c"
+      }
+    },
+    "select": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/select.js": "c33ced021322"
+      }
+    },
+    "sheet": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/sheet.js": "2302bb756813"
+      }
+    },
+    "tooltip": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/tooltip.js": "ea0fb6cd748a"
+      }
+    },
+    "sidebar": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/sidebar.js": "11d378b08c1d"
+      }
+    },
+    "skeleton": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/skeleton.js": "0d8406918b8f"
+      }
+    },
+    "slider": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/slider.js": "4e45b084d096"
+      }
+    },
+    "toast-store": {
+      "type": "registry:lib",
+      "files": {
+        "lib/toast-store.js": "5fe6edb8b635"
+      }
+    },
+    "sonner": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/sonner.js": "e1cd25fbcc06"
+      }
+    },
+    "spinner": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/spinner.js": "3ed1a5c0ac55"
+      }
+    },
+    "switch": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/switch.js": "6f0a3e33ded5"
+      }
+    },
+    "table": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/table.js": "0127a634b025"
+      }
+    },
+    "tabs": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/tabs.js": "931c5c92a9d0"
+      }
+    },
+    "toast": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/toast.js": "26920aa8938d"
+      }
+    },
+    "toggle": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/toggle.js": "8c7c79151170"
+      }
+    },
+    "toggle-group": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/toggle-group.js": "ee81257927ef"
+      }
+    },
+    "trace": {
+      "type": "registry:ui",
+      "files": {
+        "components/ui/trace.js": "ba74b38ad513"
+      }
+    },
+    "json-render": {
+      "type": "registry:agent",
+      "files": {
+        "components/agent/json-render.js": "edfbbfc998c2"
+      }
+    },
+    "agent-client": {
+      "type": "registry:agent",
+      "files": {
+        "components/agent/agent-client.js": "251e4e7f0312"
+      }
+    },
+    "renderer": {
+      "type": "registry:agent",
+      "files": {
+        "components/agent/renderer.js": "f5bb38e33c86"
+      }
+    },
+    "shadcn-catalog": {
+      "type": "registry:agent",
+      "files": {
+        "components/agent/shadcn-catalog.js": "a6b5ed043f47"
+      }
+    },
+    "shadcn-components": {
+      "type": "registry:agent",
+      "files": {
+        "components/agent/shadcn-components.js": "88ff85f994b7"
+      }
+    },
+    "cartesian-chart": {
+      "type": "registry:chart",
+      "files": {
+        "components/charts/cartesian-chart.js": "4513c09b6549"
+      }
+    },
+    "pie-chart": {
+      "type": "registry:chart",
+      "files": {
+        "components/charts/pie-chart.js": "7994b5ebdf1d"
+      }
+    },
+    "radar-chart": {
+      "type": "registry:chart",
+      "files": {
+        "components/charts/radar-chart.js": "8fffcd315c3a"
+      }
+    },
+    "radial-bar-chart": {
+      "type": "registry:chart",
+      "files": {
+        "components/charts/radial-bar-chart.js": "b7b75f60ac92"
+      }
+    },
+    "recharts": {
+      "type": "registry:chart",
+      "files": {
+        "components/charts/recharts.js": "e7ada2817564"
+      }
+    },
+    "login-01": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/login-01/page.js": "d00d6dddda5d",
+        "components/blocks/login-01/login-form.js": "1b889324e64b"
+      }
+    },
+    "login-02": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/login-02/page.js": "6748a7a5d5fd",
+        "components/blocks/login-02/login-form.js": "148760a4485d"
+      }
+    },
+    "login-03": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/login-03/page.js": "98e5f8f12571",
+        "components/blocks/login-03/login-form.js": "3de1df856cd3"
+      }
+    },
+    "login-04": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/login-04/page.js": "55a9642b7203",
+        "components/blocks/login-04/login-form.js": "c7380db30087"
+      }
+    },
+    "login-05": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/login-05/page.js": "0b2e48c40bbd",
+        "components/blocks/login-05/login-form.js": "db36dfbdbf96"
+      }
+    },
+    "sidebar-01": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-01/version-switcher.js": "d1c2a7396adc",
+        "components/blocks/sidebar-01/app-sidebar.js": "6eb5e260f0eb",
+        "components/blocks/sidebar-01/page.js": "ded5b27e7ae2",
+        "components/blocks/sidebar-01/search-form.js": "c8130a4add65"
+      }
+    },
+    "sidebar-02": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-02/version-switcher.js": "d1c2a7396adc",
+        "components/blocks/sidebar-02/app-sidebar.js": "078dd80a28ab",
+        "components/blocks/sidebar-02/page.js": "56491ebd109e",
+        "components/blocks/sidebar-02/search-form.js": "c8130a4add65"
+      }
+    },
+    "sidebar-03": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-03/app-sidebar.js": "e29dc5228fd5",
+        "components/blocks/sidebar-03/page.js": "2858bc520f05"
+      }
+    },
+    "sidebar-04": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-04/app-sidebar.js": "da1c64262e03",
+        "components/blocks/sidebar-04/page.js": "deb7a25bbdea"
+      }
+    },
+    "sidebar-05": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-05/app-sidebar.js": "d9e3a4d62d01",
+        "components/blocks/sidebar-05/page.js": "681871b0a59c",
+        "components/blocks/sidebar-05/search-form.js": "c8130a4add65"
+      }
+    },
+    "sidebar-06": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-06/app-sidebar.js": "02b2c97c7565",
+        "components/blocks/sidebar-06/page.js": "681871b0a59c",
+        "components/blocks/sidebar-06/nav-main.js": "71b3765bea34",
+        "components/blocks/sidebar-06/sidebar-opt-in-form.js": "e3d407dc8962"
+      }
+    },
+    "sidebar-07": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-07/app-sidebar.js": "e36e83922cb1",
+        "components/blocks/sidebar-07/page.js": "06922b1c28b9",
+        "components/blocks/sidebar-07/nav-main.js": "aab7aad6968e",
+        "components/blocks/sidebar-07/nav-user.js": "34ee10e47da8",
+        "components/blocks/sidebar-07/team-switcher.js": "b205f776351f",
+        "components/blocks/sidebar-07/nav-projects.js": "cfedaae6c134"
+      }
+    },
+    "sidebar-08": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-08/app-sidebar.js": "3022dfdf97b5",
+        "components/blocks/sidebar-08/page.js": "69b3b4d3d2e6",
+        "components/blocks/sidebar-08/nav-main.js": "64fc3152ce5f",
+        "components/blocks/sidebar-08/nav-user.js": "28cd0f57f6b5",
+        "components/blocks/sidebar-08/nav-projects.js": "9f178ee6307c",
+        "components/blocks/sidebar-08/nav-secondary.js": "64e28af4816d"
+      }
+    },
+    "sidebar-11": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-11/app-sidebar.js": "cae118aabaa5",
+        "components/blocks/sidebar-11/page.js": "bd502e446dc7"
+      }
+    },
+    "sidebar-14": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-14/app-sidebar.js": "5a09f12587f7",
+        "components/blocks/sidebar-14/page.js": "96022d2f8a37"
+      }
+    },
+    "signup-01": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/signup-01/page.js": "8ff14dda76c8",
+        "components/blocks/signup-01/signup-form.js": "2e279d1defdf"
+      }
+    },
+    "signup-02": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/signup-02/page.js": "75f89d9cb593",
+        "components/blocks/signup-02/signup-form.js": "bda11d106dfb"
+      }
+    },
+    "signup-03": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/signup-03/page.js": "604ca9a8b261",
+        "components/blocks/signup-03/signup-form.js": "64721aba66d3"
+      }
+    },
+    "signup-04": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/signup-04/page.js": "befe8a491690",
+        "components/blocks/signup-04/signup-form.js": "56600a3cde79"
+      }
+    },
+    "signup-05": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/signup-05/page.js": "018d12f0c956",
+        "components/blocks/signup-05/signup-form.js": "25554d886db1"
+      }
+    },
+    "dashboard-01": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/dashboard-01/data-table.js": "325ca6c3103e",
+        "components/blocks/dashboard-01/app-sidebar.js": "220400ad3854",
+        "components/blocks/dashboard-01/section-cards.js": "d1051488aca7",
+        "components/blocks/dashboard-01/page.js": "9a4247e3526e",
+        "components/blocks/dashboard-01/site-header.js": "90cd08680f6b",
+        "components/blocks/dashboard-01/nav-main.js": "d3fc923af295",
+        "components/blocks/dashboard-01/chart-area-interactive.js": "b727de35175f",
+        "components/blocks/dashboard-01/nav-user.js": "1fe1f754826b",
+        "components/blocks/dashboard-01/data.js": "65b1699f9789",
+        "components/blocks/dashboard-01/nav-secondary.js": "5df20407b1cd",
+        "components/blocks/dashboard-01/nav-documents.js": "c34a4365fda6"
+      }
+    },
+    "preview": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/preview/shipping-address.js": "3e930ddf4dd3",
+        "components/blocks/preview/github-profile.js": "f8460578d1cf",
+        "components/blocks/preview/visitors.js": "186d913c0a1f",
+        "components/blocks/preview/book-appointment.js": "5c6af2764d14",
+        "components/blocks/preview/activate-agent-dialog.js": "ad2b5a613737",
+        "components/blocks/preview/usage-card.js": "d07906d41157",
+        "components/blocks/preview/pie-chart-card.js": "97c29e657e7d",
+        "components/blocks/preview/page.js": "710d31b03310",
+        "components/blocks/preview/contributors.js": "31bd6f7991f5",
+        "components/blocks/preview/skeleton-loading.js": "90aa7b7a0e1a",
+        "components/blocks/preview/shortcuts.js": "a21263990004",
+        "components/blocks/preview/no-team-members.js": "34b5382d66c5",
+        "components/blocks/preview/codespaces-card.js": "007c14dcedd4",
+        "components/blocks/preview/file-upload.js": "0b42b37e27cb",
+        "components/blocks/preview/assign-issue.js": "471c5e0ead2a",
+        "components/blocks/preview/not-found.js": "f815dd3eb156",
+        "components/blocks/preview/ui-elements.js": "46ddc66a2bd9",
+        "components/blocks/preview/bar-visualizer.js": "025fca19f9a9",
+        "components/blocks/preview/analytics-card.js": "6fe1f15462e9",
+        "components/blocks/preview/invoice.js": "0ef76b088e40",
+        "components/blocks/preview/report-bug.js": "3ae09cb1f499",
+        "components/blocks/preview/icon-preview-grid.js": "37eb12c9b5c2",
+        "components/blocks/preview/invite-team.js": "5ad8f9634565",
+        "components/blocks/preview/typography-specimen.js": "10a58f99a03b",
+        "components/blocks/preview/anomaly-alert.js": "b07d23b1f001",
+        "components/blocks/preview/weekly-fitness-summary.js": "61a630dbbe29",
+        "components/blocks/preview/sleep-report.js": "4fe678594389",
+        "components/blocks/preview/bar-chart-card.js": "ca9be74555e0",
+        "components/blocks/preview/contributions-activity.js": "26f2b77160ce",
+        "components/blocks/preview/observability-card.js": "66186fa8d996",
+        "components/blocks/preview/environment-variables.js": "0742355e8f3a",
+        "components/blocks/preview/style-overview.js": "4a4704b4c3c5",
+        "components/blocks/preview/feedback-form.js": "506ed0ee4b2c",
+        "components/blocks/preview/live-waveform.js": "c321be8c3127"
+      }
+    },
+    "preview-02": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/preview-02/notification-settings.js": "50e70348d0cd",
+        "components/blocks/preview-02/social-links.js": "d80ffbca475a",
+        "components/blocks/preview-02/payout-threshold.js": "474ae0a43982",
+        "components/blocks/preview-02/qr-connect.js": "98c873b342b8",
+        "components/blocks/preview-02/kitchen-island.js": "91174904482d",
+        "components/blocks/preview-02/loading-card.js": "5648e6a2b41f",
+        "components/blocks/preview-02/release-catalog.js": "49b2cdc6c601",
+        "components/blocks/preview-02/empty-explore-catalog.js": "033f6202cdfb",
+        "components/blocks/preview-02/sidebar-nav.js": "fd4d93d95c2a",
+        "components/blocks/preview-02/front-door.js": "08b0e2a74c12",
+        "components/blocks/preview-02/page.js": "cd3fbade47b0",
+        "components/blocks/preview-02/preferences.js": "dd4ff3b922c1",
+        "components/blocks/preview-02/upcoming-payments.js": "7bd503263917",
+        "components/blocks/preview-02/new-milestone.js": "63725a233573",
+        "components/blocks/preview-02/index-investing.js": "76230c8edfbe",
+        "components/blocks/preview-02/account-access.js": "cb78621e13c7",
+        "components/blocks/preview-02/stock-performance.js": "5180940c3956",
+        "components/blocks/preview-02/power-usage.js": "b864a86b0ddc",
+        "components/blocks/preview-02/payments.js": "cc7ccbf1ebf6",
+        "components/blocks/preview-02/roller-shades.js": "5958fc09fb95",
+        "components/blocks/preview-02/faq.js": "853711878aeb",
+        "components/blocks/preview-02/dividend-income.js": "707ee588ee9d",
+        "components/blocks/preview-02/cover-art.js": "3ba892b15b14",
+        "components/blocks/preview-02/recent-transactions.js": "db222296494d",
+        "components/blocks/preview-02/catalog-toolbar.js": "e86ac92824d9",
+        "components/blocks/preview-02/savings-progress.js": "ef2ae057c10a",
+        "components/blocks/preview-02/card-overview.js": "2b4974e9d5b4",
+        "components/blocks/preview-02/receiving-method.js": "382fa8df14be",
+        "components/blocks/preview-02/savings-targets.js": "5149fca3e0e4",
+        "components/blocks/preview-02/transfer-funds.js": "25e57c673527",
+        "components/blocks/preview-02/empty-distribute-track.js": "8bfce5969c30",
+        "components/blocks/preview-02/empty-connect-bank.js": "994cb82a2a40",
+        "components/blocks/preview-02/claimable-balance.js": "42f2fd84d247",
+        "components/blocks/preview-02/syncing-state.js": "5c88d4b021a3",
+        "components/blocks/preview-02/contribution-history.js": "2d65fbf852ab",
+        "components/blocks/preview-02/album-card.js": "9ef2d261c970"
+      }
+    },
+    "preview-03": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/preview-03/page.js": "3963a91b8d27"
+      }
+    },
+    "sidebar-09": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-09/app-sidebar.js": "2cb901f1f8fc",
+        "components/blocks/sidebar-09/page.js": "7b85d039c997",
+        "components/blocks/sidebar-09/nav-user.js": "2b8c12359a5d"
+      }
+    },
+    "sidebar-10": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-10/nav-favorites.js": "444c20f320b1",
+        "components/blocks/sidebar-10/nav-workspaces.js": "5d3a4e5bed85",
+        "components/blocks/sidebar-10/app-sidebar.js": "d309db2f3e0e",
+        "components/blocks/sidebar-10/page.js": "b9ac748bc813",
+        "components/blocks/sidebar-10/nav-main.js": "c6146fe10edd",
+        "components/blocks/sidebar-10/team-switcher.js": "07a456707d8a",
+        "components/blocks/sidebar-10/nav-secondary.js": "a66c7114fc44",
+        "components/blocks/sidebar-10/nav-actions.js": "c9b743a9a0ae"
+      }
+    },
+    "sidebar-12": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-12/app-sidebar.js": "92e0dedc9da3",
+        "components/blocks/sidebar-12/page.js": "8629aeb59315",
+        "components/blocks/sidebar-12/date-picker.js": "81259a15c2ac",
+        "components/blocks/sidebar-12/nav-user.js": "91cb454b8266",
+        "components/blocks/sidebar-12/calendars.js": "2bbeb736a430"
+      }
+    },
+    "sidebar-13": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-13/page.js": "b3b6c1c8bf55",
+        "components/blocks/sidebar-13/settings-dialog.js": "663afa2fcb87"
+      }
+    },
+    "sidebar-15": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-15/nav-favorites.js": "a9b4bb48b7a5",
+        "components/blocks/sidebar-15/nav-workspaces.js": "5d3a4e5bed85",
+        "components/blocks/sidebar-15/page.js": "a112b005f66a",
+        "components/blocks/sidebar-15/date-picker.js": "81259a15c2ac",
+        "components/blocks/sidebar-15/nav-main.js": "c6146fe10edd",
+        "components/blocks/sidebar-15/nav-user.js": "dc513ea794da",
+        "components/blocks/sidebar-15/sidebar-left.js": "90990347f574",
+        "components/blocks/sidebar-15/calendars.js": "6120ecd78fa4",
+        "components/blocks/sidebar-15/team-switcher.js": "adbf54c7058d",
+        "components/blocks/sidebar-15/nav-secondary.js": "a66c7114fc44",
+        "components/blocks/sidebar-15/sidebar-right.js": "e9aaa17e2e18"
+      }
+    },
+    "sidebar-16": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/sidebar-16/app-sidebar.js": "6916a62748cc",
+        "components/blocks/sidebar-16/page.js": "cf1a26bd5416",
+        "components/blocks/sidebar-16/site-header.js": "2b5f57c8a54b",
+        "components/blocks/sidebar-16/nav-main.js": "425fc8545ff8",
+        "components/blocks/sidebar-16/search-form.js": "7aeb76039f7e",
+        "components/blocks/sidebar-16/nav-user.js": "70656a60b908",
+        "components/blocks/sidebar-16/nav-projects.js": "ab03c0eb3c90",
+        "components/blocks/sidebar-16/nav-secondary.js": "a260f2dac869"
+      }
+    },
+    "chart-area-axes": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-axes/chart-area-axes.js": "7ea652c3cf63"
+      }
+    },
+    "chart-area-default": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-default/chart-area-default.js": "096fd1bde089"
+      }
+    },
+    "chart-area-gradient": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-gradient/chart-area-gradient.js": "df65b14127f9"
+      }
+    },
+    "chart-area-icons": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-icons/chart-area-icons.js": "5bfa569a3ab6"
+      }
+    },
+    "chart-area-interactive": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-interactive/chart-area-interactive.js": "863b08a6a4d0"
+      }
+    },
+    "chart-area-legend": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-legend/chart-area-legend.js": "c2fc6315ca1f"
+      }
+    },
+    "chart-area-linear": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-linear/chart-area-linear.js": "77325d9bf12c"
+      }
+    },
+    "chart-area-stacked": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-stacked/chart-area-stacked.js": "c8a18da288e7"
+      }
+    },
+    "chart-area-stacked-expand": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-stacked-expand/chart-area-stacked-expand.js": "18977f7e2334"
+      }
+    },
+    "chart-area-step": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-area-step/chart-area-step.js": "029a23d78ad9"
+      }
+    },
+    "chart-bar-active": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-active/chart-bar-active.js": "549d05712a46"
+      }
+    },
+    "chart-bar-default": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-default/chart-bar-default.js": "11e8291faefa"
+      }
+    },
+    "chart-bar-horizontal": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-horizontal/chart-bar-horizontal.js": "fe704bea3216"
+      }
+    },
+    "chart-bar-interactive": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-interactive/chart-bar-interactive.js": "f29c36fec2c6"
+      }
+    },
+    "chart-bar-label": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-label/chart-bar-label.js": "cd8e165b55b9"
+      }
+    },
+    "chart-bar-label-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-label-custom/chart-bar-label-custom.js": "6c2e1b8a8ac6"
+      }
+    },
+    "chart-bar-mixed": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-mixed/chart-bar-mixed.js": "3c2ba6ac6f07"
+      }
+    },
+    "chart-bar-multiple": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-multiple/chart-bar-multiple.js": "8c65452c9e69"
+      }
+    },
+    "chart-bar-negative": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-negative/chart-bar-negative.js": "968c1005e529"
+      }
+    },
+    "chart-bar-stacked": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-bar-stacked/chart-bar-stacked.js": "0da886da74bc"
+      }
+    },
+    "chart-line-default": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-default/chart-line-default.js": "63d2fef6fe0d"
+      }
+    },
+    "chart-line-dots": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-dots/chart-line-dots.js": "1d913ec35be2"
+      }
+    },
+    "chart-line-dots-colors": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-dots-colors/chart-line-dots-colors.js": "d7dff205e36e"
+      }
+    },
+    "chart-line-dots-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-dots-custom/chart-line-dots-custom.js": "e48111bf3e11"
+      }
+    },
+    "chart-line-interactive": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-interactive/chart-line-interactive.js": "10d256ad224c"
+      }
+    },
+    "chart-line-label": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-label/chart-line-label.js": "61c7cbc32dcd"
+      }
+    },
+    "chart-line-label-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-label-custom/chart-line-label-custom.js": "80616da23f78"
+      }
+    },
+    "chart-line-linear": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-linear/chart-line-linear.js": "dedc7b21cc87"
+      }
+    },
+    "chart-line-multiple": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-multiple/chart-line-multiple.js": "5160ea5a1e78"
+      }
+    },
+    "chart-line-step": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-line-step/chart-line-step.js": "7c65f9e17c01"
+      }
+    },
+    "chart-pie-donut": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-donut/chart-pie-donut.js": "82036230ad2a"
+      }
+    },
+    "chart-pie-donut-active": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-donut-active/chart-pie-donut-active.js": "75038d12a26e"
+      }
+    },
+    "chart-pie-donut-text": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-donut-text/chart-pie-donut-text.js": "ae3fd21573a4"
+      }
+    },
+    "chart-pie-interactive": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-interactive/chart-pie-interactive.js": "ed3dce346e8d"
+      }
+    },
+    "chart-pie-label": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-label/chart-pie-label.js": "ad2aeaa1481f"
+      }
+    },
+    "chart-pie-label-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-label-custom/chart-pie-label-custom.js": "8716b26a5b68"
+      }
+    },
+    "chart-pie-label-list": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-label-list/chart-pie-label-list.js": "9e880c1f15b2"
+      }
+    },
+    "chart-pie-legend": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-legend/chart-pie-legend.js": "089a13350d67"
+      }
+    },
+    "chart-pie-separator-none": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-separator-none/chart-pie-separator-none.js": "eb7ceab944b8"
+      }
+    },
+    "chart-pie-simple": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-simple/chart-pie-simple.js": "77baa875eb72"
+      }
+    },
+    "chart-pie-stacked": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-pie-stacked/chart-pie-stacked.js": "46fb594d0cac"
+      }
+    },
+    "chart-radar-default": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-default/chart-radar-default.js": "ffa1f9cce9c7"
+      }
+    },
+    "chart-radar-dots": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-dots/chart-radar-dots.js": "457906f44008"
+      }
+    },
+    "chart-radar-grid-circle": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-grid-circle/chart-radar-grid-circle.js": "02972ccb1b2f"
+      }
+    },
+    "chart-radar-grid-circle-fill": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-grid-circle-fill/chart-radar-grid-circle-fill.js": "1a5efb676a54"
+      }
+    },
+    "chart-radar-grid-circle-no-lines": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-grid-circle-no-lines/chart-radar-grid-circle-no-lines.js": "295a851a5119"
+      }
+    },
+    "chart-radar-grid-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-grid-custom/chart-radar-grid-custom.js": "6d10e9dff4e6"
+      }
+    },
+    "chart-radar-grid-fill": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-grid-fill/chart-radar-grid-fill.js": "b96a4ea33467"
+      }
+    },
+    "chart-radar-grid-none": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-grid-none/chart-radar-grid-none.js": "4c50dc986805"
+      }
+    },
+    "chart-radar-icons": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-icons/chart-radar-icons.js": "e61ee29046f6"
+      }
+    },
+    "chart-radar-label-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-label-custom/chart-radar-label-custom.js": "9ac0616ef885"
+      }
+    },
+    "chart-radar-legend": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-legend/chart-radar-legend.js": "506d281f8db3"
+      }
+    },
+    "chart-radar-lines-only": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-lines-only/chart-radar-lines-only.js": "20af643b9a30"
+      }
+    },
+    "chart-radar-multiple": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-multiple/chart-radar-multiple.js": "83cdf1f0a432"
+      }
+    },
+    "chart-radar-radius": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radar-radius/chart-radar-radius.js": "da1aab2eb8fd"
+      }
+    },
+    "chart-radial-grid": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radial-grid/chart-radial-grid.js": "d0255e2de3c7"
+      }
+    },
+    "chart-radial-label": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radial-label/chart-radial-label.js": "7f133ed3216f"
+      }
+    },
+    "chart-radial-shape": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radial-shape/chart-radial-shape.js": "da621758744b"
+      }
+    },
+    "chart-radial-simple": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radial-simple/chart-radial-simple.js": "06f03822a20c"
+      }
+    },
+    "chart-radial-stacked": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radial-stacked/chart-radial-stacked.js": "346bbae3c638"
+      }
+    },
+    "chart-radial-text": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-radial-text/chart-radial-text.js": "b6c6923638b0"
+      }
+    },
+    "chart-tooltip-advanced": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-advanced/chart-tooltip-advanced.js": "074c796336cb"
+      }
+    },
+    "chart-tooltip-default": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-default/chart-tooltip-default.js": "e63227ed631e"
+      }
+    },
+    "chart-tooltip-formatter": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-formatter/chart-tooltip-formatter.js": "1b28c2ef1041"
+      }
+    },
+    "chart-tooltip-icons": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-icons/chart-tooltip-icons.js": "05c84e19e7fb"
+      }
+    },
+    "chart-tooltip-indicator-line": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-indicator-line/chart-tooltip-indicator-line.js": "85f1484595b4"
+      }
+    },
+    "chart-tooltip-indicator-none": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-indicator-none/chart-tooltip-indicator-none.js": "85ff4288523c"
+      }
+    },
+    "chart-tooltip-label-custom": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-label-custom/chart-tooltip-label-custom.js": "8b75293ae81e"
+      }
+    },
+    "chart-tooltip-label-formatter": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-label-formatter/chart-tooltip-label-formatter.js": "7438198d9ef5"
+      }
+    },
+    "chart-tooltip-label-none": {
+      "type": "registry:block",
+      "files": {
+        "components/blocks/chart-tooltip-label-none/chart-tooltip-label-none.js": "e2b7aabfa085"
+      }
+    },
+    "virtual-list": {
+      "type": "registry:lib",
+      "files": {
+        "lib/virtual-list.js": "adb938ce3ec1"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Tooltip - Icons",
+ "description": "Tooltip with icons.",
+ "categories": [
+  "charts",
+  "chart-tooltip"
+ ],
+ "entry": "chart-tooltip-icons.js",
+ "notes": "Config icons are function components (`icon: () => <Icon name=\"footprints\" />`) instead of lucide-react components."
+}

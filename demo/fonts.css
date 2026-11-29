@@ -1,0 +1,35 @@
+/* Fonts for this project, written by sciter-cn (font: inter, heading: inherit). */
+@font-face { font-family: "Inter"; font-weight: 400; font-style: normal; src: url("fonts/inter-latin-400-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-style: normal; src: url("fonts/inter-latin-500-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-style: normal; src: url("fonts/inter-latin-600-normal.woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-style: normal; src: url("fonts/inter-latin-700-normal.woff2"); }
+/* geist */
+@font-face { font-family: "Geist"; font-weight: 400; font-style: normal; src: url("fonts/geist-latin-400-normal.woff2"); }
+@font-face { font-family: "Geist"; font-weight: 500; font-style: normal; src: url("fonts/geist-latin-500-normal.woff2"); }
+@font-face { font-family: "Geist"; font-weight: 600; font-style: normal; src: url("fonts/geist-latin-600-normal.woff2"); }
+@font-face { font-family: "Geist"; font-weight: 700; font-style: normal; src: url("fonts/geist-latin-700-normal.woff2"); }
+/* figtree */
+@font-face { font-family: "Figtree"; font-weight: 400; font-style: normal; src: url("fonts/figtree-latin-400-normal.woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 500; font-style: normal; src: url("fonts/figtree-latin-500-normal.woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 600; font-style: normal; src: url("fonts/figtree-latin-600-normal.woff2"); }
+@font-face { font-family: "Figtree"; font-weight: 700; font-style: normal; src: url("fonts/figtree-latin-700-normal.woff2"); }
+/* jetbrains-mono */
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-style: normal; src: url("fonts/jetbrains-mono-latin-400-normal.woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-style: normal; src: url("fonts/jetbrains-mono-latin-500-normal.woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 600; font-style: normal; src: url("fonts/jetbrains-mono-latin-600-normal.woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 700; font-style: normal; src: url("fonts/jetbrains-mono-latin-700-normal.woff2"); }
+/* playfair-display */
+@font-face { font-family: "Playfair Display"; font-weight: 400; font-style: normal; src: url("fonts/playfair-display-latin-400-normal.woff2"); }
+@font-face { font-family: "Playfair Display"; font-weight: 500; font-style: normal; src: url("fonts/playfair-display-latin-500-normal.woff2"); }
+@font-face { font-family: "Playfair Display"; font-weight: 600; font-style: normal; src: url("fonts/playfair-display-latin-600-normal.woff2"); }
+@font-face { font-family: "Playfair Display"; font-weight: 700; font-style: normal; src: url("fonts/playfair-display-latin-700-normal.woff2"); }
+/* dm-sans */
+@font-face { font-family: "DM Sans"; font-weight: 400; font-style: normal; src: url("fonts/dm-sans-latin-400-normal.woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 500; font-style: normal; src: url("fonts/dm-sans-latin-500-normal.woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 600; font-style: normal; src: url("fonts/dm-sans-latin-600-normal.woff2"); }
+@font-face { font-family: "DM Sans"; font-weight: 700; font-style: normal; src: url("fonts/dm-sans-latin-700-normal.woff2"); }
+/* lora */
+@font-face { font-family: "Lora"; font-weight: 400; font-style: normal; src: url("fonts/lora-latin-400-normal.woff2"); }
+@font-face { font-family: "Lora"; font-weight: 500; font-style: normal; src: url("fonts/lora-latin-500-normal.woff2"); }
+@font-face { font-family: "Lora"; font-weight: 600; font-style: normal; src: url("fonts/lora-latin-600-normal.woff2"); }
+@font-face { font-family: "Lora"; font-weight: 700; font-style: normal; src: url("fonts/lora-latin-700-normal.woff2"); }

@@ -1,0 +1,10 @@
+{
+ "title": "Radar Chart - Radius Axis",
+ "description": "Showing total visitors for the last 6 months",
+ "categories": [
+  "charts",
+  "chart-radar"
+ ],
+ "entry": "chart-radar-radius.js",
+ "notes": "The radius axis stroke only colours the axis line; tick labels use the muted foreground colour."
+}

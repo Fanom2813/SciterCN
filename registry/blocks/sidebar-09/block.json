@@ -1,0 +1,10 @@
+{
+ "title": "Sidebar 09",
+ "description": "Collapsible nested sidebars.",
+ "categories": [
+  "sidebar",
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the sidebar container absolute (not fixed). Sciter has no position: sticky, so the header stays on top because only the content below it scrolls. The nested collapsible=\"none\" sidebars add md:flex-col (a later display: flex resets the direction in Sciter). aspect-video h-12 boxes are plain h-12 boxes. The mail teaser drops line-clamp-2 (no line-clamp in Sciter) and is capped with a max height; whitespace-break-spaces is replaced by whitespace-pre-line. The second sidebar adds w-[*] (Sciter never shrinks its w-(--sidebar-width) flex item). No avatar image (no sample images). isMobile (menu side) comes from the window width; data-vertical:self-auto becomes self-center."
+}

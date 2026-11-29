@@ -1,0 +1,106 @@
+{
+  "lucide": {
+    "id": "lucide",
+    "title": "Lucide",
+    "license": "ISC",
+    "url": "https://lucide.dev",
+    "style": "outline",
+    "count": 2151
+  },
+  "tabler": {
+    "id": "tabler",
+    "title": "Tabler Icons",
+    "license": "MIT",
+    "url": "https://tabler.io/icons",
+    "style": "outline",
+    "count": 5509
+  },
+  "hugeicons": {
+    "id": "hugeicons",
+    "title": "Hugeicons (free)",
+    "license": "MIT",
+    "url": "https://hugeicons.com",
+    "style": "outline",
+    "count": 6789
+  },
+  "phosphor": {
+    "id": "phosphor",
+    "title": "Phosphor",
+    "license": "MIT",
+    "url": "https://phosphoricons.com",
+    "style": "fill-outline",
+    "count": 1512
+  },
+  "remixicon": {
+    "id": "remixicon",
+    "title": "Remix Icon",
+    "license": "Apache-2.0",
+    "url": "https://remixicon.com",
+    "style": "fill-outline",
+    "count": 1539
+  },
+  "heroicons": {
+    "id": "heroicons",
+    "title": "Heroicons",
+    "license": "MIT",
+    "url": "https://heroicons.com",
+    "style": "outline",
+    "count": 324
+  },
+  "bootstrap": {
+    "id": "bootstrap",
+    "title": "Bootstrap Icons",
+    "license": "MIT",
+    "url": "https://icons.getbootstrap.com",
+    "style": "fill-outline",
+    "count": 1373
+  },
+  "iconoir": {
+    "id": "iconoir",
+    "title": "Iconoir",
+    "license": "MIT",
+    "url": "https://iconoir.com",
+    "style": "outline",
+    "count": 1383
+  },
+  "ionicons": {
+    "id": "ionicons",
+    "title": "Ionicons",
+    "license": "MIT",
+    "url": "https://ionic.io/ionicons",
+    "style": "outline",
+    "count": 421
+  },
+  "material": {
+    "id": "material",
+    "title": "Material Symbols (outlined)",
+    "license": "Apache-2.0",
+    "url": "https://fonts.google.com/icons",
+    "style": "fill-outline",
+    "count": 3945
+  },
+  "fluent": {
+    "id": "fluent",
+    "title": "Fluent UI System Icons",
+    "license": "MIT",
+    "url": "https://github.com/microsoft/fluentui-system-icons",
+    "style": "fill-outline",
+    "count": 2481
+  },
+  "mingcute": {
+    "id": "mingcute",
+    "title": "MingCute",
+    "license": "Apache-2.0",
+    "url": "https://www.mingcute.com",
+    "style": "fill-outline",
+    "count": 1662
+  },
+  "simple": {
+    "id": "simple",
+    "title": "Simple Icons (brands)",
+    "license": "CC0-1.0",
+    "url": "https://simpleicons.org",
+    "style": "brand",
+    "count": 3476
+  }
+}

@@ -1,0 +1,10 @@
+{
+ "title": "Pie Chart - Donut Active",
+ "description": "A donut chart with an active sector",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-donut-active.js",
+ "notes": "The Sector shape is rendered by SciterCN's own SVG Sector; `shape` is supported next to `activeShape`."
+}

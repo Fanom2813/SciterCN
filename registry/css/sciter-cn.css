@@ -1,0 +1,254 @@
+/* SciterCN: the shadcn/ui layer for SciterWind (Tailwind v4 → Sciter CSS).
+   Imported by your sciterwind.css after `@import "sciterwind";`. It provides what shadcn's
+   `shadcn/tailwind.css` + `tw-animate-css` provide on the web, written for Sciter:
+     - the semantic colour/radius tokens (bg-background, text-muted-foreground, rounded-lg, …),
+     - shadcn's data-* state variants (data-open:, data-checked:, data-active: …) as plain attribute
+       selectors (Sciter has no :where()),
+     - enter/exit animation utilities (animate-in, fade-in-0, zoom-in-95, slide-in-from-top-2 …),
+     - Sciter base rules: icons, modal layers, popup windows. */
+
+/* ── Tokens ──────────────────────────────────────────────────────────────────────────────────────── */
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-heading: var(--font-heading);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-code: var(--code);
+  --color-code-foreground: var(--code-foreground);
+  --color-code-highlight: var(--code-highlight);
+  --color-code-number: var(--code-number);
+  --color-selection: var(--selection);
+  --color-selection-foreground: var(--selection-foreground);
+
+  --animate-accordion-down: accordion-down 200ms ease-out;
+  --animate-accordion-up: accordion-up 200ms ease-out;
+  --animate-caret-blink: caret-blink 1.25s ease-out infinite;
+}
+
+/* ── shadcn state variants. Components set boolean data attributes (data-open, data-checked …) and,
+      for compatibility, data-state. ── */
+@custom-variant data-open { &[data-state="open"] { @slot; } &[data-open] { @slot; } }
+@custom-variant data-closed { &[data-state="closed"] { @slot; } &[data-closed] { @slot; } }
+@custom-variant data-checked { &[data-state="checked"] { @slot; } &[data-checked] { @slot; } }
+@custom-variant data-unchecked { &[data-state="unchecked"] { @slot; } &[data-unchecked] { @slot; } }
+@custom-variant data-selected (&[data-selected="true"]);
+@custom-variant data-disabled { &[data-disabled="true"] { @slot; } &[data-disabled=""] { @slot; } }
+@custom-variant data-active { &[data-state="active"] { @slot; } &[data-active] { @slot; } }
+@custom-variant data-horizontal (&[data-orientation="horizontal"]);
+@custom-variant data-vertical (&[data-orientation="vertical"]);
+
+/* ── Animations (tw-animate-css, Sciter edition) ───────────────────────────────────────────────────
+   Sciter reads var() inside @keyframes from the animated element (engine-verified), so enter/exit
+   compose like on the web: `animate-in fade-in-0 zoom-in-95 slide-in-from-top-2`. */
+@keyframes enter {
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0)) scale(var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0deg));
+  }
+}
+@keyframes exit {
+  to {
+    opacity: var(--tw-exit-opacity, 1);
+    transform: translate(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0)) scale(var(--tw-exit-scale, 1)) rotate(var(--tw-exit-rotate, 0deg));
+  }
+}
+@keyframes accordion-down { from { height: 0; } to { height: var(--accordion-panel-height, auto); } }
+@keyframes accordion-up { from { height: var(--accordion-panel-height, auto); } to { height: 0; } }
+@keyframes caret-blink { 0%, 70%, 100% { opacity: 1; } 20%, 50% { opacity: 0; } }
+
+@utility animate-in { animation: enter var(--tw-duration) var(--tw-ease) both; }
+@utility animate-out { animation: exit var(--tw-duration) var(--tw-ease) both; }
+@utility fade-in { --tw-enter-opacity: 0; }
+@utility fade-in-* { --tw-enter-opacity: calc(--value(number) / 100); }
+@utility fade-out { --tw-exit-opacity: 0; }
+@utility fade-out-* { --tw-exit-opacity: calc(--value(number) / 100); }
+@utility zoom-in { --tw-enter-scale: 0; }
+@utility zoom-in-* { --tw-enter-scale: calc(--value(number) / 100); }
+@utility zoom-out { --tw-exit-scale: 0; }
+@utility zoom-out-* { --tw-exit-scale: calc(--value(number) / 100); }
+@utility spin-in-* { --tw-enter-rotate: calc(--value(number) * 1deg); }
+@utility spin-out-* { --tw-exit-rotate: calc(--value(number) * 1deg); }
+@utility slide-in-from-top { --tw-enter-translate-y: -100%; }
+@utility slide-in-from-bottom { --tw-enter-translate-y: 100%; }
+@utility slide-in-from-left { --tw-enter-translate-x: -100%; }
+@utility slide-in-from-right { --tw-enter-translate-x: 100%; }
+@utility slide-out-to-top { --tw-exit-translate-y: -100%; }
+@utility slide-out-to-bottom { --tw-exit-translate-y: 100%; }
+@utility slide-out-to-left { --tw-exit-translate-x: -100%; }
+@utility slide-out-to-right { --tw-exit-translate-x: 100%; }
+/* Sciter: a custom property holding calc() reads as 0, so slide distances are literal rem values. */
+@utility slide-in-from-top-0.5 { --tw-enter-translate-y: -0.125rem; }
+@utility slide-out-to-top-0.5 { --tw-exit-translate-y: -0.125rem; }
+@utility slide-in-from-top-1 { --tw-enter-translate-y: -0.25rem; }
+@utility slide-out-to-top-1 { --tw-exit-translate-y: -0.25rem; }
+@utility slide-in-from-top-2 { --tw-enter-translate-y: -0.5rem; }
+@utility slide-out-to-top-2 { --tw-exit-translate-y: -0.5rem; }
+@utility slide-in-from-top-3 { --tw-enter-translate-y: -0.75rem; }
+@utility slide-out-to-top-3 { --tw-exit-translate-y: -0.75rem; }
+@utility slide-in-from-top-4 { --tw-enter-translate-y: -1rem; }
+@utility slide-out-to-top-4 { --tw-exit-translate-y: -1rem; }
+@utility slide-in-from-top-6 { --tw-enter-translate-y: -1.5rem; }
+@utility slide-out-to-top-6 { --tw-exit-translate-y: -1.5rem; }
+@utility slide-in-from-top-8 { --tw-enter-translate-y: -2rem; }
+@utility slide-out-to-top-8 { --tw-exit-translate-y: -2rem; }
+@utility slide-in-from-top-10 { --tw-enter-translate-y: -2.5rem; }
+@utility slide-out-to-top-10 { --tw-exit-translate-y: -2.5rem; }
+@utility slide-in-from-top-12 { --tw-enter-translate-y: -3rem; }
+@utility slide-out-to-top-12 { --tw-exit-translate-y: -3rem; }
+@utility slide-in-from-top-16 { --tw-enter-translate-y: -4rem; }
+@utility slide-out-to-top-16 { --tw-exit-translate-y: -4rem; }
+@utility slide-in-from-top-20 { --tw-enter-translate-y: -5rem; }
+@utility slide-out-to-top-20 { --tw-exit-translate-y: -5rem; }
+@utility slide-in-from-top-24 { --tw-enter-translate-y: -6rem; }
+@utility slide-out-to-top-24 { --tw-exit-translate-y: -6rem; }
+@utility slide-in-from-top-52 { --tw-enter-translate-y: -13rem; }
+@utility slide-out-to-top-52 { --tw-exit-translate-y: -13rem; }
+@utility slide-in-from-bottom-0.5 { --tw-enter-translate-y: 0.125rem; }
+@utility slide-out-to-bottom-0.5 { --tw-exit-translate-y: 0.125rem; }
+@utility slide-in-from-bottom-1 { --tw-enter-translate-y: 0.25rem; }
+@utility slide-out-to-bottom-1 { --tw-exit-translate-y: 0.25rem; }
+@utility slide-in-from-bottom-2 { --tw-enter-translate-y: 0.5rem; }
+@utility slide-out-to-bottom-2 { --tw-exit-translate-y: 0.5rem; }
+@utility slide-in-from-bottom-3 { --tw-enter-translate-y: 0.75rem; }
+@utility slide-out-to-bottom-3 { --tw-exit-translate-y: 0.75rem; }
+@utility slide-in-from-bottom-4 { --tw-enter-translate-y: 1rem; }
+@utility slide-out-to-bottom-4 { --tw-exit-translate-y: 1rem; }
+@utility slide-in-from-bottom-6 { --tw-enter-translate-y: 1.5rem; }
+@utility slide-out-to-bottom-6 { --tw-exit-translate-y: 1.5rem; }
+@utility slide-in-from-bottom-8 { --tw-enter-translate-y: 2rem; }
+@utility slide-out-to-bottom-8 { --tw-exit-translate-y: 2rem; }
+@utility slide-in-from-bottom-10 { --tw-enter-translate-y: 2.5rem; }
+@utility slide-out-to-bottom-10 { --tw-exit-translate-y: 2.5rem; }
+@utility slide-in-from-bottom-12 { --tw-enter-translate-y: 3rem; }
+@utility slide-out-to-bottom-12 { --tw-exit-translate-y: 3rem; }
+@utility slide-in-from-bottom-16 { --tw-enter-translate-y: 4rem; }
+@utility slide-out-to-bottom-16 { --tw-exit-translate-y: 4rem; }
+@utility slide-in-from-bottom-20 { --tw-enter-translate-y: 5rem; }
+@utility slide-out-to-bottom-20 { --tw-exit-translate-y: 5rem; }
+@utility slide-in-from-bottom-24 { --tw-enter-translate-y: 6rem; }
+@utility slide-out-to-bottom-24 { --tw-exit-translate-y: 6rem; }
+@utility slide-in-from-bottom-52 { --tw-enter-translate-y: 13rem; }
+@utility slide-out-to-bottom-52 { --tw-exit-translate-y: 13rem; }
+@utility slide-in-from-left-0.5 { --tw-enter-translate-x: -0.125rem; }
+@utility slide-out-to-left-0.5 { --tw-exit-translate-x: -0.125rem; }
+@utility slide-in-from-left-1 { --tw-enter-translate-x: -0.25rem; }
+@utility slide-out-to-left-1 { --tw-exit-translate-x: -0.25rem; }
+@utility slide-in-from-left-2 { --tw-enter-translate-x: -0.5rem; }
+@utility slide-out-to-left-2 { --tw-exit-translate-x: -0.5rem; }
+@utility slide-in-from-left-3 { --tw-enter-translate-x: -0.75rem; }
+@utility slide-out-to-left-3 { --tw-exit-translate-x: -0.75rem; }
+@utility slide-in-from-left-4 { --tw-enter-translate-x: -1rem; }
+@utility slide-out-to-left-4 { --tw-exit-translate-x: -1rem; }
+@utility slide-in-from-left-6 { --tw-enter-translate-x: -1.5rem; }
+@utility slide-out-to-left-6 { --tw-exit-translate-x: -1.5rem; }
+@utility slide-in-from-left-8 { --tw-enter-translate-x: -2rem; }
+@utility slide-out-to-left-8 { --tw-exit-translate-x: -2rem; }
+@utility slide-in-from-left-10 { --tw-enter-translate-x: -2.5rem; }
+@utility slide-out-to-left-10 { --tw-exit-translate-x: -2.5rem; }
+@utility slide-in-from-left-12 { --tw-enter-translate-x: -3rem; }
+@utility slide-out-to-left-12 { --tw-exit-translate-x: -3rem; }
+@utility slide-in-from-left-16 { --tw-enter-translate-x: -4rem; }
+@utility slide-out-to-left-16 { --tw-exit-translate-x: -4rem; }
+@utility slide-in-from-left-20 { --tw-enter-translate-x: -5rem; }
+@utility slide-out-to-left-20 { --tw-exit-translate-x: -5rem; }
+@utility slide-in-from-left-24 { --tw-enter-translate-x: -6rem; }
+@utility slide-out-to-left-24 { --tw-exit-translate-x: -6rem; }
+@utility slide-in-from-left-52 { --tw-enter-translate-x: -13rem; }
+@utility slide-out-to-left-52 { --tw-exit-translate-x: -13rem; }
+@utility slide-in-from-right-0.5 { --tw-enter-translate-x: 0.125rem; }
+@utility slide-out-to-right-0.5 { --tw-exit-translate-x: 0.125rem; }
+@utility slide-in-from-right-1 { --tw-enter-translate-x: 0.25rem; }
+@utility slide-out-to-right-1 { --tw-exit-translate-x: 0.25rem; }
+@utility slide-in-from-right-2 { --tw-enter-translate-x: 0.5rem; }
+@utility slide-out-to-right-2 { --tw-exit-translate-x: 0.5rem; }
+@utility slide-in-from-right-3 { --tw-enter-translate-x: 0.75rem; }
+@utility slide-out-to-right-3 { --tw-exit-translate-x: 0.75rem; }
+@utility slide-in-from-right-4 { --tw-enter-translate-x: 1rem; }
+@utility slide-out-to-right-4 { --tw-exit-translate-x: 1rem; }
+@utility slide-in-from-right-6 { --tw-enter-translate-x: 1.5rem; }
+@utility slide-out-to-right-6 { --tw-exit-translate-x: 1.5rem; }
+@utility slide-in-from-right-8 { --tw-enter-translate-x: 2rem; }
+@utility slide-out-to-right-8 { --tw-exit-translate-x: 2rem; }
+@utility slide-in-from-right-10 { --tw-enter-translate-x: 2.5rem; }
+@utility slide-out-to-right-10 { --tw-exit-translate-x: 2.5rem; }
+@utility slide-in-from-right-12 { --tw-enter-translate-x: 3rem; }
+@utility slide-out-to-right-12 { --tw-exit-translate-x: 3rem; }
+@utility slide-in-from-right-16 { --tw-enter-translate-x: 4rem; }
+@utility slide-out-to-right-16 { --tw-exit-translate-x: 4rem; }
+@utility slide-in-from-right-20 { --tw-enter-translate-x: 5rem; }
+@utility slide-out-to-right-20 { --tw-exit-translate-x: 5rem; }
+@utility slide-in-from-right-24 { --tw-enter-translate-x: 6rem; }
+@utility slide-out-to-right-24 { --tw-exit-translate-x: 6rem; }
+@utility slide-in-from-right-52 { --tw-enter-translate-x: 13rem; }
+@utility slide-out-to-right-52 { --tw-exit-translate-x: 13rem; }
+@utility no-scrollbar { overflow: hidden-scroll; }
+
+/* ── Base ─────────────────────────────────────────────────────────────────────────────────────────── */
+@layer base {
+  * { border-color: var(--border); }
+  html { font-family: var(--font-sans, system-ui); }
+  body { background-color: var(--background); color: var(--foreground); }
+  .cn-font-heading { font-family: var(--font-heading, var(--font-sans)); }
+}
+
+/* Icons: <Icon> renders an <svg data-slot="icon">. The default size is the width/height="1em" attributes, which any size or width class overrides;
+   so do component rules such as [&_svg:not([class*=size-])]:size-4. */
+svg[data-slot="icon"] { flex: none; }
+
+/* Sidebar widths live here, not in the provider's inline style: re-applying an inline style that holds
+   custom properties restyles the whole subtree (about 2 s for the demo), and the provider re-renders on
+   every toggle. Override with style="--sidebar-width: 20rem" on SidebarProvider, as in shadcn. */
+[data-slot="sidebar-wrapper"] { --sidebar-width: 16rem; --sidebar-width-icon: 3rem; }
+
+/* Placeholders: Sciter has no ::placeholder; an input showing its placeholder is :empty. */
+input:empty, textarea:empty { color: var(--muted-foreground); }
+
+/* Modal layers (Dialog, Sheet, Drawer, AlertDialog) render into a fixed host on <body>. */
+.sc-portal { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 50; }
+
+/* Floating content shown with element.popup() runs in its own window; openPopup() asks for a native
+   blend animation (the CSS popup-animation property is ignored by Sciter 6). */
+/* The popup's host (primitives.popupHost): transparent room for the content's ring and shadow, and a
+   reset of what the popup inherits from its anchor (a trigger button centres, bolds and nowraps). */
+.sc-popup-host { background: transparent; text-align: left; font-weight: normal; white-space: normal; }

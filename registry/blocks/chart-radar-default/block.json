@@ -1,0 +1,10 @@
+{
+ "title": "Radar Chart",
+ "description": "Showing total visitors for the last 6 months",
+ "categories": [
+  "charts",
+  "chart-radar"
+ ],
+ "entry": "chart-radar-default.js",
+ "notes": "Sciter: `class` instead of `className`; footer icon is <Icon name=\"trending-up\" />."
+}

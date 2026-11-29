@@ -1,0 +1,9 @@
+{
+ "title": "Pie Chart - Stacked",
+ "description": "A pie chart with stacked sections",
+ "categories": [
+  "charts",
+  "chart-pie"
+ ],
+ "entry": "chart-pie-stacked.js"
+}

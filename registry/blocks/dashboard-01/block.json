@@ -1,0 +1,9 @@
+{
+ "title": "Dashboard 01",
+ "description": "A dashboard with sidebar, charts and data table.",
+ "categories": [
+  "dashboard"
+ ],
+ "entry": "page.js",
+ "notes": "The page fills its container (h-full): the provider is relative, the inset sidebar container absolute (not fixed) and the inset scrolls. No container queries in Sciter: @container/main and @container/card breakpoints become window breakpoints (@xl/main → sm, @5xl/main and @[767px]/card and @4xl/main → xl, @[540px]/card → sm). The chart uses SciterCN's recharts-style AreaChart. The data table is a small built-in model instead of @tanstack/react-table + dnd-kit: click a column header to sort (asc → desc → off, an addition), row selection with a select-all checkbox, column visibility menu, pagination with rows-per-page, tabs (select below xl); rows reorder by dragging the grip (while unsorted). Cell inputs save (toast) on Enter. Dates are formatted without Intl. No avatar image. aspect-video placeholders use height: width(56.25%)."
+}
