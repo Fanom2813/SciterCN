@@ -1,0 +1,167 @@
+@set gallery-checkbox {
+* {
+  --tw-border-style: solid;
+  --tw-col-wrap: wrap;
+  --tw-delay: 0s;
+  --tw-duration: 150ms;
+  --tw-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --tw-enter-opacity: 1;
+  --tw-enter-rotate: 0deg;
+  --tw-enter-scale: 1;
+  --tw-enter-translate-x: 0px;
+  --tw-enter-translate-y: 0px;
+  --tw-exit-opacity: 1;
+  --tw-exit-rotate: 0deg;
+  --tw-exit-scale: 1;
+  --tw-exit-translate-x: 0px;
+  --tw-exit-translate-y: 0px;
+  --tw-flex-dir: row;
+  --tw-ring-color: currentcolor;
+}
+.size-4 {
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+}
+.h-9 {
+  height: calc(var(--spacing) * 9);
+}
+.h-12 {
+  height: calc(var(--spacing) * 12);
+}
+.flex-col {
+  flex-direction: column;
+  --tw-flex-dir: column;
+  --tw-col-wrap: nowrap;
+}
+.place-content-center {
+  content-vertical-align: middle;
+}
+.items-start:not(.flex-col):not(.grid) {
+  content-vertical-align: top;
+}
+.items-start:not(.flex-col):not(.grid) > :not(:root):not(.absolute):not(.fixed):not(.self-start):not(.self-end):not(.self-center):not(.self-stretch):not(.self-baseline) {
+  vertical-align: top;
+}
+.items-start:not(.flex-col):not(.grid) > input {
+  min-height: max-content;
+}
+.items-start:not(.flex-col):not(.grid) > textarea {
+  min-height: max-content;
+}
+.items-start:not(.flex-col):not(.grid) > select {
+  min-height: max-content;
+}
+.items-start.flex-col {
+  content-horizontal-align: left;
+}
+.items-start.flex-col > :not(:root):not(.absolute):not(.fixed):not(.self-start):not(.self-end):not(.self-center):not(.self-stretch):not(.self-baseline) {
+  align-self: start;
+}
+.gap-2 {
+  gap: calc(var(--spacing) * 2);
+}
+.gap-3 {
+  gap: calc(var(--spacing) * 3);
+}
+.gap-4 {
+  gap: calc(var(--spacing) * 4);
+}
+.leading-none {
+  line-height: 1;
+}
+.font-medium {
+  font-weight: var(--font-weight-medium);
+}
+.text-current {
+  color: currentcolor;
+}
+.text-muted-foreground {
+  color: var(--muted-foreground);
+}
+.transition-none {
+  transition: none;
+}
+.group\/field:has(:disabled) .group-has-disabled\/field\:opacity-50 {
+  opacity: 0.5;
+}
+.group\/field-label:has(:tab-focus) .group-has-\[\:focus-visible\]\/field-label\:ring-0 {
+  box-shadow: 0 0 0 0px var(--tw-ring-color, currentcolor);
+}
+.focus-visible\:ring-ring\/50:tab-focus {
+  --tw-ring-color: morph(var(--ring), transparent, mix:50%);
+}
+.aria-invalid\:ring-destructive\/20[aria-invalid="true"] {
+  --tw-ring-color: morph(var(--destructive), transparent, mix:80%);
+}
+.aria-invalid\:aria-checked\:border-primary[aria-invalid="true"][aria-checked="true"] {
+  border-color: var(--primary);
+}
+.dark.dark\:bg-input\/30, .dark .dark\:bg-input\/30 {
+  background-color: morph(var(--input), transparent, mix:70%);
+}
+.dark.dark\:aria-invalid\:border-destructive\/50[aria-invalid="true"], .dark .dark\:aria-invalid\:border-destructive\/50[aria-invalid="true"] {
+  border-color: morph(var(--destructive), transparent, mix:50%);
+}
+.dark.dark\:aria-invalid\:ring-destructive\/40[aria-invalid="true"], .dark .dark\:aria-invalid\:ring-destructive\/40[aria-invalid="true"] {
+  --tw-ring-color: morph(var(--destructive), transparent, mix:60%);
+}
+.data-checked\:border-primary[data-state="checked"] {
+  border-color: var(--primary);
+}
+.data-checked\:border-primary[data-checked] {
+  border-color: var(--primary);
+}
+.data-checked\:bg-primary[data-state="checked"] {
+  background-color: var(--primary);
+}
+.data-checked\:bg-primary[data-checked] {
+  background-color: var(--primary);
+}
+.data-checked\:text-primary-foreground[data-state="checked"] {
+  color: var(--primary-foreground);
+}
+.data-checked\:text-primary-foreground[data-checked] {
+  color: var(--primary-foreground);
+}
+.group\/field-label:has(:tab-focus) .group-has-\[\:focus-visible\]\/field-label\:data-checked\:border-primary[data-state="checked"] {
+  border-color: var(--primary);
+}
+.group\/field-label:has(:tab-focus) .group-has-\[\:focus-visible\]\/field-label\:data-checked\:border-primary[data-checked] {
+  border-color: var(--primary);
+}
+.dark.dark\:data-checked\:bg-primary[data-state="checked"], .dark .dark\:data-checked\:bg-primary[data-state="checked"] {
+  background-color: var(--primary);
+}
+.dark.dark\:data-checked\:bg-primary[data-checked], .dark .dark\:data-checked\:bg-primary[data-checked] {
+  background-color: var(--primary);
+}
+.\[\&\>svg\]\:size-3\.5 > svg {
+  width: calc(var(--spacing) * 3.5);
+  height: calc(var(--spacing) * 3.5);
+}
+.cn-font-heading {
+  font-family: var(--font-heading);
+}
+input:empty, textarea:empty {
+  color: var(--muted-foreground);
+}
+.sc-popup-host {
+  background: transparent;
+  text-align: left;
+  font-weight: normal;
+  white-space: normal;
+}
+input[data-slot] > caption {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+input[data-slot] > caption:empty {
+  color: var(--muted-foreground) !important;
+}
+.font-mono {
+  font-family: Menlo, Consolas, monospace;
+}
+.cn-font-heading {
+  font-family: "Inter", "Inter", system-ui, sans-serif;
+}
+}

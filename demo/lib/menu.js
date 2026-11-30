@@ -1,155 +1,97 @@
 // @name menu
-// @description Menu engine shared by DropdownMenu, ContextMenu and Menubar: keyboard, pointer highlight, submenus, check/radio items.
-// Sciter: the menu runs in a native popup window. Popup windows do not take keyboard focus, so the
-// root listens to keys on its trigger while open and moves `data-highlighted` through the items
-// (the styles follow it, see sciter-cn's focus: → data-highlighted: remap).
+// @description Shared base of DropdownMenu, ContextMenu and Menubar, on Sciter's native <menu>.
+// Sciter: the engine places the menu, highlights (:current), drives the keyboard, opens submenus on
+// hover and dismisses. The menu is a child of its trigger (<button type="menu">), which is what gives
+// it the keyboard. This file only injects the menu into the trigger and mirrors the open state.
 
-import { takeClass } from "./utils.js";
-import { PopupRoot, openPopup, moveHighlight, highlight, flatKids, isOf } from "./primitives.js";
+import { cn, on, takeClass } from "./utils.js";
+import { flatKids, isOf, mapTree, restyle } from "./primitives.js";
 
-export const ITEM = "[data-menu-item]";
+/** Theme colours over the engine's default menu item look. */
+export const NATIVE_ITEM = "list-none text-popover-foreground! bg-transparent! current:bg-accent! current:text-accent-foreground! current:[foreground-color:transparent]! [foreground-image:none]! data-[variant=destructive]:text-destructive!";
+/** Reset what a menu would inherit from its trigger, plus the popover surface. */
+export const NATIVE_MENU = "bg-popover text-popover-foreground border border-foreground/10 rounded-lg p-1 min-w-36 text-sm font-normal text-left whitespace-normal";
 
-/**
- * Sciter does not restyle an element when only a data-* attribute changes (the change shows up at the
- * next unrelated restyle); a class change does. Called after every highlight / data-open change.
- */
-export function restyle(...els) {
-  for (const e of els) if (e) { e.classList.toggle("sc-restyle"); e.classList.toggle("sc-restyle"); }
+/** A menu surface: a real <menu>, or a plain box for inline previews. */
+export function menuSurface(slotName, props, attrs, kids, ...classes) {
+  const cls = cn(NATIVE_MENU, ...classes, props.class);
+  return on(props.inline)
+    ? <div data-slot={slotName} data-menu-content role="menu" class={cls} {...attrs}>{kids}</div>
+    : <menu data-slot={slotName} data-menu-content role="menu" class={cn("popup", cls)} {...attrs}>{kids}</menu>;
 }
 
-/** Items that belong to `container` itself (not to a nested submenu popup). */
-function ownItems(container) {
-  return [...container.querySelectorAll(ITEM)].filter((e) => e.closest("[data-menu-content]") === container && !e.hasAttribute("data-disabled"));
+/** Put the menu inside the trigger vnode and mark it as a menu button. */
+export function withMenu(trigger, menu) {
+  if (!menu) return trigger;
+  return JSX(trigger[0], { ...trigger[1], type: "menu" }, [...Array.from(trigger[2] || []), menu]);
 }
 
-function move(container, key) {
-  const items = ownItems(container);
-  if (!items.length) return null;
-  const cur = items.findIndex((e) => e.hasAttribute("data-highlighted"));
-  let next = key === "Home" ? 0 : key === "End" ? items.length - 1 : key === "ArrowDown" ? (cur + 1) % items.length : (cur <= 0 ? items.length - 1 : cur - 1);
-  for (const e of items) if (e.hasAttribute("data-highlighted")) { e.removeAttribute("data-highlighted"); restyle(e); }
-  items[next].setAttribute("data-highlighted", "");
-  restyle(items[next]);
-  items[next].scrollIntoView?.({ block: "nearest" });
-  return items[next];
-}
-
-/**
- * A closed popup's element stays in the DOM under its anchor and still hit-tests (its ::before can
- * cover nearby controls). Hide it; removing it crashes Sciter when popups open and close quickly.
- */
-function discard(el) {
-  if (el) try { el.style.display = "none"; } catch {}
+/** <Sub><SubTrigger/><SubContent/></Sub> → the trigger item with the content nested in it. */
+export function subMenu(kids, triggerType, contentType) {
+  const list = flatKids(kids);
+  const trigger = list.find((k) => isOf(k, triggerType));
+  const content = list.find((k) => isOf(k, contentType));
+  return trigger ? JSX(trigger[0], { ...trigger[1], submenu: content }, trigger[2] || []) : null;
 }
 
 /**
- * Root for menus. Subclasses set slotName, contentType, subTypes {sub, trigger, content}.
- * Props: open/defaultOpen/onOpenChange, modal (ignored: popups are always modal to the mouse).
+ * Root of a menu. Subclasses set slotName, triggerType, contentType, triggerSelector.
+ * Props: open, defaultOpen, onOpenChange(open).
  */
-export class MenuRoot extends PopupRoot {
-  #stack = []; // open submenu handles
-  get container() { return this.#stack.at(-1)?.root || this.popupHandle?.root; }
+export class NativeMenu extends Element {
+  #open = false;
+  props = {};
+  kids = [];
 
-  onPopupClosed() { this.closeSubs(0); discard(this.popupEl); this.popupEl = null; }
-  onPopupOpened(h) { this.popupEl = h.root; this.wire(h.root); }
-
-  /** Pointer handlers on a menu popup (main or submenu): events in popup windows stay there. */
-  wire(root) {
-    root.on("mousemove", "[data-menu-item]", (evt, item) => this.hover(item));
-    root.on("click", "[data-menu-item]", (evt, item) => { this.activate(item); });
-  }
-
-  closeSubs(depth = 0) {
-    while (this.#stack.length > depth) this.#stack.pop().close();
-  }
-
-  openSub(trigger, viaKeyboard) {
-    const sub = trigger.closest("[data-menu-sub]");
-    const content = sub?.subContent;
-    if (!content) return;
-    const level = depthOf(trigger);
-    if (this.#stack[level]?.anchor === trigger) return;
-    this.closeSubs(level);
-    const p = content[1] || {};
-    const h = openPopup(trigger, content, { side: "right", align: "start", sideOffset: p.sideOffset ?? 0, alignOffset: p.alignOffset ?? -4,
-      onClose: () => { const i = this.#stack.indexOf(h); if (i >= 0) this.#stack.splice(i, 1); trigger.removeAttribute("data-open"); restyle(trigger); discard(h.root); } });
-    h.anchor = trigger;
-    this.wire(h.root);
-    trigger.setAttribute("data-open", "");
-    restyle(trigger);
-    this.#stack.push(h);
-    if (viaKeyboard) h.root.post(() => move(h.root, "Home"));
-  }
-
-  select(item) {
-    if (!item || item.hasAttribute("data-disabled")) return;
-    if (item.hasAttribute("data-sub-trigger")) { this.openSub(item, true); return; }
-    item.dispatchEvent(new Event("click", { bubbles: true })); // runs the item's onSelect; activate() via wire()
-  }
-
-  // keyboard on the trigger while the menu is open
-  ["on ^keydown"](evt) {
-    const k = evt.code;
-    if (!this.isOpen) {
-      if ((k === "ArrowDown" || k === "Enter" || k === "Space") && evt.target.closest?.(this.triggerSelector)) {
-        this.setOpen(true);
-        this.post(() => this.container && move(this.container, "Home"));
-        return true;
-      }
-      return false;
-    }
-    const c = this.container;
-    if (!c) return false;
-    switch (k) {
-      case "ArrowDown": case "ArrowUp": case "Home": case "End": move(c, k); return true;
-      case "ArrowRight": { const h = c.$("[data-menu-item][data-highlighted]"); if (h?.hasAttribute("data-sub-trigger")) this.openSub(h, true); else this.navigateOut("next"); return true; }
-      case "ArrowLeft": if (this.#stack.length) { this.#stack.pop().close(); return true; } return this.navigateOut("prev");
-      case "Enter": case "Space": this.select(c.$("[data-menu-item][data-highlighted]")); return true;
-      case "Escape": if (this.#stack.length) this.#stack.pop().close(); else this.setOpen(false); return true;
-      case "Tab": this.setOpen(false); return false;
-    }
-    return false;
-  }
-
-  /**
-   * ArrowRight on an item without a submenu / ArrowLeft at the top level: a hook for menu groups
-   * (Menubar moves to the next/previous menu). Return true when handled.
-   */
-  navigateOut(dir) { return false; }
-
-  hover(item) {
-    if (item.hasAttribute("data-highlighted") || item.hasAttribute("data-disabled")) return;
-    const container = item.closest("[data-menu-content]");
-    for (const e of container.querySelectorAll(`${ITEM}[data-highlighted]`)) if (e.closest("[data-menu-content]") === container) { e.removeAttribute("data-highlighted"); restyle(e); }
-    item.setAttribute("data-highlighted", "");
-    restyle(item);
-    if (item.hasAttribute("data-sub-trigger")) this.openSub(item, false);
-    else this.closeSubs(depthOf(item));
-  }
-
-  activate(item) {
-    if (item.hasAttribute("data-disabled")) return;
-    if (item.hasAttribute("data-sub-trigger")) { this.openSub(item, false); return; }
-    if (!item.hasAttribute("data-keep-open")) this.setOpen(false);
-  }
-}
-
-function depthOf(el) {
-  let d = 0, c = el.closest("[data-menu-content]");
-  while (c && c.hasAttribute("data-sub-content")) { d++; c = c.parentElement?.closest("[data-menu-content]"); }
-  return d;
-}
-
-/** Root element of a submenu: keeps its content vnode for MenuRoot.openSub. */
-export class MenuSub extends Element {
   this(props = {}, kids = []) {
     takeClass(this, props);
     this.props = props;
-    const list = flatKids(kids);
-    this.subContent = list.find((k) => isOf(k, ...(props.contentTypes || [])));
-    this.others = list.filter((k) => k !== this.subContent);
+    this.kids = kids;
   }
-  render() { return <div data-menu-sub data-slot={this.props["data-slot"] || "menu-sub"}>{this.others}</div>; }
+  get isOpen() { return this.#open; }
+  get trigger() { return this.$(this.triggerSelector); }
+  get menu() { return this.trigger?.$("menu[data-menu-content]"); }
+  get popupHandle() { return this.#open ? { root: this.menu, isOpen: true } : null; }
+
+  render() {
+    const kids = flatKids(this.kids);
+    const content = kids.find((k) => isOf(k, this.contentType));
+    const others = mapTree(kids.filter((k) => k !== content), (k) => isOf(k, this.triggerType) ? JSX(k[0], { ...k[1], menu: content }, k[2] || []) : undefined);
+    return this.renderRoot(others);
+  }
+  renderRoot(kids) {
+    return <span data-slot={this.slotName} data-state={this.#open ? "open" : "closed"} class={cn("inline-block", this.userClass)}>{kids}</span>;
+  }
+
+  componentDidMount() { if (on(this.props.open) || on(this.props.defaultOpen)) this.post(() => this.setOpen(true)); }
+  componentDidUpdate() { if (this.props.open !== undefined && !!on(this.props.open) !== this.#open) this.post(() => this.setOpen(on(this.props.open))); }
+
+  /** params: element.popup() placement; defaults to below the trigger, left aligned. */
+  setOpen(open, params) {
+    const t = this.trigger, m = this.menu;
+    if (!t || !m) return;
+    if (open) t.popup(m, params || { anchorAt: 1, popupAt: 7 });
+    else if (this.#open) m.state.popup = false;
+  }
+  toggle() { this.setOpen(!this.#open); }
+
+  #sync(open) {
+    if (open === this.#open) return;
+    this.#open = open;
+    const t = this.trigger;
+    if (t) {
+      t.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) t.setAttribute("data-popup-open", ""); else t.removeAttribute("data-popup-open");
+      restyle(t);
+    }
+    this.props.onOpenChange?.(open);
+    this.post(new Event("openchange", { bubbles: true, data: open }));
+  }
+
+  ["on popupready"](evt) { const m = this.menu; if (evt.target === m || evt.target === this.trigger) this.#sync(true); }
+  ["on popupdismissed"](evt) { const m = this.menu; if (evt.source === m || evt.target === m) this.#sync(false); }
+  // the engine closes the menu on every pick; keepOpen items reopen it
+  ["on ^click at li[data-keep-open]"]() { this.timer(30, () => this.setOpen(true)); }
 }
 
 /** Wire a radio group: clone RadioItems with checked + select handler. */
@@ -159,4 +101,4 @@ export function radioKids(kids, value, onValueChange, itemType) {
     : k);
 }
 
-export { moveHighlight, highlight };
+export { restyle };

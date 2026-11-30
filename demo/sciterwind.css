@@ -2,6 +2,8 @@
    Edit freely below the theme; `sciter-cn theme` only rewrites the block between the THEME markers. */
 @import "sciterwind";
 @import "./lib/sciter-cn.css";
+/* page metadata, no markup: scanning it only adds rules to app.css, which is always loaded */
+@source not "gallery/index.js";
 
 /* THEME:BEGIN */
 /* Theme: base colour "neutral", theme "neutral", radius "default", menu accent "subtle".

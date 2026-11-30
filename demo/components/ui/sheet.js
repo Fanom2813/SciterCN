@@ -29,7 +29,7 @@ export class Sheet extends Openable {
   sync() {
     if (this.isOpen && this.content) {
       if (!this.#layer) {
-        this.#layer = openLayer(this.content, { onRequestClose: () => { this.setOpen(false); return false; } });
+        this.#layer = openLayer(this.content, { owner: this, onRequestClose: () => { this.setOpen(false); return false; } });
         runStartingStyle(this.#layer.host);
       } else this.#layer.update(this.content);
     } else if (this.#layer) { closeWithEndingStyle(this.#layer, 200); this.#layer = null; }

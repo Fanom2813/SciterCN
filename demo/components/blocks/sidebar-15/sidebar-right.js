@@ -17,9 +17,9 @@ const data = {
   ],
 };
 
-// Sciter: h-full instead of h-svh (the page fills its container; there is no position: sticky).
+// Sciter: h-full instead of the full viewport height (the page fills its container; there is no position: sticky).
 export function SidebarRight(props = {}) {
-  return <Sidebar collapsible="none" {...props} class={cn("sticky top-0 hidden h-svh border-l lg:flex", "h-full lg:flex-col", props.containerClass)}>
+  return <Sidebar collapsible="none" {...props} class={cn("sticky top-0 hidden border-l lg:flex", "h-full lg:flex-col", props.containerClass)}>
     <SidebarHeader class="h-16 border-b border-sidebar-border">
       <NavUser user={data.user} />
     </SidebarHeader>

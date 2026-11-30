@@ -1,0 +1,173 @@
+@set gallery-table {
+* {
+  --tw-border-style: solid;
+  --tw-col-wrap: wrap;
+  --tw-delay: 0s;
+  --tw-duration: 150ms;
+  --tw-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --tw-enter-opacity: 1;
+  --tw-enter-rotate: 0deg;
+  --tw-enter-scale: 1;
+  --tw-enter-translate-x: 0px;
+  --tw-enter-translate-y: 0px;
+  --tw-exit-opacity: 1;
+  --tw-exit-rotate: 0deg;
+  --tw-exit-scale: 1;
+  --tw-exit-translate-x: 0px;
+  --tw-exit-translate-y: 0px;
+  --tw-flex-dir: row;
+  --tw-max-w: 99999px;
+  --tw-min-w: 0px;
+  --tw-ring-color: currentcolor;
+  --tw-shadow-color: rgb(0 0 0 / 0.1);
+}
+img, video {
+  height: auto;
+  max-width: 100%;
+  --tw-max-w: 100%;
+}
+.grid > .container, .inline-grid > .container, .flex-wrap > .container, .flex:not(.flex-col) > .container, .inline-flex:not(.flex-col) > .container {
+  width: *;
+}
+@media (width >= 640px) {
+.container {
+  max-width: 40rem;
+  --tw-max-w: 40rem;
+}
+}
+@media (width >= 768px) {
+.container {
+  max-width: 48rem;
+  --tw-max-w: 48rem;
+}
+}
+@media (width >= 1024px) {
+.container {
+  max-width: 64rem;
+  --tw-max-w: 64rem;
+}
+}
+@media (width >= 1280px) {
+.container {
+  max-width: 80rem;
+  --tw-max-w: 80rem;
+}
+}
+@media (width >= 1536px) {
+.container {
+  max-width: 96rem;
+  --tw-max-w: 96rem;
+}
+}
+.mt-4 {
+  margin-top: calc(var(--spacing) * 4);
+}
+.table {
+  display: table;
+}
+.table-cell {
+  display: table-cell;
+}
+.table-row {
+  display: table-row;
+}
+.h-9 {
+  height: calc(var(--spacing) * 9);
+}
+.h-10 {
+  height: calc(var(--spacing) * 10);
+}
+.h-12 {
+  height: calc(var(--spacing) * 12);
+}
+.w-\[100px\] {
+  width: 100px;
+}
+.w-full {
+  width: clamp(var(--tw-min-w, 0px), 100%, var(--tw-max-w, 99999px));
+}
+.grid > .w-full, .inline-grid > .w-full, .flex-wrap > .w-full, .flex:not(.flex-col) > .w-full, .inline-flex:not(.flex-col) > .w-full {
+  width: *;
+}
+.min-w-max {
+  min-width: max-content;
+}
+.caption-bottom {
+  caption-side: bottom;
+}
+.overflow-x-auto {
+  overflow-x: auto;
+}
+.border-t {
+  border-top-width: 1px;
+  border-top-style: var(--tw-border-style, solid);
+}
+.border-b {
+  border-bottom-width: 1px;
+  border-bottom-style: var(--tw-border-style, solid);
+}
+.bg-muted\/50 {
+  background-color: morph(var(--muted), transparent, mix:50%);
+}
+.text-right {
+  text-align: right;
+}
+.align-middle {
+  vertical-align: middle;
+}
+.text-foreground {
+  color: var(--foreground);
+}
+.text-muted-foreground {
+  color: var(--muted-foreground);
+}
+.\[border-bottom\:inherit\] {
+  border-bottom: inherit;
+}
+.hover\:bg-muted\/50:hover {
+  background-color: morph(var(--muted), transparent, mix:50%);
+}
+.has-aria-expanded\:bg-muted\/50:has([aria-expanded="true"]) {
+  background-color: morph(var(--muted), transparent, mix:50%);
+}
+.data-\[state\=selected\]\:bg-muted[data-state="selected"] {
+  background-color: var(--muted);
+}
+.\[\&_tr\]\:border-b tr {
+  border-bottom-width: 1px;
+  border-bottom-style: var(--tw-border-style, solid);
+}
+.\[\&_tr\:last-child\]\:border-0 tr:last-child {
+  border-width: 0px;
+  border-style: var(--tw-border-style, solid);
+}
+.\[\&\:has\(\[role\=checkbox\]\)\]\:pr-0:has([role=checkbox]) {
+  padding-right: 0px;
+}
+.\[\&\>tr\]\:last\:border-b-0 > tr:last-child {
+  border-bottom-width: 0px;
+  border-bottom-style: var(--tw-border-style, solid);
+}
+input:empty, textarea:empty {
+  color: var(--muted-foreground);
+}
+.sc-popup-host {
+  background: transparent;
+  text-align: left;
+  font-weight: normal;
+  white-space: normal;
+}
+input[data-slot] > caption {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+input[data-slot] > caption:empty {
+  color: var(--muted-foreground) !important;
+}
+.font-mono {
+  font-family: Menlo, Consolas, monospace;
+}
+.cn-font-heading {
+  font-family: "Inter", "Inter", system-ui, sans-serif;
+}
+}

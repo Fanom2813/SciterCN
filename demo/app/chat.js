@@ -179,3 +179,5 @@ class SettingsDialog extends Element {
     </Dialog></span>;
   }
 }
+
+export default ChatPage;

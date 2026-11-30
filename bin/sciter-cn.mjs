@@ -182,6 +182,7 @@ function build(cwd, config, opts = {}) {
   if (!bin) { console.warn("sciter-cn: SciterWind not found (set SCITERWIND=/path/to/SciterWind). Skipping CSS build."); return false; }
   const args = [bin, "build", "--cwd", cwd, "-i", config.css, "-o", config.output, ...(config.content || []).flatMap((g) => ["-c", g]),
     ...[...VENDOR].flatMap((f) => ["-x", `${config.aliases.lib}/${f}`]), "-x", `${config.fontsDir}/**`];
+  if (config.split) args.push("--split", config.split); // components.json "split": "main.js" → per-screen CSS
   if (opts.minify) args.push("-m");
   if (opts.watch) args.push("-w");
   const r = spawnSync(process.execPath, args, { stdio: opts.quiet ? "pipe" : "inherit" });

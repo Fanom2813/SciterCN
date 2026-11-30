@@ -11,14 +11,12 @@ import { Toaster } from "./components/ui/sonner.js";
 import { Icon } from "./lib/icons.js";
 import { followSystemTheme, setDark, isDark } from "./lib/theme.js";
 import { PAGES } from "./gallery/index.js";
+import { Screen } from "./tw/screen.js";
 import { ThemeCustomizer } from "./app/theme-customizer.js";
-import { ChatPage } from "./app/chat.js";
-import { PlaygroundPage } from "./app/playground.js";
-import { GalleryPage } from "./app/gallery.js";
-import { OverviewPage } from "./app/overview.js";
-import { ThemingPage } from "./app/theming.js";
 
 followSystemTheme();
+
+// Pages load on demand, each with its own CSS (`"split"` in components.json).
 
 const NAV = [
   { group: "Agent UI", items: [{ id: "chat", title: "Chat", icon: <Icon name="message-circle" /> }, { id: "playground", title: "Spec playground", icon: <Icon name="braces" /> }] },
@@ -34,13 +32,13 @@ class App extends Element {
   // (a stale handler from a replaced subtree can call this on a deleted element: ignore it)
   go(route) { if (route !== this.route) try { this.componentUpdate({ route }); } catch {} }
   page() {
-    const r = this.route;
-    if (r === "chat") return <ChatPage />;
-    if (r === "playground") return <PlaygroundPage />;
-    if (r === "overview") return <OverviewPage go={(x) => this.go(x)} />;
-    if (r === "theming") return <ThemingPage />;
+    const r = this.route, go = (x) => this.go(x);
+    if (r === "chat") return <Screen src={__DIR__ + "app/chat.js"} />;
+    if (r === "playground") return <Screen src={__DIR__ + "app/playground.js"} />;
+    if (r === "theming") return <Screen src={__DIR__ + "app/theming.js"} />;
     const page = PAGES.find((p) => p.name === r.slice(2));
-    return page ? <GalleryPage key={page.name} page={page} /> : <OverviewPage go={(x) => this.go(x)} />;
+    if (page) return <Screen src={__DIR__ + "app/gallery.js"} key={page.name} page={page} />;
+    return <Screen src={__DIR__ + "app/overview.js"} go={go} />;
   }
   title() {
     const r = this.route;
@@ -60,7 +58,7 @@ class App extends Element {
     const [section, title] = this.title();
     // A class component's render root must be a plain element (a component root would make two
     // class components claim the same DOM element).
-    return <div class="h-screen"><SidebarProvider id="app" class="h-screen">
+    return <div class="h-full"><SidebarProvider id="app" class="h-full">
       <Sidebar id="app-sidebar" collapsible="icon">
         <SidebarHeader>
           <SidebarMenu><SidebarMenuItem>
@@ -93,7 +91,7 @@ class App extends Element {
         </SidebarFooter>
         <SidebarRail />
       </Sidebar>
-      <SidebarInset class="flex flex-col h-screen min-h-0">
+      <SidebarInset class="flex flex-col h-full min-h-0">
         <header class="flex h-14 shrink-0 items-center gap-2 border-b px-4">
           <SidebarTrigger id="sidebar-trigger" />
           <Separator orientation="vertical" class="mr-2 h-4" />

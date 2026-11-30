@@ -252,3 +252,8 @@ input:empty, textarea:empty { color: var(--muted-foreground); }
 /* The popup's host (primitives.popupHost): transparent room for the content's ring and shadow, and a
    reset of what the popup inherits from its anchor (a trigger button centres, bolds and nowraps). */
 .sc-popup-host { background: transparent; text-align: left; font-weight: normal; white-space: normal; }
+
+/* Sciter's number/integer inputs keep their text in a <caption> with its own padding and placeholder colour;
+   without this the text sits 6px right of every other input. */
+input[data-slot] > caption { padding: 0 !important; margin: 0 !important; }
+input[data-slot] > caption:empty { color: var(--muted-foreground) !important; }

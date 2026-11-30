@@ -1,0 +1,216 @@
+@set gallery-resizable {
+* {
+  --tw-border-style: solid;
+  --tw-col-wrap: wrap;
+  --tw-content: "";
+  --tw-duration: 150ms;
+  --tw-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --tw-enter-opacity: 1;
+  --tw-enter-rotate: 0deg;
+  --tw-enter-scale: 1;
+  --tw-enter-translate-x: 0px;
+  --tw-enter-translate-y: 0px;
+  --tw-exit-opacity: 1;
+  --tw-exit-rotate: 0deg;
+  --tw-exit-scale: 1;
+  --tw-exit-translate-x: 0px;
+  --tw-exit-translate-y: 0px;
+  --tw-flex-dir: row;
+  --tw-max-h: 99999px;
+  --tw-max-w: 99999px;
+  --tw-min-h: 0px;
+  --tw-min-w: 0px;
+  --tw-ring-color: currentcolor;
+  --tw-rotate: 0deg;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-shadow-color: rgb(0 0 0 / 0.1);
+  --tw-skew-x: 0deg;
+  --tw-skew-y: 0deg;
+  --tw-translate-x: 0px;
+  --tw-translate-x2: 0px;
+  --tw-translate-y: 0px;
+  --tw-translate-y2: 0px;
+}
+img, video {
+  height: auto;
+  max-width: 100%;
+  --tw-max-w: 100%;
+}
+.z-10 {
+  z-index: 10;
+}
+.grid > .container, .inline-grid > .container, .flex-wrap > .container, .flex:not(.flex-col) > .container, .inline-flex:not(.flex-col) > .container {
+  width: *;
+}
+@media (width >= 640px) {
+.container {
+  max-width: 40rem;
+  --tw-max-w: 40rem;
+}
+}
+@media (width >= 768px) {
+.container {
+  max-width: 48rem;
+  --tw-max-w: 48rem;
+}
+}
+@media (width >= 1024px) {
+.container {
+  max-width: 64rem;
+  --tw-max-w: 64rem;
+}
+}
+@media (width >= 1280px) {
+.container {
+  max-width: 80rem;
+  --tw-max-w: 80rem;
+}
+}
+@media (width >= 1536px) {
+.container {
+  max-width: 96rem;
+  --tw-max-w: 96rem;
+}
+}
+.h-6 {
+  height: calc(var(--spacing) * 6);
+}
+.h-9 {
+  height: calc(var(--spacing) * 9);
+}
+.h-12 {
+  height: calc(var(--spacing) * 12);
+}
+.h-\[200px\] {
+  height: 200px;
+}
+.h-auto {
+  height: auto;
+}
+.h-full {
+  height: clamp(var(--tw-min-h, 0px), 100%, var(--tw-max-h, 99999px));
+}
+.min-h-\[200px\] {
+  min-height: 200px;
+  --tw-min-h: 200px;
+}
+.w-1 {
+  width: var(--spacing);
+}
+.w-full {
+  width: clamp(var(--tw-min-w, 0px), 100%, var(--tw-max-w, 99999px));
+}
+.grid > .w-full, .inline-grid > .w-full, .flex-wrap > .w-full, .flex:not(.flex-col) > .w-full, .inline-flex:not(.flex-col) > .w-full {
+  width: *;
+}
+.w-px {
+  width: 1px;
+}
+.max-w-sm {
+  max-width: var(--container-sm);
+  --tw-max-w: var(--container-sm);
+}
+.items-center:not(.flex-col):not(.grid) > input {
+  min-height: max-content;
+}
+.items-center:not(.flex-col):not(.grid) > textarea {
+  min-height: max-content;
+}
+.items-center:not(.flex-col):not(.grid) > select {
+  min-height: max-content;
+}
+.p-6 {
+  padding: calc(var(--spacing) * 6);
+}
+.ring-offset-background {
+  --tw-ring-offset-color: var(--background);
+}
+.after\:left-1\/2::after {
+  content: var(--tw-content, "");
+  left: 50%;
+}
+.after\:w-1::after {
+  width: var(--spacing);
+  content: var(--tw-content, "");
+}
+.after\:-translate-x-1\/2::after {
+  --tw-translate-x: -50%;
+  content: var(--tw-content, "");
+  transform: translate(var(--tw-translate-x, 0), var(--tw-translate-y, 0)) translate(var(--tw-translate-x2, 0px), var(--tw-translate-y2, 0px)) rotate(var(--tw-rotate, 0deg)) skew(var(--tw-skew-x, 0deg), var(--tw-skew-y, 0deg)) scale(var(--tw-scale-x, 1), var(--tw-scale-y, 1));
+}
+.focus-visible\:ring-1:tab-focus {
+  box-shadow: 0 0 0 1px var(--tw-ring-color, currentcolor);
+}
+.focus-visible\:ring-ring:tab-focus {
+  --tw-ring-color: var(--ring);
+}
+.focus-visible\:outline-hidden:tab-focus {
+  --tw-outline-style: none;
+  outline-style: none;
+}
+.aria-\[orientation\=horizontal\]\:h-px[aria-orientation="horizontal"] {
+  height: 1px;
+}
+.aria-\[orientation\=horizontal\]\:w-full[aria-orientation="horizontal"] {
+  width: clamp(var(--tw-min-w, 0px), 100%, var(--tw-max-w, 99999px));
+}
+.grid > .aria-\[orientation\=horizontal\]\:w-full[aria-orientation="horizontal"], .inline-grid > .aria-\[orientation\=horizontal\]\:w-full[aria-orientation="horizontal"], .flex-wrap > .aria-\[orientation\=horizontal\]\:w-full[aria-orientation="horizontal"], .flex:not(.flex-col) > .aria-\[orientation\=horizontal\]\:w-full[aria-orientation="horizontal"], .inline-flex:not(.flex-col) > .aria-\[orientation\=horizontal\]\:w-full[aria-orientation="horizontal"] {
+  width: *;
+}
+.aria-\[orientation\=horizontal\]\:after\:left-0[aria-orientation="horizontal"]::after {
+  left: 0px;
+  content: var(--tw-content, "");
+}
+.aria-\[orientation\=horizontal\]\:after\:h-1[aria-orientation="horizontal"]::after {
+  height: var(--spacing);
+  content: var(--tw-content, "");
+}
+.aria-\[orientation\=horizontal\]\:after\:w-full[aria-orientation="horizontal"]::after {
+  content: var(--tw-content, "");
+  width: clamp(var(--tw-min-w, 0px), 100%, var(--tw-max-w, 99999px));
+}
+.grid > .aria-\[orientation\=horizontal\]\:after\:w-full[aria-orientation="horizontal"]::after, .inline-grid > .aria-\[orientation\=horizontal\]\:after\:w-full[aria-orientation="horizontal"]::after, .flex-wrap > .aria-\[orientation\=horizontal\]\:after\:w-full[aria-orientation="horizontal"]::after, .flex:not(.flex-col) > .aria-\[orientation\=horizontal\]\:after\:w-full[aria-orientation="horizontal"]::after, .inline-flex:not(.flex-col) > .aria-\[orientation\=horizontal\]\:after\:w-full[aria-orientation="horizontal"]::after {
+  width: *;
+}
+.aria-\[orientation\=horizontal\]\:after\:translate-x-0[aria-orientation="horizontal"]::after {
+  --tw-translate-x: 0px;
+  content: var(--tw-content, "");
+  transform: translate(var(--tw-translate-x, 0), var(--tw-translate-y, 0)) translate(var(--tw-translate-x2, 0px), var(--tw-translate-y2, 0px)) rotate(var(--tw-rotate, 0deg)) skew(var(--tw-skew-x, 0deg), var(--tw-skew-y, 0deg)) scale(var(--tw-scale-x, 1), var(--tw-scale-y, 1));
+}
+.aria-\[orientation\=horizontal\]\:after\:-translate-y-1\/2[aria-orientation="horizontal"]::after {
+  --tw-translate-y: -50%;
+  content: var(--tw-content, "");
+  transform: translate(var(--tw-translate-x, 0), var(--tw-translate-y, 0)) translate(var(--tw-translate-x2, 0px), var(--tw-translate-y2, 0px)) rotate(var(--tw-rotate, 0deg)) skew(var(--tw-skew-x, 0deg), var(--tw-skew-y, 0deg)) scale(var(--tw-scale-x, 1), var(--tw-scale-y, 1));
+}
+.aria-\[orientation\=vertical\]\:flex-col[aria-orientation="vertical"] {
+  flex-direction: column;
+  --tw-flex-dir: column;
+  --tw-col-wrap: nowrap;
+}
+.\[\&\[aria-orientation\=horizontal\]\>div\]\:rotate-90[aria-orientation=horizontal] > div {
+  --tw-rotate: 90deg;
+  transform: translate(var(--tw-translate-x, 0), var(--tw-translate-y, 0)) translate(var(--tw-translate-x2, 0px), var(--tw-translate-y2, 0px)) rotate(var(--tw-rotate, 0deg)) skew(var(--tw-skew-x, 0deg), var(--tw-skew-y, 0deg)) scale(var(--tw-scale-x, 1), var(--tw-scale-y, 1));
+}
+.sc-portal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+}
+.sc-portal[class^="h-"]:not([class*="h-full"]):not([class*="h-auto"]):not([class*="h-1/"]):not([class*="h-2/"]):not([class*="h-3/"]):not([class*="h-4/"]):not([class*="h-5/"]):not([class*="h-6/"]):not([class*="h-7/"]):not([class*="h-8/"]):not([class*="h-9/"]):not([class*="h-10/"]):not([class*="h-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]), .sc-portal[class*=" h-"]:not([class*="h-full"]):not([class*="h-auto"]):not([class*="h-1/"]):not([class*="h-2/"]):not([class*="h-3/"]):not([class*="h-4/"]):not([class*="h-5/"]):not([class*="h-6/"]):not([class*="h-7/"]):not([class*="h-8/"]):not([class*="h-9/"]):not([class*="h-10/"]):not([class*="h-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]), .sc-portal[class^="size-"]:not([class*="h-full"]):not([class*="h-auto"]):not([class*="h-1/"]):not([class*="h-2/"]):not([class*="h-3/"]):not([class*="h-4/"]):not([class*="h-5/"]):not([class*="h-6/"]):not([class*="h-7/"]):not([class*="h-8/"]):not([class*="h-9/"]):not([class*="h-10/"]):not([class*="h-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]), .sc-portal[class*=" size-"]:not([class*="h-full"]):not([class*="h-auto"]):not([class*="h-1/"]):not([class*="h-2/"]):not([class*="h-3/"]):not([class*="h-4/"]):not([class*="h-5/"]):not([class*="h-6/"]):not([class*="h-7/"]):not([class*="h-8/"]):not([class*="h-9/"]):not([class*="h-10/"]):not([class*="h-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]) {
+  bottom: auto;
+}
+.sc-portal[class^="w-"]:not([class*="w-full"]):not([class*="w-auto"]):not([class*="w-1/"]):not([class*="w-2/"]):not([class*="w-3/"]):not([class*="w-4/"]):not([class*="w-5/"]):not([class*="w-6/"]):not([class*="w-7/"]):not([class*="w-8/"]):not([class*="w-9/"]):not([class*="w-10/"]):not([class*="w-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]), .sc-portal[class*=" w-"]:not([class*="w-full"]):not([class*="w-auto"]):not([class*="w-1/"]):not([class*="w-2/"]):not([class*="w-3/"]):not([class*="w-4/"]):not([class*="w-5/"]):not([class*="w-6/"]):not([class*="w-7/"]):not([class*="w-8/"]):not([class*="w-9/"]):not([class*="w-10/"]):not([class*="w-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]), .sc-portal[class^="size-"]:not([class*="w-full"]):not([class*="w-auto"]):not([class*="w-1/"]):not([class*="w-2/"]):not([class*="w-3/"]):not([class*="w-4/"]):not([class*="w-5/"]):not([class*="w-6/"]):not([class*="w-7/"]):not([class*="w-8/"]):not([class*="w-9/"]):not([class*="w-10/"]):not([class*="w-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]), .sc-portal[class*=" size-"]:not([class*="w-full"]):not([class*="w-auto"]):not([class*="w-1/"]):not([class*="w-2/"]):not([class*="w-3/"]):not([class*="w-4/"]):not([class*="w-5/"]):not([class*="w-6/"]):not([class*="w-7/"]):not([class*="w-8/"]):not([class*="w-9/"]):not([class*="w-10/"]):not([class*="w-11/"]):not([class*="size-full"]):not([class*="size-auto"]):not([class*="size-1/"]):not([class*="size-2/"]):not([class*="size-3/"]):not([class*="size-4/"]):not([class*="size-5/"]):not([class*="size-6/"]):not([class*="size-7/"]):not([class*="size-8/"]):not([class*="size-9/"]):not([class*="size-10/"]):not([class*="size-11/"]) {
+  right: auto;
+}
+input[data-slot] > caption {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+input[data-slot] > caption:empty {
+  color: var(--muted-foreground) !important;
+}
+}

@@ -25,6 +25,7 @@ export class Dialog extends Openable {
     if (this.isOpen && this.content) {
       const vnode = this.content;
       if (!this.#layer) this.#layer = openLayer(vnode, {
+        owner: this,
         dismissOnOutside: !this.props.modalLocked, onRequestClose: () => { this.setOpen(false); return false; },
       });
       else this.#layer.update(vnode);

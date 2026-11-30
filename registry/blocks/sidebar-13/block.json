@@ -6,5 +6,5 @@
   "dashboard"
  ],
  "entry": "page.js",
- "notes": "The page fills its container (h-full instead of h-svh). The dialog is an in-window layer and opens on mount like shadcn's (useState(true)). The nav sidebar adds md:flex-col (a later display: flex resets the direction in Sciter). aspect-video boxes use height: width(56.25%)."
+ "notes": "The page fills its container (h-full instead of the full viewport height). The dialog is an in-window layer and opens on mount like shadcn's (useState(true)). The nav sidebar adds md:flex-col (a later display: flex resets the direction in Sciter). aspect-video boxes use height: width(56.25%)."
 }

@@ -39,13 +39,13 @@
     "primitives": {
       "type": "registry:lib",
       "files": {
-        "lib/primitives.js": "a84071e363c4"
+        "lib/primitives.js": "9eb84a7847c8"
       }
     },
     "theme": {
       "type": "registry:lib",
       "files": {
-        "lib/theme.js": "a20171e9e788"
+        "lib/theme.js": "2dbc990068f4"
       }
     },
     "accordion": {
@@ -63,7 +63,7 @@
     "alert-dialog": {
       "type": "registry:ui",
       "files": {
-        "components/ui/alert-dialog.js": "254dbeb8a81d"
+        "components/ui/alert-dialog.js": "3f1691268e2a"
       }
     },
     "alert": {
@@ -213,7 +213,7 @@
     "dialog": {
       "type": "registry:ui",
       "files": {
-        "components/ui/dialog.js": "34d72b5226fd"
+        "components/ui/dialog.js": "738e78ef28fc"
       }
     },
     "command": {
@@ -225,13 +225,13 @@
     "menu": {
       "type": "registry:lib",
       "files": {
-        "lib/menu.js": "733a1cfa33d8"
+        "lib/menu.js": "38ab896f287a"
       }
     },
     "context-menu": {
       "type": "registry:ui",
       "files": {
-        "components/ui/context-menu.js": "442634415d41"
+        "components/ui/context-menu.js": "28756798fba0"
       }
     },
     "direction": {
@@ -243,13 +243,13 @@
     "drawer": {
       "type": "registry:ui",
       "files": {
-        "components/ui/drawer.js": "c0d1615cac33"
+        "components/ui/drawer.js": "fd3f7706c120"
       }
     },
     "dropdown-menu": {
       "type": "registry:ui",
       "files": {
-        "components/ui/dropdown-menu.js": "0806639286bb"
+        "components/ui/dropdown-menu.js": "e50fe3b9264f"
       }
     },
     "empty": {
@@ -321,7 +321,7 @@
     "menubar": {
       "type": "registry:ui",
       "files": {
-        "components/ui/menubar.js": "3a19eb230420"
+        "components/ui/menubar.js": "ac887a31d4df"
       }
     },
     "message-scroller": {
@@ -393,13 +393,13 @@
     "select": {
       "type": "registry:ui",
       "files": {
-        "components/ui/select.js": "c33ced021322"
+        "components/ui/select.js": "ea82ed157567"
       }
     },
     "sheet": {
       "type": "registry:ui",
       "files": {
-        "components/ui/sheet.js": "2302bb756813"
+        "components/ui/sheet.js": "c74c1eeb98a8"
       }
     },
     "tooltip": {
@@ -411,7 +411,7 @@
     "sidebar": {
       "type": "registry:ui",
       "files": {
-        "components/ui/sidebar.js": "11d378b08c1d"
+        "components/ui/sidebar.js": "158937882bfb"
       }
     },
     "skeleton": {
@@ -737,7 +737,7 @@
         "components/blocks/preview/assign-issue.js": "471c5e0ead2a",
         "components/blocks/preview/not-found.js": "f815dd3eb156",
         "components/blocks/preview/ui-elements.js": "46ddc66a2bd9",
-        "components/blocks/preview/bar-visualizer.js": "025fca19f9a9",
+        "components/blocks/preview/bar-visualizer.js": "1b923a0c45f6",
         "components/blocks/preview/analytics-card.js": "6fe1f15462e9",
         "components/blocks/preview/invoice.js": "0ef76b088e40",
         "components/blocks/preview/report-bug.js": "3ae09cb1f499",
@@ -753,7 +753,7 @@
         "components/blocks/preview/environment-variables.js": "0742355e8f3a",
         "components/blocks/preview/style-overview.js": "4a4704b4c3c5",
         "components/blocks/preview/feedback-form.js": "506ed0ee4b2c",
-        "components/blocks/preview/live-waveform.js": "c321be8c3127"
+        "components/blocks/preview/live-waveform.js": "d6151cd1ccfb"
       }
     },
     "preview-02": {
@@ -837,7 +837,7 @@
     "sidebar-13": {
       "type": "registry:block",
       "files": {
-        "components/blocks/sidebar-13/page.js": "b3b6c1c8bf55",
+        "components/blocks/sidebar-13/page.js": "65db8ccaef14",
         "components/blocks/sidebar-13/settings-dialog.js": "663afa2fcb87"
       }
     },
@@ -846,7 +846,7 @@
       "files": {
         "components/blocks/sidebar-15/nav-favorites.js": "a9b4bb48b7a5",
         "components/blocks/sidebar-15/nav-workspaces.js": "5d3a4e5bed85",
-        "components/blocks/sidebar-15/page.js": "a112b005f66a",
+        "components/blocks/sidebar-15/page.js": "476c74c1883f",
         "components/blocks/sidebar-15/date-picker.js": "81259a15c2ac",
         "components/blocks/sidebar-15/nav-main.js": "c6146fe10edd",
         "components/blocks/sidebar-15/nav-user.js": "dc513ea794da",
@@ -854,13 +854,13 @@
         "components/blocks/sidebar-15/calendars.js": "6120ecd78fa4",
         "components/blocks/sidebar-15/team-switcher.js": "adbf54c7058d",
         "components/blocks/sidebar-15/nav-secondary.js": "a66c7114fc44",
-        "components/blocks/sidebar-15/sidebar-right.js": "e9aaa17e2e18"
+        "components/blocks/sidebar-15/sidebar-right.js": "4a60b75494e3"
       }
     },
     "sidebar-16": {
       "type": "registry:block",
       "files": {
-        "components/blocks/sidebar-16/app-sidebar.js": "6916a62748cc",
+        "components/blocks/sidebar-16/app-sidebar.js": "dd3825c5c148",
         "components/blocks/sidebar-16/page.js": "cf1a26bd5416",
         "components/blocks/sidebar-16/site-header.js": "2b5f57c8a54b",
         "components/blocks/sidebar-16/nav-main.js": "425fc8545ff8",
@@ -1296,5 +1296,6 @@
         "lib/virtual-list.js": "adb938ce3ec1"
       }
     }
-  }
+  },
+  "split": "main.js"
 }

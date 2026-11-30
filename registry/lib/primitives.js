@@ -148,16 +148,26 @@ function trapTab(host, back) {
  * opts: onRequestClose(reason) — reason is "escape" | "outside" | "close"; return false to keep it open.
  *       dismissOnEscape (default true), dismissOnOutside (default true), initialFocus (selector).
  *       onClosed() — after removal.
+ *       owner — the element opening the layer. In split builds the portal gets the owner's style sets.
  */
 export function openLayer(vnode, opts = {}) {
   installKeyHook();
   const previous = document.activeElement;
   const host = Element.create(<div data-slot="portal" class="sc-portal"></div>);
   document.body.append(host);
-  host.content(vnode);
+  // Split builds: <body> is outside the opener's style sets, so nest the same sets inside the portal.
+  let slot = host;
+  const sets = [];
+  for (let e = opts.owner || previous; e; e = e.parentElement) if (e.attributes?.["data-sw-screen"] !== undefined) sets.unshift(e.attributes.styleset);
+  for (const styleset of sets) {
+    const wrap = Element.create(<div data-sw-screen="" class={document.documentElement.classList.contains("dark") ? "dark" : ""} styleset={styleset}></div>);
+    slot.append(wrap);
+    slot = wrap;
+  }
+  slot.content(vnode);
   const layer = {
     host, opts,
-    update(next) { host.patch(<div data-slot="portal" class="sc-portal">{next}</div>); },
+    update(next) { if (slot === host) host.patch(<div data-slot="portal" class="sc-portal">{next}</div>); else slot.content(next); },
     requestClose(reason) { if (opts.onRequestClose?.(reason) !== false) layer.close(); },
     close() {
       const i = layers.indexOf(layer);

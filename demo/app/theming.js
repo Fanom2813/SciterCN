@@ -49,3 +49,5 @@ export class ThemingPage extends Element {
     </div>;
   }
 }
+
+export default ThemingPage;

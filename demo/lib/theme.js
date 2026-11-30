@@ -14,8 +14,15 @@ let current = null;
 
 export const darkMode = Reactor.signal(root().classList.contains("dark"));
 
+// The window's own material (title bar, blur backgrounds) follows the app theme. Changing it fires
+// "mediachange", which is why followSystemTheme() below only reacts when the OS theme itself changed.
+function setAmbience(on) { try { Window.this.ambience = on ? "dark" : "light"; } catch (e) {} }
+
 export function setDark(on) {
   root().classList.toggle("dark", !!on);
+  setAmbience(on);
+  // style sets (split builds) cannot see <html class="dark">: their hosts carry the class too
+  for (const host of [document.body, ...document.querySelectorAll("[data-sw-screen]")]) host?.classList.toggle("dark", !!on);
   darkMode.value = !!on;
   if (current) applyVars(current);
   root().post(new Event("themechange", { bubbles: true, data: { dark: !!on } }));
@@ -32,9 +39,10 @@ export function systemTheme() {
 
 /** Keep dark mode in sync with the OS. Returns a function that stops following. */
 export function followSystemTheme() {
-  const apply = () => setDark(systemTheme() === "dark");
-  apply();
-  const h = () => apply();
+  let os = systemTheme();
+  setDark(os === "dark");
+  // only a change of the OS theme counts, so a manual setDark() is not undone
+  const h = () => { const now = systemTheme(); if (now !== os) { os = now; setDark(now === "dark"); } };
   Window.this.on("mediachange", h);
   return () => Window.this.off(h);
 }

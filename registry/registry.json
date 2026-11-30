@@ -56,7 +56,7 @@
    "name": "menu",
    "type": "registry:lib",
    "title": "Menu",
-   "description": "Menu engine shared by DropdownMenu, ContextMenu and Menubar: keyboard, pointer highlight, submenus, check/radio items.",
+   "description": "Shared base of DropdownMenu, ContextMenu and Menubar, on Sciter's native <menu>.",
    "shadcn": "-",
    "status": "full",
    "notes": "",
@@ -631,7 +631,6 @@
    "registryDependencies": [
     "utils",
     "primitives",
-    "overlay-extra",
     "menu",
     "icons"
    ]
@@ -1184,7 +1183,6 @@
    "registryDependencies": [
     "utils",
     "primitives",
-    "overlay-extra",
     "listbox",
     "icons"
    ]
@@ -4700,7 +4698,7 @@
    ],
    "shadcn": "sidebar-13",
    "status": "full",
-   "notes": "The page fills its container (h-full instead of h-svh). The dialog is an in-window layer and opens on mount like shadcn's (useState(true)). The nav sidebar adds md:flex-col (a later display: flex resets the direction in Sciter). aspect-video boxes use height: width(56.25%).",
+   "notes": "The page fills its container (h-full instead of the full viewport height). The dialog is an in-window layer and opens on mount like shadcn's (useState(true)). The nav sidebar adds md:flex-col (a later display: flex resets the direction in Sciter). aspect-video boxes use height: width(56.25%).",
    "entry": "page.js",
    "files": [
     {
@@ -4760,7 +4758,7 @@
    ],
    "shadcn": "sidebar-15",
    "status": "full",
-   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the left sidebar container absolute (not fixed) and the right sidebar h-full instead of sticky h-svh. Sciter has no position: sticky, so the header stays on top because only the content below it scrolls. The actions popover of sidebar-10 is not part of this block. No avatar image (no sample images): the avatar shows its fallback. isMobile (menu side) comes from the window width. Favorite items with a dropdown get flex flex-col; the workspace chevron action adds right-auto; the breadcrumb title adds whitespace-nowrap; the right sidebar adds lg:flex-col (a later display: flex resets the direction in Sciter).",
+   "notes": "The page fills its container (h-full) instead of the window: the provider is relative, the left sidebar container absolute (not fixed) and the right sidebar h-full instead of sticky the full viewport height. Sciter has no position: sticky, so the header stays on top because only the content below it scrolls. The actions popover of sidebar-10 is not part of this block. No avatar image (no sample images): the avatar shows its fallback. isMobile (menu side) comes from the window width. Favorite items with a dropdown get flex flex-col; the workspace chevron action adds right-auto; the breadcrumb title adds whitespace-nowrap; the right sidebar adds lg:flex-col (a later display: flex resets the direction in Sciter).",
    "entry": "page.js",
    "files": [
     {
@@ -4831,7 +4829,7 @@
    ],
    "shadcn": "sidebar-16",
    "status": "full",
-   "notes": "The page fills its container (h-full) instead of the window. The sidebar container is absolute inside the row below the header (top-0 h-full instead of fixed top-(--header-height) h-[calc(100svh-var(--header-height))]), and only the inset scrolls, so the header stays on top without position: sticky. The header's toggle button is a sidebar trigger (data-sidebar=trigger) instead of calling useSidebar().toggleSidebar. No avatar image (no sample images). aspect-video boxes use height: width(56.25%). data-vertical:self-auto becomes self-center. The search form is max-sm:w-full and from sm up absolutely pinned right (sm:absolute sm:top-3 sm:right-4 sm:w-56) instead of w-full sm:ml-auto sm:w-auto: next to the breadcrumb any spring in that row made the window grow. Project items with a dropdown get flex flex-col.",
+   "notes": "The page fills its container (h-full) instead of the window. The sidebar container is absolute inside the row below the header (top-0 h-full instead of fixed top-(--header-height)), and only the inset scrolls, so the header stays on top without position: sticky. The header's toggle button is a sidebar trigger (data-sidebar=trigger) instead of calling useSidebar().toggleSidebar. No avatar image (no sample images). aspect-video boxes use height: width(56.25%). data-vertical:self-auto becomes self-center. The search form is max-sm:w-full and from sm up absolutely pinned right (sm:absolute sm:top-3 sm:right-4 sm:w-56) instead of w-full sm:ml-auto sm:w-auto: next to the breadcrumb any spring in that row made the window grow. Project items with a dropdown get flex flex-col.",
    "entry": "page.js",
    "files": [
     {

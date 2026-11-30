@@ -1,0 +1,101 @@
+@set gallery-separator {
+* {
+  --tw-col-wrap: wrap;
+  --tw-enter-opacity: 1;
+  --tw-enter-rotate: 0deg;
+  --tw-enter-scale: 1;
+  --tw-enter-translate-x: 0px;
+  --tw-enter-translate-y: 0px;
+  --tw-exit-opacity: 1;
+  --tw-exit-rotate: 0deg;
+  --tw-exit-scale: 1;
+  --tw-exit-translate-x: 0px;
+  --tw-exit-translate-y: 0px;
+  --tw-flex-dir: row;
+  --tw-max-w: 99999px;
+  --tw-min-w: 0px;
+}
+img, video {
+  height: auto;
+  max-width: 100%;
+  --tw-max-w: 100%;
+}
+.my-4 {
+  margin-top: calc(var(--spacing) * 4);
+  margin-bottom: calc(var(--spacing) * 4);
+}
+.h-5 {
+  height: calc(var(--spacing) * 5);
+}
+.h-9 {
+  height: calc(var(--spacing) * 9);
+}
+.h-12 {
+  height: calc(var(--spacing) * 12);
+}
+.flex:not(.flex-col) > .w-full, .inline-flex:not(.flex-col) > .w-full {
+  width: *;
+}
+.max-w-sm {
+  max-width: var(--container-sm);
+  --tw-max-w: var(--container-sm);
+}
+.flex-col {
+  flex-direction: column;
+  --tw-flex-dir: column;
+  --tw-col-wrap: nowrap;
+}
+.items-center.flex-col > :not(:root):not(.absolute):not(.fixed):not(.self-start):not(.self-end):not(.self-center):not(.self-stretch):not(.self-baseline) {
+  align-self: center;
+}
+.gap-1 {
+  gap: var(--spacing);
+}
+.gap-4 {
+  gap: calc(var(--spacing) * 4);
+}
+.leading-none {
+  line-height: 1;
+}
+.font-medium {
+  font-weight: var(--font-weight-medium);
+}
+.data-horizontal\:h-px[data-orientation="horizontal"] {
+  height: 1px;
+}
+.data-horizontal\:w-full[data-orientation="horizontal"] {
+  width: clamp(var(--tw-min-w, 0px), 100%, var(--tw-max-w, 99999px));
+}
+.grid > .data-horizontal\:w-full[data-orientation="horizontal"], .inline-grid > .data-horizontal\:w-full[data-orientation="horizontal"], .flex-wrap > .data-horizontal\:w-full[data-orientation="horizontal"], .flex:not(.flex-col) > .data-horizontal\:w-full[data-orientation="horizontal"], .inline-flex:not(.flex-col) > .data-horizontal\:w-full[data-orientation="horizontal"] {
+  width: *;
+}
+.data-vertical\:w-px[data-orientation="vertical"] {
+  width: 1px;
+}
+.data-vertical\:self-stretch[data-orientation="vertical"] {
+  align-self: stretch;
+  height: *;
+}
+.cn-font-heading {
+  font-family: var(--font-heading);
+}
+.sc-popup-host {
+  background: transparent;
+  text-align: left;
+  font-weight: normal;
+  white-space: normal;
+}
+input[data-slot] > caption {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+input[data-slot] > caption:empty {
+  color: var(--muted-foreground) !important;
+}
+.font-mono {
+  font-family: Menlo, Consolas, monospace;
+}
+.cn-font-heading {
+  font-family: "Inter", "Inter", system-ui, sans-serif;
+}
+}

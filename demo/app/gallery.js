@@ -1,6 +1,7 @@
 // One gallery page: a component's (or block's) examples, its port status and notes, and the CLI
 // command that adds it. Examples are loaded on demand (dynamic import), so startup stays fast.
-import { load } from "../gallery/index.js";
+import { loadScreen } from "../tw/screen.js";
+import { isDark } from "../lib/theme.js";
 import { Badge } from "../components/ui/badge.js";
 import { Alert, AlertTitle, AlertDescription } from "../components/ui/alert.js";
 import { CodeBlock, CodeBlockContent, CodeBlockCopyButton, CodeBlockHeader, CodeBlockTitle, CodeBlockActions } from "../components/ui/code-block.js";
@@ -13,7 +14,7 @@ export class GalleryPage extends Element {
   this(props) { this.props = props; }
   componentDidMount() {
     const { page } = this.props;
-    load(page.name).then((m) => this.componentUpdate({ examples: m.default || [] })).catch((e) => this.componentUpdate({ error: String(e) }));
+    loadScreen(__DIR__ + "../gallery/" + page.name + ".js").then(({ module, styleset }) => this.componentUpdate({ examples: module.default || [], styleset })).catch((e) => this.componentUpdate({ error: String(e) }));
   }
   render() {
     const { page } = this.props;
@@ -38,9 +39,16 @@ export class GalleryPage extends Element {
         {!this.examples && !this.error ? <div class="flex flex-col gap-3"><Skeleton class="h-6 w-48" /><Skeleton class="h-48 w-full" /></div> : null}
         {(this.examples || []).map((e, i) => <section key={i} class="flex flex-col gap-3" data-example={`${page.name}-${i}`}>
           <h2 class="text-sm font-medium text-muted-foreground">{e.title}</h2>
-          <div class={block ? "flex" : "flex min-h-32 flex-wrap items-center justify-center gap-4 rounded-xl border p-6 md:p-10"}>{e.render()}</div>
+          {/* The examples' own CSS hangs on a bare wrapper: its reset would strip padding and borders from anything inside. */}
+          <div class={block ? "" : "rounded-xl border p-6 md:p-10"}>
+            <div data-sw-screen="" class={isDark() ? "dark" : ""} styleset={this.styleset}>
+              <div class={block ? "flex" : "flex min-h-12 flex-wrap items-center justify-center gap-4"}>{e.render()}</div>
+            </div>
+          </div>
         </section>)}
       </div>
     </div>;
   }
 }
+
+export default GalleryPage;

@@ -16,7 +16,8 @@ are in [AUTHORING.md](AUTHORING.md).
   styles apply to every component and installed files stay editable Tailwind.
 - **Themes as CSS variables.** Sciter re-themes live when variables change (class toggle or
   `document.style.variables()`). All 31 shadcn themes switch at runtime in the demo, and dark mode follows
-  the OS through Sciter's `system-ambience` media variable.
+  the OS through Sciter's `system-ambience` media variable. `setDark()` also sets the window's `ambience`; the
+  follower reacts only to OS theme changes.
 - **Native popups are better than the web's.**
   - Popover, menus, select, combobox, tooltip, hover card and navigation menu run in real popup windows:
     they extend past the app window and close on outside click and focus loss on their own.

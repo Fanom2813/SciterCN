@@ -22,6 +22,9 @@ class LiveWaveform extends Element {
     if (w > 0 && Math.abs(w - this.width) > 1) { this.width = w; this.componentUpdate(); }
   }
   tick() {
+    // out of view: nothing to draw, and each redraw costs a restyle of the page
+    const view = this.getBoundingClientRect();
+    if (view.bottom < 0 || view.top > Window.this.box("dimension", "client")[1]) return;
     this.measure();
     const { active, processing, mode = "static", barWidth = 3, barGap = 1, historySize = 60 } = this.props;
     const count = Math.max(1, Math.floor(this.width / (barWidth + barGap)));

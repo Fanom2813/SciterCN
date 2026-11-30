@@ -33,7 +33,7 @@ export class Drawer extends Openable {
   sync() {
     if (this.isOpen && this.content) {
       if (!this.#layer) {
-        this.#layer = openLayer(this.content, {
+        this.#layer = openLayer(this.content, { owner: this,
           exitMs: 200, dismissOnOutside: this.props.dismissible !== false,
           onRequestClose: () => { this.setOpen(false); return false; },
         });

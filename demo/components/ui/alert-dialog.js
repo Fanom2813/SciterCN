@@ -29,7 +29,7 @@ export class AlertDialog extends Openable {
   }
   sync() {
     if (this.isOpen && this.content) {
-      if (!this.#layer) this.#layer = openLayer(this.content, {
+      if (!this.#layer) this.#layer = openLayer(this.content, { owner: this,
         dismissOnOutside: false, initialFocus: "[data-slot=alert-dialog-cancel]",
         onRequestClose: () => { this.setOpen(false); return false; },
       });

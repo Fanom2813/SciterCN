@@ -25,6 +25,9 @@ class BarVisualizer extends Element {
   this(props) { takeClass(this, props); this.props = props; }
   componentDidMount() { this.timer(50, () => { this.tick(); return true; }); }
   tick() {
+    // out of view: nothing to draw, and each redraw costs a restyle of the page
+    const view = this.getBoundingClientRect();
+    if (view.bottom < 0 || view.top > Window.this.box("dimension", "client")[1]) return;
     const { state, barCount = 15 } = this.props;
     if (state === "speaking" || state === "listening") {
       const time = Date.now() / 1000 - this.start;

@@ -79,3 +79,5 @@ export function OverviewPage({ go }) {
     </div>
   </div>;
 }
+
+export default OverviewPage;

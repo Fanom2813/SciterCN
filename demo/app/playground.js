@@ -92,3 +92,5 @@ export class PlaygroundPage extends Element {
     </div>;
   }
 }
+
+export default PlaygroundPage;

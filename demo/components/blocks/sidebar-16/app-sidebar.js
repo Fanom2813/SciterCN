@@ -25,7 +25,7 @@ const data = {
   ],
 };
 
-// Sciter: absolute in the row below the header (shadcn: fixed, top-(--header-height), h-[calc(100svh-var(--header-height))]!).
+// Sciter: absolute in the row below the header (shadcn: fixed, top-(--header-height)).
 export function AppSidebar(props = {}) {
   return <Sidebar {...props} class={cn("absolute top-0 h-full", props.containerClass)}>
     <SidebarHeader>

@@ -187,7 +187,9 @@ export class SidebarRoot extends SidebarConsumer {
     this.syncMobile(false);
     const state = sb.state;
     const floating = variant === "floating" || variant === "inset";
-    return <div class="group peer hidden text-sidebar-foreground md:block" data-state={state} data-collapsible={state === "collapsed" ? collapsible : ""} data-variant={variant} data-side={side} data-slot="sidebar">
+    // sc-collapsed: Sciter restyles on a real class change, not on data-* alone (without it the header and
+    // footer stayed hidden after expanding again)
+    return <div class={cn("group peer hidden text-sidebar-foreground md:block", state === "collapsed" && "sc-collapsed")} data-state={state} data-collapsible={state === "collapsed" ? collapsible : ""} data-variant={variant} data-side={side} data-slot="sidebar">
       <div data-slot="sidebar-gap" class={cn(
         "transition-[width] duration-200 ease-linear relative w-(--sidebar-width) bg-transparent",
         "group-data-[collapsible=offcanvas]:w-0",
@@ -195,7 +197,7 @@ export class SidebarRoot extends SidebarConsumer {
         floating ? "group-data-[collapsible=icon]:w-[calc(var(--sidebar-width-icon)+(--spacing(4)))]" : "group-data-[collapsible=icon]:w-(--sidebar-width-icon)"
       )} />
       <div data-slot="sidebar-container" data-side={side} class={cn(
-        "fixed inset-y-0 z-10 hidden h-svh w-(--sidebar-width) transition-[left,right,width] duration-200 ease-linear data-[side=left]:left-0 data-[side=left]:group-data-[collapsible=offcanvas]:left-[calc(var(--sidebar-width)*-1)] data-[side=right]:right-0 data-[side=right]:group-data-[collapsible=offcanvas]:right-[calc(var(--sidebar-width)*-1)] md:flex",
+        "fixed inset-y-0 z-10 hidden w-(--sidebar-width) transition-[left,right,width] duration-200 ease-linear data-[side=left]:left-0 data-[side=left]:group-data-[collapsible=offcanvas]:left-[calc(var(--sidebar-width)*-1)] data-[side=right]:right-0 data-[side=right]:group-data-[collapsible=offcanvas]:right-[calc(var(--sidebar-width)*-1)] md:flex",
         floating ? "p-2 group-data-[collapsible=icon]:w-[calc(var(--sidebar-width-icon)+(--spacing(4))+2px)]" : "group-data-[collapsible=icon]:w-(--sidebar-width-icon) group-data-[side=left]:border-r group-data-[side=right]:border-l",
         containerClass
       )} {...extra}>
@@ -223,7 +225,7 @@ export class SidebarRoot extends SidebarConsumer {
       if (open) {
         const content = this.mobileContent(side);
         if (!this.#layer) {
-          this.#layer = openLayer(content, { exitMs: 200, onRequestClose: () => { this.sidebar?.setOpenMobile(false); return false; } });
+          this.#layer = openLayer(content, { owner: this, exitMs: 200, onRequestClose: () => { this.sidebar?.setOpenMobile(false); return false; } });
           // Sciter does not always post "click" on a plain div (seen with engine-level input), so a
           // press + release on the overlay also closes the sheet
           let down = false;
@@ -352,7 +354,8 @@ export function SidebarMenuButton(props, kids) {
   const { isActive = false, variant = "default", size = "default", tooltip } = props;
   const attrs = {
     "data-slot": "sidebar-menu-button", "data-sidebar": "menu-button", "data-size": size, "data-active": on(isActive) ? "" : undefined,
-    class: cn(sidebarMenuButtonVariants({ variant, size }), props.buttonClass, props.class),
+    // Sciter does not restyle when only data-active changes; the class change does (else old items stay highlighted)
+    class: cn(sidebarMenuButtonVariants({ variant, size }), on(isActive) && "sc-active", props.buttonClass, props.class),
     id: props.buttonId ?? props.id,
     ...rest(props, "isActive", "variant", "size", "tooltip", "asChild", "buttonClass", "buttonId", "id"),
   };
