@@ -159,5 +159,5 @@ the `import` nodes that `query` returns (e.g. `isOf` has 29 importers, `openLaye
 
 ## License
 
-MIT. Ports of shadcn/ui (MIT, see `registry/SHADCN-LICENSE.md`) and json-render (Apache-2.0). Icon sets
-are under their own licenses (ISC, MIT, Apache-2.0, CC0); `sciter-cn icons list` shows each one.
+MIT, see [LICENSE](LICENSE). Ported code, icon sets and fonts keep their own licenses, listed in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). `sciter-cn icons list` shows each icon set's license.

@@ -153,7 +153,7 @@ export const LIBRARIES = {
     load: () => svgDir(path.join(NM, "@phosphor-icons/core/assets/regular")),
   },
   remixicon: {
-    title: "Remix Icon", license: "Apache-2.0", url: "https://remixicon.com", style: "fill-outline",
+    title: "Remix Icon", license: "Remix Icon License v1.0", url: "https://remixicon.com", style: "fill-outline",
     load: () => svgDir(path.join(NM, "remixicon/icons"), { recursive: true, suffix: "-line.svg" }),
   },
   heroicons: {
